@@ -27,3 +27,5 @@
 | [ADR-0010](ADR-0010-llm-provider.md) | LLM-провайдер извлечения (DeepSeek) | Принято |
 | [ADR-0011](ADR-0011-pwa-auth.md) | Аутентификация PWA | Принято |
 | [ADR-0012](ADR-0012-windows-dev-environment.md) | Локальная среда разработки | Принято |
+| [ADR-0013](ADR-0013-no-transcript-mutation.md) | Нечёткая коррекция транскрипта | Отклонено |
+| [ADR-0014](ADR-0014-readonly-transcript.md) | Сырой транскрипт read-only, словарь в контексте | Принято |
