@@ -1,10 +1,10 @@
-"""Нечёткий отбор кандидатов из большого прайса (SPEC §7.3)."""
+"""Нечёткий отбор кандидатов и словарь подсказки (SPEC §6.2, §7.3)."""
 
 from __future__ import annotations
 
 from decimal import Decimal
 
-from app.core.grounding import select_candidates
+from app.core.grounding import build_vocabulary_hint, select_candidates
 from app.core.models import CatalogItem
 
 
@@ -35,3 +35,24 @@ def test_aliases_used_for_matching() -> None:
     )
     selected = select_candidates("нужно кресло босс", items, limit=10)
     assert selected[0].sku == "AL-1"
+
+
+def test_vocabulary_hint_dedupes_and_limits() -> None:
+    items = [
+        CatalogItem(sku="A", name="Стол", price=Decimal("100"), aliases=["стол", "стол письменный"]),
+        CatalogItem(sku="B", name="Стул", price=Decimal("50")),
+    ]
+    hint = build_vocabulary_hint(items, max_chars=200)
+    assert hint == "Стол, стол письменный, Стул"
+
+
+def test_vocabulary_hint_respects_max_chars() -> None:
+    items = make_items(50)
+    hint = build_vocabulary_hint(items, max_chars=40)
+    assert 0 < len(hint) <= 40
+    assert not hint.endswith(",")
+    assert ", " in hint
+
+
+def test_vocabulary_hint_empty_catalog() -> None:
+    assert build_vocabulary_hint([], max_chars=100) == ""

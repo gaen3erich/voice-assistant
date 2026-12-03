@@ -74,12 +74,12 @@ async def test_code_fences_stripped() -> None:
     assert draft.items[0].name == "Стол"
 
 
-async def test_invented_sku_cleared_with_warning() -> None:
+async def test_invented_sku_passed_through_to_pricing() -> None:
+    """Адаптер не переписывает ответ модели: проверка SKU — в pricing (ADR-0004)."""
     payload = {**VALID_DRAFT, "items": [{**VALID_DRAFT["items"][0], "matched_sku": "HACK-1"}]}
     handler = lambda request: completion(json.dumps(payload, ensure_ascii=False))
     draft = await build(handler).extract_proposal("Два стола", CANDIDATES)
-    assert draft.items[0].matched_sku is None
-    assert any("HACK-1" in warning for warning in draft.warnings)
+    assert draft.items[0].matched_sku == "HACK-1"
 
 
 async def test_repair_attempt_on_invalid_json() -> None:

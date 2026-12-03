@@ -26,3 +26,8 @@ class TenantCatalogProvider:
             provider = CsvCatalogProvider(tenant.catalog_path())
             self._providers[tenant_id] = provider
         return await provider.get_items(tenant_id)
+
+    async def get_vocabulary_hint(self, tenant_id: str, max_chars: int = 400) -> str:
+        await self.get_items(tenant_id)  # прогреваем/валидируем провайдера и прайс
+        provider = self._providers[tenant_id]
+        return await provider.get_vocabulary_hint(tenant_id, max_chars)

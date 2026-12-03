@@ -103,5 +103,9 @@ class Pipeline:
             if normalized.peak_amplitude < self.silence_peak:
                 raise EmptyTranscriptError("В записи нет речи: слишком тихо.")
             await on_stage(JobStage.TRANSCRIBING)
-            transcript = await self.stt.transcribe(str(normalized.path))
-        return transcript.strip()
+            hint = await self.catalog.get_vocabulary_hint(request.tenant_id)
+            transcript = await self.stt.transcribe(str(normalized.path), prompt_hint=hint)
+        if not transcript.strip():
+            raise EmptyTranscriptError("Распознавание вернуло пустой текст")
+        # Сырой транскрипт не переписывается: LLM и валидация работают с текстом как есть.
+        return transcript

@@ -10,6 +10,7 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 from app.core.errors import TenantConfigError
+from app.core.grounding import build_vocabulary_hint
 from app.core.models import CatalogItem
 
 REQUIRED_COLUMNS = {"sku", "name", "price"}
@@ -38,6 +39,9 @@ class CsvCatalogProvider:
 
     async def get_items(self, tenant_id: str) -> list[CatalogItem]:
         return await asyncio.to_thread(self._load)
+
+    async def get_vocabulary_hint(self, tenant_id: str, max_chars: int = 400) -> str:
+        return build_vocabulary_hint(await self.get_items(tenant_id), max_chars)
 
     def _load(self) -> list[CatalogItem]:
         if not self.path.is_file():

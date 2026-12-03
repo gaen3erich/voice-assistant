@@ -34,6 +34,9 @@ class FakeCatalog:
     async def get_items(self, tenant_id: str):
         return self.items
 
+    async def get_vocabulary_hint(self, tenant_id: str, max_chars: int = 400) -> str:
+        return "Стол письменный, Стул офисный"[:max_chars]
+
 
 def build_pipeline(catalog, *, llm=None, stt=None, peak: int = 3000):
     normalizer = DummyNormalizer(peak=peak)
@@ -103,6 +106,7 @@ async def test_audio_goes_through_stt(tenant, catalog) -> None:
 
     assert normalizer.used == 1
     assert stt.calls == 1
+    assert stt.hints == ["Стол письменный, Стул офисный"]
     assert stages[:2] == [JobStage.NORMALIZING_AUDIO, JobStage.TRANSCRIBING]
     assert result.transcript == "Два стола"
 
@@ -118,6 +122,21 @@ async def test_silence_rejected_before_stt(tenant, catalog) -> None:
             audio_path=PROJECT_ROOT / "voice.ogg",
         )
     assert stt.calls == 0
+
+
+async def test_transcript_passed_to_llm_unchanged(tenant, catalog) -> None:
+    """Сырой текст Nexara не переписывается перед LLM (ADR-0004)."""
+    raw = "  Два стола СТ-100,   три стула; скидка 5%  "
+    llm = FakeLLM()
+    pipeline, _, _ = build_pipeline(catalog, stt=FakeSTT(raw), llm=llm)
+    result = await pipeline.run(
+        tenant=tenant,
+        request=request(),
+        job_id="abc123",
+        audio_path=PROJECT_ROOT / "voice.ogg",
+    )
+    assert llm.calls == [raw]
+    assert result.transcript == raw
 
 
 async def test_no_items_raises(tenant, catalog) -> None:

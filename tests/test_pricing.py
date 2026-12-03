@@ -92,6 +92,24 @@ def test_missing_sku_gets_warning_and_zero_price() -> None:
     assert any("не найдена в прайсе" in warning for warning in proposal.warnings)
 
 
+def test_unknown_matched_sku_warns_and_keeps_name() -> None:
+    draft = make_draft(
+        items=[
+            ExtractedLineItem(
+                raw_mention="стол",
+                matched_sku="GHOST-1",
+                name="Стол",
+                quantity=Decimal("1"),
+            )
+        ]
+    )
+    proposal = price(draft)
+    item = proposal.items[0]
+    assert item.unit_price == Decimal("0")
+    assert item.price_source == "missing"
+    assert any("GHOST-1" in warning for warning in proposal.warnings)
+
+
 def test_voice_override_price() -> None:
     draft = make_draft(
         items=[

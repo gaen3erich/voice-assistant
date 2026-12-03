@@ -64,9 +64,13 @@ class FakeSTT:
     def __init__(self, text: str = "Два стола") -> None:
         self.text = text
         self.calls = 0
+        self.hints: list[str] = []
 
-    async def transcribe(self, audio_path: str, language: str = "ru") -> str:
+    async def transcribe(
+        self, audio_path: str, language: str = "ru", prompt_hint: str = ""
+    ) -> str:
         self.calls += 1
+        self.hints.append(prompt_hint)
         return self.text
 
 

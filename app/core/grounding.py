@@ -12,6 +12,31 @@ from app.core.models import CatalogItem
 
 FULL_CONTEXT_THRESHOLD = 150
 DEFAULT_CANDIDATES = 30
+DEFAULT_HINT_CHARS = 400
+
+
+def build_vocabulary_hint(items: list[CatalogItem], max_chars: int = DEFAULT_HINT_CHARS) -> str:
+    """Короткий словарь названий и алиасов для провайдеров, умеющих биас (SPEC §6.2)."""
+    phrases: list[str] = []
+    seen: set[str] = set()
+    total = 0
+
+    for item in items:
+        for phrase in (item.name, *item.aliases):
+            normalized = phrase.strip()
+            key = normalized.lower()
+            if not normalized or key in seen:
+                continue
+            addition = len(normalized) + (2 if phrases else 0)
+            if total + addition > max_chars:
+                break
+            seen.add(key)
+            phrases.append(normalized)
+            total += addition
+        if total >= max_chars:
+            break
+
+    return ", ".join(phrases)
 
 
 def select_candidates(

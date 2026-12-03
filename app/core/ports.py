@@ -17,11 +17,17 @@ if TYPE_CHECKING:
 
 
 class STTProvider(Protocol):
-    async def transcribe(self, audio_path: str, language: str = "ru") -> str: ...
+    async def transcribe(
+        self, audio_path: str, language: str = "ru", prompt_hint: str = ""
+    ) -> str: ...
 
 
 class CatalogProvider(Protocol):
     async def get_items(self, tenant_id: str) -> list[CatalogItem]: ...
+
+    async def get_vocabulary_hint(
+        self, tenant_id: str, max_chars: int = 400
+    ) -> str: ...
 
 
 class LLMExtractor(Protocol):

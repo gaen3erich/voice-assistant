@@ -1,8 +1,7 @@
 """Универсальный OpenAI-совместимый LLM-клиент извлечения (ADR-0010).
 
-Модель возвращает только структуру. Любая арифметика остаётся в
-`app/core/pricing.py`; здесь же проверяется, что `matched_sku` действительно
-из переданного списка кандидатов.
+Модель возвращает только структуру; проверка `matched_sku` по прайсу, цен и
+предупреждений — задача `app/core/pricing.py` (ADR-0004).
 """
 
 from __future__ import annotations
@@ -76,7 +75,7 @@ class OpenAICompatibleExtractor:
 
         draft, error = self._try_parse(content)
         if draft is not None:
-            return self._post_validate(draft, candidate_items)
+            return draft
 
         messages.extend(
             [
@@ -87,7 +86,7 @@ class OpenAICompatibleExtractor:
         repaired = await self._chat(messages)
         draft, error = self._try_parse(repaired)
         if draft is not None:
-            return self._post_validate(draft, candidate_items)
+            return draft
 
         raise ExtractionError(f"LLM вернул невалидный ответ после починки: {error}")
 
@@ -181,29 +180,6 @@ class OpenAICompatibleExtractor:
             first = exc.errors()[0]
             location = ".".join(str(part) for part in first.get("loc", ()))
             return None, f"поле {location}: {first.get('msg', 'ошибка схемы')}"
-
-    @staticmethod
-    def _post_validate(
-        draft: ExtractedProposalDraft, candidates: list[CatalogItem]
-    ) -> ExtractedProposalDraft:
-        """Снимает выдуманные SKU и чистит предупреждения."""
-        known = {item.sku for item in candidates}
-        warnings = [warning.strip() for warning in draft.warnings if warning.strip()]
-
-        for item in draft.items:
-            if item.matched_sku and item.matched_sku not in known:
-                warnings.append(
-                    f'Модель указала несуществующий артикул «{item.matched_sku}» для «{item.name}».'
-                )
-                item.matched_sku = None
-
-        deduplicated: list[str] = []
-        for warning in warnings:
-            if warning not in deduplicated:
-                deduplicated.append(warning)
-
-        draft.warnings = deduplicated
-        return draft
 
     async def aclose(self) -> None:
         await self._client.aclose()

@@ -65,7 +65,9 @@ async def test_multipart_contract_and_success(tmp_path) -> None:
         )
 
     provider = build_provider(handler)
-    text = await provider.transcribe(str(make_wav(tmp_path / "a.wav")))
+    text = await provider.transcribe(
+        str(make_wav(tmp_path / "a.wav")), prompt_hint="Стол, Стул, Кресло"
+    )
     assert text == "Два стола"
 
     request = captured[0]
@@ -75,6 +77,8 @@ async def test_multipart_contract_and_success(tmp_path) -> None:
     assert b'name="language"' in body and b"ru" in body
     assert b'name="response_format"' in body and b"verbose_json" in body
     assert b'name="file"' in body
+    # prompt включает LLM-анализ, а не биас словаря, поэтому не отправляется (ADR-0008)
+    assert b'name="prompt"' not in body
 
 
 async def test_empty_text_is_error(tmp_path) -> None:

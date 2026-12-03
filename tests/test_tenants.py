@@ -61,3 +61,10 @@ async def test_catalog_csv_parsed() -> None:
     chair = next(item for item in items if item.sku == "CH-300")
     assert chair.price > 0
     assert "стул" in chair.aliases
+
+
+async def test_vocabulary_hint_from_catalog() -> None:
+    provider = TenantCatalogProvider(TenantRegistry(TENANTS))
+    hint = await provider.get_vocabulary_hint("demo", max_chars=120)
+    assert 0 < len(hint) <= 120
+    assert "Стол" in hint

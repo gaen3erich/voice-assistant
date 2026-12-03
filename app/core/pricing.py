@@ -67,6 +67,11 @@ def price_proposal(
         elif item.matched_sku and item.matched_sku in catalog:
             unit_price = catalog[item.matched_sku].price
             source = "catalog"
+        elif item.matched_sku:
+            warnings.append(
+                f'Позиция «{item.name}»: артикул «{item.matched_sku}» отсутствует '
+                "в прайсе — проверьте цену."
+            )
         else:
             warnings.append(f'Позиция «{item.name}» не найдена в прайсе — проверьте цену.')
 
@@ -98,8 +103,12 @@ def price_proposal(
         grand_total = net
 
     for warning in extra_warnings or []:
-        if warning not in warnings:
-            warnings.append(warning)
+        warnings.append(warning)
+
+    deduplicated: list[str] = []
+    for warning in warnings:
+        if warning not in deduplicated:
+            deduplicated.append(warning)
 
     return PricedProposal(
         proposal_number=proposal_number,
@@ -113,5 +122,5 @@ def price_proposal(
         vat_amount=money(vat_amount),
         grand_total=money(grand_total),
         currency=currency,
-        warnings=warnings,
+        warnings=deduplicated,
     )

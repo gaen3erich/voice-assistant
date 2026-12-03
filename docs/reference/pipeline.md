@@ -20,7 +20,10 @@
 2. иначе `NORMALIZING_AUDIO`: `AudioNormalizer.prepare()` конвертирует вход в
    16 кГц mono PCM WAV и считает длительность и пиковую амплитуду;
 3. пик ниже `AUDIO_SILENCE_PEAK` — `EmptyTranscriptError` без платного запроса;
-4. `TRANSCRIBING`: `STTProvider.transcribe()`;
+4. `TRANSCRIBING`: `STTProvider.transcribe()`. Перед вызовом собирается
+   `prompt_hint` из названий и алиасов прайса (SPEC §6.2); Nexara этот параметр
+   игнорирует (ADR-0008). Сырой текст передаётся дальше без переписывания:
+   pipeline не исправляет формулировки, артикулы и числа;
 5. `EXTRACTING`: прайс тенанта → `select_candidates()` → `LLMExtractor`;
    пустой список позиций — `ExtractionError`;
 6. `PRICING`: `price_proposal()` с полным прайсом тенанта (не только

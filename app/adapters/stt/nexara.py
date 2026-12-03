@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import asyncio
+import logging
 import re
 from collections.abc import Awaitable, Callable
 from pathlib import Path
@@ -23,6 +24,8 @@ from app.core.errors import (
     STTQuotaError,
     STTTransientError,
 )
+
+logger = logging.getLogger(__name__)
 
 HALLUCINATION_PHRASES = (
     "продолжение следует",
@@ -70,7 +73,17 @@ class NexaraSTTProvider:
         self._client = client or httpx.AsyncClient(timeout=timeout_sec)
         self._headers = {"Authorization": f"Bearer {api_key}"}
 
-    async def transcribe(self, audio_path: str, language: str | None = None) -> str:
+    async def transcribe(
+        self, audio_path: str, language: str | None = None, prompt_hint: str = ""
+    ) -> str:
+        # prompt_hint оставлен в контракте STTProvider (SPEC §6.2), но Nexara не
+        # умеет биас распознавания: её `prompt` включает платный LLM-анализ (ADR-0008).
+        if prompt_hint:
+            logger.debug(
+                "prompt_hint проигнорирован: Nexara не поддерживает биас словаря",
+                extra={"hint_chars": len(prompt_hint)},
+            )
+
         path = Path(audio_path)
         if not path.is_file():
             raise STTBadRequestError(f"Аудиофайл не найден: {audio_path}")
