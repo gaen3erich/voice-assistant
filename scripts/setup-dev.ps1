@@ -1,4 +1,4 @@
-# Первичная настройка окружения разработчика (Windows, PowerShell).
+﻿# Первичная настройка окружения разработчика (Windows, PowerShell).
 # Ставит зависимости в .venv и распаковывает портативный GTK3 для WeasyPrint.
 
 $ErrorActionPreference = "Stop"

@@ -1,4 +1,4 @@
-# Запуск для локальной разработки (Windows).
+﻿# Запуск для локальной разработки (Windows).
 # GTK для WeasyPrint берётся из .tools/gtk3 (см. ADR-0012), ffmpeg — из пакета imageio-ffmpeg.
 
 $ErrorActionPreference = "Stop"
