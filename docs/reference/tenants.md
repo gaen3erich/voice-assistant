@@ -45,6 +45,28 @@ tenants/<tenant_id>/
 `TENANT_<ID>_PWA_TOKEN` (верхний регистр, `-` → `_`). Значение читается из
 окружения процесса; `.env` загружается при импорте `app/config.py`.
 
+Сгенерировать случайный код (32 байта энтропии):
+
+```powershell
+.\.venv\Scripts\python.exe -c "import secrets; print(secrets.token_urlsafe(32))"
+```
+
+Записать в `.env`:
+
+```dotenv
+TENANT_DEMO_PWA_TOKEN=<сгенерированное-значение>
+```
+
+* Локально — перезапустить сервис.
+* На VPS — отредактировать `/opt/voice-to-doc/.env` и выполнить
+  `docker compose -f docker-compose.prod.yml up -d --force-recreate app`.
+  Пересборка образа не нужна: токен читается из окружения.
+
+Смена токена отзывает ранее выданные cookie: ключ подписи сессии выводится из
+`SESSION_SECRET` и текущего токена тенанта. Вход — по ссылке
+`/pwa/<tenant_id>?token=<токен>` (303 и HttpOnly-cookie) или через форму на
+странице входа. После редиректа токен в адресной строке не остаётся.
+
 ## `catalog.csv`
 
 Колонки: `sku`, `name`, `price` — обязательны; `unit` (по умолчанию «шт»),
