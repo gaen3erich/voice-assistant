@@ -1,0 +1,20 @@
+{
+  "name": "Voice-to-Doc — голос в коммерческое предложение",
+  "short_name": "Голос → КП",
+  "description": "Запишите голосовое сообщение — получите коммерческое предложение в PDF.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1f4e79",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/static/pwa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

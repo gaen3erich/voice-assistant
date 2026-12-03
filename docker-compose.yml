@@ -1,0 +1,16 @@
+services:
+  voice-to-doc:
+    build: .
+    image: voice-to-doc:latest
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./var:/app/var
+      - ./tenants:/app/tenants:ro
+    restart: unless-stopped
+
+# Прод-запуск: `docker compose up --build`.
+# Секреты берутся из .env (в git не попадает); SESSION_SECRET и токены тенантов
+# обязательны, COOKIE_SECURE=true требует HTTPS перед контейнером.

@@ -1,0 +1,23 @@
+# Секреты и локальное окружение
+.env
+.env.local
+
+# Виртуальное окружение и кэши Python
+.venv/
+.tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Локальные инструменты разработки (GTK runtime и пр.)
+.tools/
+
+# Операционное состояние сервиса
+var/
+
+# Артефакты сборки
+dist/
+build/
+*.egg-info/

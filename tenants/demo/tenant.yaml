@@ -1,0 +1,36 @@
+tenant_id: "demo"
+company_name: "ООО «Ромашка Поставка»"
+brand_color: "#1f4e79"
+company_details:
+  inn: "7701234567"
+  kpp: "770101001"
+  ogrn: "1157746000000"
+  address: "г. Москва, ул. Примерная, д. 10, офис 42"
+  phone: "+7 (495) 123-45-67"
+  email: "sales@romashka.example"
+  logo: "templates/assets/logo.svg"
+  valid_days: 7
+
+pricing:
+  currency: "RUB"
+  vat_mode: "on_top"
+  vat_rate: 20
+
+catalog:
+  type: "csv"
+  source: "catalog.csv"
+
+providers:
+  stt: "nexara"
+  llm: "openai_compat"
+
+channels:
+  pwa:
+    enabled: true
+    access_token_env: "TENANT_DEMO_PWA_TOKEN"
+  max:
+    enabled: false
+  telegram:
+    enabled: false
+  telemost:
+    enabled: false

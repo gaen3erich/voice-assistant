@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Голос → КП</title>
+  <meta name="theme-color" content="#1f4e79">
+  <link rel="manifest" href="/static/pwa/manifest.json">
+  <link rel="icon" href="/static/pwa/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/pwa/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Голос<span>→</span>КП</div>
+  <div class="company" id="companyName"></div>
+</header>
+
+<main>
+  <section class="card" id="recordCard">
+    <div class="modes" role="tablist" aria-label="Тип документа">
+      <button class="mode active" role="tab" aria-selected="true" disabled>КП в PDF</button>
+      <button class="mode" role="tab" aria-selected="false" disabled title="Появится позже">Карточка товара</button>
+    </div>
+
+    <p class="hint" id="hint">
+      Нажмите кнопку и продиктуйте: для кого КП, какие позиции и сколько,
+      скидка и условия. До 5 минут.
+    </p>
+
+    <button id="recordBtn" class="record" aria-label="Начать запись">
+      <span class="record-icon" aria-hidden="true"></span>
+    </button>
+
+    <div class="timer" id="timer">00:00</div>
+    <div class="record-state" id="recordState">Нажмите, чтобы начать</div>
+
+    <div class="actions">
+      <button id="textToggle" class="link" type="button">Проще напечатать</button>
+    </div>
+
+    <div id="textBlock" class="hidden">
+      <textarea id="textInput" rows="4" maxlength="4000"
+        placeholder="Например: КП для компании Ромашка, два стола СТ-100 и три стула, скидка 5%"></textarea>
+      <button id="textSubmit" class="primary" type="button">Собрать документ</button>
+    </div>
+  </section>
+
+  <section class="card hidden" id="progressCard">
+    <h2>Собираю документ</h2>
+    <ol class="stages" id="stages">
+      <li data-stage="queued">В очереди</li>
+      <li data-stage="normalizing_audio">Готовлю аудио</li>
+      <li data-stage="transcribing">Распознаю речь</li>
+      <li data-stage="extracting">Разбираю позиции</li>
+      <li data-stage="pricing">Считаю суммы</li>
+      <li data-stage="rendering">Собираю PDF</li>
+    </ol>
+    <div class="transcript hidden" id="transcriptBlock">
+      <div class="transcript-title">Распознанный текст</div>
+      <p id="transcript"></p>
+    </div>
+  </section>
+
+  <section class="card hidden" id="resultCard">
+    <h2>Документ готов</h2>
+    <p class="summary" id="summary"></p>
+    <div class="warnings hidden" id="warningsBlock">
+      <div class="warnings-title">Проверьте перед отправкой</div>
+      <ul id="warnings"></ul>
+    </div>
+    <div class="actions vertical">
+      <a id="downloadLink" class="primary" href="#" download>Скачать PDF</a>
+      <button id="shareBtn" class="secondary hidden" type="button">Поделиться</button>
+      <button id="againBtn" class="secondary" type="button">Новое КП</button>
+    </div>
+  </section>
+
+  <section class="card hidden" id="errorCard">
+    <h2>Не получилось</h2>
+    <p id="errorText" class="error"></p>
+    <button id="retryBtn" class="primary" type="button">Попробовать снова</button>
+  </section>
+
+  <section class="card hidden" id="loginCard">
+    <h2>Код доступа</h2>
+    <p class="hint">Код выдаёт администратор вместе со ссылкой на эту страницу.</p>
+    <input id="tokenInput" type="password" inputmode="text" autocomplete="current-password"
+      placeholder="Код доступа">
+    <button id="loginBtn" class="primary" type="button">Войти</button>
+    <p class="error hidden" id="loginError"></p>
+  </section>
+</main>
+
+<footer class="footer">Voice-to-Doc · черновик документа проверяйте перед отправкой</footer>
+
+<script src="/static/pwa/app.js"></script>
+</body>
+</html>

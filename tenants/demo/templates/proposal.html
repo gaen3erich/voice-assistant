@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Коммерческое предложение №{{ proposal.proposal_number }}</title>
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 14mm 20mm 14mm;
+    @bottom-center {
+      content: "{{ company.phone }}  ·  {{ company.email }}  ·  стр. " counter(page) " из " counter(pages);
+      font-family: "DejaVu Sans", Arial, sans-serif;
+      font-size: 7.5pt;
+      color: #8a8a8a;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    font-family: "DejaVu Sans", "Segoe UI", Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.45;
+    color: #222222;
+    margin: 0;
+  }
+  .muted { color: #6b6b6b; font-size: 8.5pt; }
+  .right { text-align: right; }
+  .nowrap { white-space: nowrap; }
+
+  table.head { width: 100%; border-collapse: collapse; padding-bottom: 10px; }
+  table.head td { vertical-align: top; padding: 0 0 10px 0; border-bottom: 2.5px solid {{ tenant.brand_color }}; }
+  .brand-cell { width: 58%; }
+  .logo { height: 42px; width: 42px; vertical-align: middle; margin-right: 10px; }
+  .company-name { font-size: 15pt; font-weight: bold; color: {{ tenant.brand_color }}; }
+  .meta { text-align: right; }
+  .doc-type { font-size: 13pt; font-weight: bold; letter-spacing: .04em; text-transform: uppercase; }
+  .doc-number { margin-top: 6px; font-size: 11pt; }
+
+  .intro { margin: 14px 0 10px 0; font-size: 10.5pt; }
+
+  table.parties { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+  table.parties td { padding: 3px 0; vertical-align: top; }
+  table.parties td.label { width: 34%; color: #6b6b6b; }
+
+  table.items { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+  table.items th {
+    background: #eef3f8;
+    border-bottom: 1px solid #b9c9d8;
+    padding: 7px 6px;
+    font-size: 8.5pt;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+    color: #33475b;
+  }
+  table.items td { padding: 6px; border-bottom: 1px solid #e4e9ee; vertical-align: top; }
+  table.items tr { page-break-inside: avoid; }
+  table.items td.num { width: 22px; color: #8a8a8a; }
+  .warn-inline { color: #b45309; font-size: 8.5pt; }
+
+  .totals-wrap { width: 100%; border-collapse: collapse; page-break-inside: avoid; }
+  .totals-wrap td { vertical-align: top; }
+  table.totals { width: 100%; border-collapse: collapse; }
+  table.totals td { padding: 4px 6px; }
+  table.totals td:first-child { color: #4a4a4a; }
+  table.totals td:last-child { text-align: right; white-space: nowrap; }
+  table.totals tr.grand td {
+    border-top: 2px solid {{ tenant.brand_color }};
+    padding-top: 8px;
+    font-size: 12pt;
+    font-weight: bold;
+    color: {{ tenant.brand_color }};
+  }
+
+  table.terms { width: 100%; border-collapse: collapse; margin-top: 16px; page-break-inside: avoid; }
+  table.terms td { padding: 4px 0; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  table.terms td:first-child { width: 34%; color: #6b6b6b; }
+
+  .notes { margin-top: 12px; font-size: 9.5pt; }
+
+  .warnings {
+    margin-top: 14px;
+    padding: 10px 12px;
+    background: #fffbeb;
+    border-left: 3px solid #d97706;
+    font-size: 9pt;
+    page-break-inside: avoid;
+  }
+  .warnings-title { font-weight: bold; margin-bottom: 4px; color: #92400e; }
+  .warnings ul { margin: 0; padding-left: 16px; }
+
+  .signature { margin-top: 26px; page-break-inside: avoid; }
+  .signature .company { font-weight: bold; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+
+<table class="head">
+  <tr>
+    <td class="brand-cell">
+      {% if company.logo %}<img class="logo" src="{{ company.logo }}" alt="">{% endif %}
+      <span class="company-name">{{ tenant.company_name }}</span>
+      {% if company.address %}<div class="muted">{{ company.address }}</div>{% endif %}
+    </td>
+    <td class="meta">
+      <div class="doc-type">Коммерческое предложение</div>
+      <div class="doc-number">№ {{ proposal.proposal_number }} от {{ proposal.date_str }}</div>
+    </td>
+  </tr>
+</table>
+
+<div class="intro">
+  Уважаемые коллеги! Предлагаем вам поставку по следующему перечню.
+</div>
+
+<table class="parties">
+  <tr><td class="label">Получатель</td><td>{{ client_title }}</td></tr>
+  {% if draft.delivery_city %}<tr><td class="label">Город доставки</td><td>{{ draft.delivery_city }}</td></tr>{% endif %}
+  {% if draft.payment_terms %}<tr><td class="label">Условия оплаты</td><td>{{ draft.payment_terms }}</td></tr>{% endif %}
+</table>
+
+<table class="items">
+  <thead>
+    <tr>
+      <th class="num">№</th>
+      <th>Наименование</th>
+      <th>Артикул</th>
+      <th class="right">Кол-во</th>
+      <th>Ед.</th>
+      <th class="right">Цена</th>
+      <th class="right">Скидка</th>
+      <th class="right">Сумма</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for item in items %}
+    <tr>
+      <td class="num">{{ loop.index }}</td>
+      <td>
+        {{ item.name }}
+        {% if item.price_source == 'missing' %}<span class="warn-inline">— цена не найдена в прайсе</span>{% endif %}
+      </td>
+      <td>{{ item.sku or '—' }}</td>
+      <td class="right">{{ item.quantity }}</td>
+      <td>{{ item.unit }}</td>
+      <td class="right">{{ '—' if item.price_source == 'missing' else item.unit_price|money }}</td>
+      <td class="right">{{ item.discount_percent }}%</td>
+      <td class="right">{{ '—' if item.price_source == 'missing' else item.line_total|money }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<table class="totals-wrap">
+  <tr>
+    <td style="width: 45%"></td>
+    <td style="width: 55%">
+      <table class="totals">
+        <tr>
+          <td>Сумма по позициям</td>
+          <td>{{ proposal.subtotal|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
+        </tr>
+        {% if proposal.discount_total > 0 %}
+        <tr>
+          <td>Скидка {{ proposal.draft.global_discount_percent }}%</td>
+          <td>−{{ proposal.discount_total|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
+        </tr>
+        {% endif %}
+        {% if proposal.vat_mode == 'on_top' and proposal.vat_amount > 0 %}
+        <tr>
+          <td>НДС {{ proposal.vat_rate }}%</td>
+          <td>{{ proposal.vat_amount|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
+        </tr>
+        {% elif proposal.vat_mode == 'included' %}
+        <tr>
+          <td>В том числе НДС {{ proposal.vat_rate }}%</td>
+          <td>{{ proposal.vat_amount|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
+        </tr>
+        {% endif %}
+        <tr class="grand">
+          <td>Итого{% if proposal.vat_mode == 'none' %} (без НДС){% endif %}</td>
+          <td>{{ proposal.grand_total|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<table class="terms">
+  <tr><td>Срок поставки</td><td>{{ draft.delivery_terms or 'по согласованию сторон' }}</td></tr>
+  <tr><td>Условия оплаты</td><td>{{ draft.payment_terms or 'по согласованию сторон' }}</td></tr>
+  <tr><td>Предложение действительно до</td><td>{{ valid_until }}</td></tr>
+</table>
+
+{% if draft.notes %}
+<div class="notes"><strong>Примечание.</strong> {{ draft.notes }}</div>
+{% endif %}
+
+{% if warnings %}
+<div class="warnings">
+  <div class="warnings-title">Обратите внимание перед отправкой</div>
+  <ul>
+    {% for warning in warnings %}<li>{{ warning }}</li>{% endfor %}
+  </ul>
+</div>
+{% endif %}
+
+<div class="signature">
+  <div>С уважением,<br><span class="company">{{ tenant.company_name }}</span></div>
+  <div class="muted">
+    {% if company.inn %}ИНН {{ company.inn }}{% if company.kpp %}, КПП {{ company.kpp }}{% endif %}{% endif %}
+    {% if company.ogrn %}<br>ОГРН {{ company.ogrn }}{% endif %}
+    <br>{{ company.phone }}{% if company.email %} · {{ company.email }}{% endif %}
+  </div>
+</div>
+
+</body>
+</html>
