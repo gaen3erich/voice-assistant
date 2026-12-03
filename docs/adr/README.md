@@ -29,3 +29,4 @@
 | [ADR-0012](ADR-0012-windows-dev-environment.md) | Локальная среда разработки | Принято |
 | [ADR-0013](ADR-0013-no-transcript-mutation.md) | Нечёткая коррекция транскрипта | Отклонено |
 | [ADR-0014](ADR-0014-readonly-transcript.md) | Сырой транскрипт read-only, словарь в контексте | Принято |
+| [ADR-0015](ADR-0015-vps-production.md) | Прод — выделенный VPS с Docker Compose | Принято |

@@ -1,0 +1,47 @@
+services:
+  app:
+    build: .
+    image: ${APP_IMAGE:-voice-to-doc:local}
+    env_file:
+      - .env
+    restart: unless-stopped
+    expose:
+      - "8000"
+    volumes:
+      - ./var:/app/var
+      - ./tenants:/app/tenants:ro
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4)",
+        ]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:
+
+# Прод: app слушает только внутри docker-сети, наружу смотрит Caddy с TLS.
+# Состояние (SQLite и PDF) — в ./var на диске VPS (ADR-0009), конфиги клиентов — ./tenants.
