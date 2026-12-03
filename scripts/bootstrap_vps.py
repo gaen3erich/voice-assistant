@@ -77,7 +77,13 @@ def connect(host: str, port: int, user: str, *, password: str | None = None) -> 
 
 
 def upload_tree(sftp: paramiko.SFTPClient, local: Path, remote: str) -> None:
+    try:
+        sftp.stat(remote)
+    except FileNotFoundError:
+        sftp.mkdir(remote)
     for path in sorted(local.rglob("*")):
+        if "__pycache__" in path.parts or path.suffix == ".pyc":
+            continue
         rel = path.relative_to(local).as_posix()
         target = f"{remote}/{rel}"
         if path.is_dir():
@@ -176,11 +182,18 @@ def main() -> None:
     sftp = client.open_sftp()
     sftp.put(str(ROOT / "docker-compose.prod.yml"), f"{TARGET_DIR}/docker-compose.prod.yml")
     sftp.put(str(ROOT / "Caddyfile"), f"{TARGET_DIR}/Caddyfile")
+    sftp.put(str(ROOT / "Dockerfile"), f"{TARGET_DIR}/Dockerfile")
+    sftp.put(str(ROOT / "pyproject.toml"), f"{TARGET_DIR}/pyproject.toml")
+    sftp.put(str(ROOT / ".dockerignore"), f"{TARGET_DIR}/.dockerignore")
     sftp.put(str(prod_env), f"{TARGET_DIR}/.env")
     sftp.chmod(f"{TARGET_DIR}/.env", 0o600)
+    upload_tree(sftp, ROOT / "app", f"{TARGET_DIR}/app")
     upload_tree(sftp, ROOT / "tenants", f"{TARGET_DIR}/tenants")
     sftp.close()
     run(client, f"{sudo}chown -R deploy:deploy {TARGET_DIR}")
+    # Контейнер работает под uid 10001 (Dockerfile): каталог состояния должен
+    # принадлежать ему, иначе SQLite и PDF не создаются.
+    run(client, f"{sudo}chown -R 10001:10001 {TARGET_DIR}/var")
 
     print("5/7 сборка и запуск (может занять несколько минут)")
     run(

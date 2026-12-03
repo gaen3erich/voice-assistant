@@ -36,6 +36,12 @@ docker compose up --build
 `SESSION_SECRET` и токены тенантов обязательны; перед контейнером нужен HTTPS,
 если оставляете `COOKIE_SECURE=true`.
 
+## Прод
+
+<https://37.202.220.41.sslip.io/pwa/demo> — VPS с Docker Compose (`app` + Caddy).
+Пуш в `master` запускает GitHub Actions: сборка образа на сервере и перезапуск.
+Подробности — [docs/reference/deployment.md](docs/reference/deployment.md).
+
 ## Тесты
 
 ```powershell
