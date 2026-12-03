@@ -1,0 +1,52 @@
+name: deploy
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      VM_HOST: ${{ secrets.VM_HOST }}
+      VM_USER: ${{ secrets.VM_USER }}
+      VM_PORT: ${{ secrets.VM_PORT }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Настроить SSH
+        run: |
+          set -euo pipefail
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy
+          chmod 600 ~/.ssh/deploy
+          ssh-keyscan -p "${VM_PORT:-22}" -H "$VM_HOST" >> ~/.ssh/known_hosts
+
+      - name: Скопировать код
+        run: |
+          set -euo pipefail
+          rsync -az --delete \
+            --exclude='.git' --exclude='.env' --exclude='var' --exclude='.venv' \
+            --exclude='.secrets' --exclude='.tools' --exclude='.tmp' \
+            --exclude='__pycache__' --exclude='.pytest_cache' \
+            -e "ssh -i ~/.ssh/deploy -p ${VM_PORT:-22}" \
+            ./ "${VM_USER}@${VM_HOST}:/opt/voice-to-doc/"
+
+      - name: Собрать образ и перезапустить
+        run: |
+          set -euo pipefail
+          ssh -i ~/.ssh/deploy -p "${VM_PORT:-22}" "${VM_USER}@${VM_HOST}" \
+            "cd /opt/voice-to-doc && docker build -t voice-to-doc:${GITHUB_SHA} . && APP_IMAGE=voice-to-doc:${GITHUB_SHA} docker compose -f docker-compose.prod.yml up -d --wait --wait-timeout 180"
+
+      - name: Проверить приложение
+        run: |
+          set -euo pipefail
+          ssh -i ~/.ssh/deploy -p "${VM_PORT:-22}" "${VM_USER}@${VM_HOST}" \
+            "cd /opt/voice-to-doc && docker compose -f docker-compose.prod.yml exec -T app python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)\""

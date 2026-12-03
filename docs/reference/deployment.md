@@ -1,0 +1,67 @@
+# Развёртывание
+
+Прод — один VPS (Ubuntu 24.04) с Docker Compose: `app` и `caddy`. Состояние
+(SQLite и PDF) лежит в `/opt/voice-to-doc/var`, конфиги клиентов — в
+`/opt/voice-to-doc/tenants`. Схема — ADR-0015, доставка — ADR-0016.
+
+## Первый запуск
+
+1. Создайте `.secrets/vps.json`:
+
+   ```json
+   {"host": "1.2.3.4", "port": 22, "user": "root", "password": "..."}
+   ```
+
+2. Запустите настройку:
+
+   ```powershell
+   .\.venv\Scripts\python.exe scripts\bootstrap_vps.py
+   ```
+
+   Скрипт поставит Docker, создаст пользователя `deploy`, положит ключ,
+   включит firewall, соберёт stack, дождётся health и отключит вход по паролю.
+
+3. Добавьте секреты GitHub:
+
+   ```powershell
+   gh secret set SSH_PRIVATE_KEY --body (Get-Content .secrets\deploy_ed25519 -Raw)
+   gh secret set VM_HOST --body "1.2.3.4"
+   gh secret set VM_USER --body "deploy"
+   gh secret set VM_PORT --body "22"
+   ```
+
+4. Пуш в `master` запускает деплой.
+
+## Деплой
+
+GitHub Actions: `rsync` кода на VPS → `docker build -t voice-to-doc:<sha>` →
+`APP_IMAGE=<sha> docker compose up -d --wait` → проверка `/health`.
+
+`.env` на сервере не перезаписывается: rsync его исключает.
+
+## Откат
+
+```bash
+ssh deploy@<host>
+cd /opt/voice-to-doc
+APP_IMAGE=voice-to-doc:<предыдущий-sha> docker compose -f docker-compose.prod.yml up -d --wait
+```
+
+## Логи и состояние
+
+```bash
+cd /opt/voice-to-doc
+docker compose -f docker-compose.prod.yml logs -f app caddy
+ls -la var var/artifacts
+```
+
+## TLS
+
+Caddy自动ски выпускает сертификат Let's Encrypt на `DOMAIN` из `.env`
+(`<ip>.sslip.io`). Для своего домена: A-запись на IP VPS, поменять `DOMAIN`,
+`docker compose up -d caddy`.
+
+## Бэкап
+
+Ежедневный снапшот диска у провайдера. Дополнительно можно архивировать
+`var/` и `tenants/`; `.env` хранится отдельно и в бэкап кода не входит.

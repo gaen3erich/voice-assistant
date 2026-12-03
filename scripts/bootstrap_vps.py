@@ -145,7 +145,7 @@ def main() -> None:
     run(client, f"{sudo}apt-get update -y")
     run(
         client,
-        f"{sudo}env DEBIAN_FRONTEND=noninteractive apt-get install -y ca-certificates curl ufw",
+        f"{sudo}env DEBIAN_FRONTEND=noninteractive apt-get install -y ca-certificates curl ufw rsync",
     )
     if run(client, "command -v docker", check=False)[0] != 0:
         run(client, f"curl -fsSL https://get.docker.com | {sudo}sh", timeout=900)

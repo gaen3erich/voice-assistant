@@ -30,3 +30,4 @@
 | [ADR-0013](ADR-0013-no-transcript-mutation.md) | Нечёткая коррекция транскрипта | Отклонено |
 | [ADR-0014](ADR-0014-readonly-transcript.md) | Сырой транскрипт read-only, словарь в контексте | Принято |
 | [ADR-0015](ADR-0015-vps-production.md) | Прод — выделенный VPS с Docker Compose | Принято |
+| [ADR-0016](ADR-0016-vps-delivery.md) | Доставка на VPS через GitHub Actions | Принято |
