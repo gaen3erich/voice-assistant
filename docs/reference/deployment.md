@@ -4,6 +4,9 @@
 (SQLite и PDF) лежит в `/opt/voice-to-doc/var`, конфиги клиентов — в
 `/opt/voice-to-doc/tenants`. Схема — ADR-0015, доставка — ADR-0016.
 
+Текущий адрес: <https://app.pomogatika.ru>. Поддомен указывает A-записью на IP
+VPS; основной домен может находиться на другом IP.
+
 ## Первый запуск
 
 1. Создайте `.secrets/vps.json`:
@@ -57,9 +60,10 @@ ls -la var var/artifacts
 
 ## TLS
 
-Caddy自动ски выпускает сертификат Let's Encrypt на `DOMAIN` из `.env`
-(`<ip>.sslip.io`). Для своего домена: A-запись на IP VPS, поменять `DOMAIN`,
-`docker compose up -d caddy`.
+Caddy автоматически выпускает сертификат Let's Encrypt на `DOMAIN` из `.env`
+(сейчас `app.pomogatika.ru`). Смена домена: A-запись на IP VPS, `DOMAIN` в
+`.env`, `docker compose up -d caddy`; после смены домена подписку MAX нужно
+пересоздать.
 
 ## Бэкап
 

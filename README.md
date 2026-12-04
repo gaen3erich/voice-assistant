@@ -38,7 +38,7 @@ docker compose up --build
 
 ## Прод
 
-<https://37.202.220.41.sslip.io/pwa/demo> — VPS с Docker Compose (`app` + Caddy).
+<https://app.pomogatika.ru/pwa/demo> — VPS с Docker Compose (`app` + Caddy).
 Пуш в `master` запускает GitHub Actions: сборка образа на сервере и перезапуск.
 Подробности — [docs/reference/deployment.md](docs/reference/deployment.md).
 
