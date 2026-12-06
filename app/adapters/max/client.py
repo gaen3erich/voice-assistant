@@ -44,11 +44,13 @@ class MaxApiClient:
             verify=self._verify,
             headers={"Authorization": self.token},
             transport=transport,
+            follow_redirects=True,
         )
         self._external = httpx.AsyncClient(
             timeout=httpx.Timeout(timeout_sec),
             verify=self._verify,
             transport=transport,
+            follow_redirects=True,
         )
         self._upload_timeout = httpx.Timeout(upload_timeout_sec)
         self._audio_timeout = httpx.Timeout(timeout_sec)

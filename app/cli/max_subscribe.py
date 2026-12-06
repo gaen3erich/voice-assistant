@@ -7,7 +7,6 @@ from __future__ import annotations
 
 import argparse
 import asyncio
-import os
 
 from app.adapters.max.client import MaxApiClient
 from app.config import get_settings
@@ -25,8 +24,8 @@ async def run(tenant_id: str, url: str | None) -> int:
     if not secret:
         print(f"Нет секрета: {tenant.max_webhook_secret_env_name}")
         return 1
-    webhook_url = url or f"https://{os.environ.get('DOMAIN', '')}/webhooks/max/{tenant_id}"
-    if "://" not in webhook_url or "None" in webhook_url:
+    webhook_url = url or f"https://{settings.domain}/webhooks/max/{tenant_id}"
+    if "://" not in webhook_url or not settings.domain and not url:
         print("Укажите --url или DOMAIN в окружении")
         return 1
 

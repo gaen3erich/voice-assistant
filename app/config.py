@@ -31,6 +31,7 @@ class Settings(BaseSettings):
 
     app_env: str = "dev"
     log_level: str = "INFO"
+    domain: str = ""
 
     tenants_dir: Path = PROJECT_ROOT / "tenants"
     state_db_path: Path = PROJECT_ROOT / "var" / "state.db"

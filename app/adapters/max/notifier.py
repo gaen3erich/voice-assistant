@@ -29,7 +29,7 @@ class MaxNotifier:
         if job.channel is not Channel.MAX or not job.chat_id:
             return
         warnings = result.proposal.warnings
-        text = result.artifact.summary_text
+        text = result.artifact.summary_text or "Готово"
         if warnings:
             text += "\n\nПроверьте:\n" + "\n".join(f"— {warning}" for warning in warnings)
         filename = result.artifact.filename or f"{job.job_id}.pdf"
