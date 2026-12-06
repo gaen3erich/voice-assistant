@@ -9,11 +9,11 @@ Voice-to-Doc принимает голосовое сообщение или т�
 ## Поток данных
 
 ```text
-[Web PWA] -> сохранение аудио -> нормализация ffmpeg -> Nexara STT
-     -> LLM извлекает структуру по кандидатам прайса
+[Web PWA] [MAX bot] -> сохранение аудио -> нормализация ffmpeg -> Nexara STT
+     -> LLM извлекает структуру по кандидатам прайса (CSV или Google Sheets)
      -> pricing.py считает деньги на Decimal
      -> Jinja2-шаблон тенанта -> WeasyPrint -> PDF на диск
-     -> статус задачи и файл отдаются через API PWA
+     -> статус задачи и файл отдаются через API PWA или в чат MAX
 ```
 
 Каждый шаг — отдельный адаптер за контрактом из `app/core/ports.py`; ядро не
@@ -36,10 +36,15 @@ Voice-to-Doc принимает голосовое сообщение или т�
 | `app/adapters/stt/nexara.py` | Nexara STT |
 | `app/adapters/llm/openai_compat.py` | OpenAI-совместимое извлечение структуры |
 | `app/adapters/catalog/csv_loader.py` | CSV-прайс с hot-reload по mtime |
+| `app/adapters/catalog/google_sheets.py` | Google Sheets-прайс, кэш и fallback |
+| `app/adapters/max/` | MAX Bot API: клиент, webhook-сервис, уведомления |
 | `app/adapters/renderer/pdf_weasy.py` | Jinja2 + WeasyPrint, резюме и имя файла |
 | `app/adapters/channels/pwa.py` | HTTP-эндпоинты PWA |
+| `app/adapters/channels/max.py` | webhook MAX |
 | `app/adapters/channels/auth.py` | подпись сессий, проверка токена, rate-limit |
 | `app/jobs/runner.py` | фоновая очередь и семафор |
+| `app/jobs/catalog_sync.py` | фоновая синхронизация прайсов |
+| `app/cli/` | `catalog_refresh`, `max_subscribe` |
 | `app/jobs/maintenance.py` | уборка просроченных артефактов |
 | `app/storage/sqlite_repo.py` | SQLite: задачи, идемпотентность, TTL |
 | `app/static/pwa/` | одностраничный фронтенд без сборщиков |
@@ -51,12 +56,15 @@ Voice-to-Doc принимает голосовое сообщение или т�
 Этап 1 (спецификация §2): реализованы Web PWA, Nexara STT, извлечение через
 DeepSeek, детерминированные расчёты, PDF, асинхронные задачи, тесты.
 
+Этап 2: добавлены MAX-бот (webhook, аудио и текст, PDF в чат) и синхронизация
+прайса из Google Sheets с кэшем и fallback.
+
 Осознанно не реализовано:
 
 * карточка товара — модель `DocumentType.PRODUCT_CARD` объявлена, UI и пайплайн
   её не принимают;
-* адаптеры MAX, Telegram, Яндекс Телемост — только контракты `ports.py`;
-* загрузка прайса из Google Sheets — только `csv`;
+* адаптеры Telegram и Яндекс Телемост — только контракты `ports.py`;
+* Long Polling MAX в проде — рабочая схема только webhook;
 * внешняя очередь задач и несколько воркеров — задачи живут в процессе.
 
 ## Связанные решения

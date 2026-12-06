@@ -1,6 +1,6 @@
-"""Ð¡Ð¾ÑÑ‚Ð¾ÑÐ½Ð¸Ðµ Ð·Ð°Ð´Ð°Ñ‡ Ð² SQLite: Ð¸Ð´ÐµÐ¼Ð¿Ð¾Ñ‚ÐµÐ½Ñ‚Ð½Ð¾ÑÑ‚ÑŒ, ÑÑ‚Ð°Ð¿Ñ‹, TTL (ADR-0009).
+"""Состояние задач в SQLite: идемпотентность, этапы, TTL (ADR-0009).
 
-Ð‘Ð°Ð¹Ñ‚Ñ‹ PDF Ð·Ð´ÐµÑÑŒ Ð½Ðµ Ñ…Ñ€Ð°Ð½ÑÑ‚ÑÑ â€” Ñ‚Ð¾Ð»ÑŒÐºÐ¾ Ð¿ÑƒÑ‚ÑŒ Ðº Ñ„Ð°Ð¹Ð»Ñƒ Ð½Ð° Ð´Ð¸ÑÐºÐµ.
+Байты PDF здесь не хранятся — только путь к файлу на диске.
 """
 
 from __future__ import annotations
@@ -13,13 +13,15 @@ from pathlib import Path
 
 import aiosqlite
 
-from app.core.models import JobRecord, JobStage, JobStatus
+from app.core.models import Channel, JobRecord, JobStage, JobStatus
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS jobs (
     job_id             TEXT PRIMARY KEY,
     tenant_id          TEXT NOT NULL,
     idempotency_key    TEXT,
+    channel            TEXT NOT NULL DEFAULT 'pwa',
+    chat_id            TEXT,
     doc_type           TEXT NOT NULL,
     status             TEXT NOT NULL,
     stage              TEXT NOT NULL,
@@ -60,11 +62,15 @@ class SqliteJobStore:
 
     @staticmethod
     async def _ensure_columns(db: aiosqlite.Connection) -> None:
-        """Ð”Ð¾Ð³Ð¾Ð½ÑÑŽÑ‰Ð°Ñ Ð¼Ð¸Ð³Ñ€Ð°Ñ†Ð¸Ñ: `CREATE TABLE IF NOT EXISTS` Ð½Ðµ Ð´Ð¾Ð±Ð°Ð²Ð»ÑÐµÑ‚ Ð½Ð¾Ð²Ñ‹Ðµ ÐºÐ¾Ð»Ð¾Ð½ÐºÐ¸."""
+        """Догоняющая миграция: `CREATE TABLE IF NOT EXISTS` не добавляет новые колонки."""
         cursor = await db.execute("PRAGMA table_info(jobs)")
         existing = {row[1] for row in await cursor.fetchall()}
         if "summary_text" not in existing:
             await db.execute("ALTER TABLE jobs ADD COLUMN summary_text TEXT")
+        if "channel" not in existing:
+            await db.execute("ALTER TABLE jobs ADD COLUMN channel TEXT NOT NULL DEFAULT 'pwa'")
+        if "chat_id" not in existing:
+            await db.execute("ALTER TABLE jobs ADD COLUMN chat_id TEXT")
 
     @asynccontextmanager
     async def _connect(self):
@@ -82,15 +88,17 @@ class SqliteJobStore:
                 await db.execute(
                     """
                     INSERT INTO jobs (
-                        job_id, tenant_id, idempotency_key, doc_type, status, stage,
-                        transcript, summary_text, warnings, error, error_code, artifact_filename,
-                        artifact_path, created_at, updated_at, expires_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        job_id, tenant_id, idempotency_key, channel, chat_id, doc_type,
+                        status, stage, transcript, summary_text, warnings, error, error_code,
+                        artifact_filename, artifact_path, created_at, updated_at, expires_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         job.job_id,
                         job.tenant_id,
                         job.idempotency_key,
+                        job.channel.value,
+                        job.chat_id,
                         job.doc_type.value,
                         job.status.value,
                         job.stage.value,
@@ -178,25 +186,37 @@ class SqliteJobStore:
             )
             await db.commit()
 
-    async def fail_interrupted(self) -> int:
+    async def fail_interrupted(self) -> list[JobRecord]:
         async with self._connect() as db:
             cursor = await db.execute(
-                """
-                UPDATE jobs
-                   SET status = ?, error = ?, error_code = ?, updated_at = ?
-                 WHERE status IN (?, ?)
-                """,
-                (
-                    JobStatus.FAILED.value,
-                    "Ð¡ÐµÑ€Ð²Ð¸Ñ Ð¿ÐµÑ€ÐµÐ·Ð°Ð¿ÑƒÑ‰ÐµÐ½, Ð·Ð°Ð´Ð°Ñ‡Ð° Ð¿Ñ€ÐµÑ€Ð²Ð°Ð½Ð°",
-                    "interrupted",
-                    utcnow().isoformat(),
-                    JobStatus.QUEUED.value,
-                    JobStatus.RUNNING.value,
-                ),
+                "SELECT * FROM jobs WHERE status IN (?, ?)",
+                (JobStatus.QUEUED.value, JobStatus.RUNNING.value),
             )
+            rows = await cursor.fetchall()
+            interrupted = [_to_record(row) for row in rows]
+            if rows:
+                await db.execute(
+                    """
+                    UPDATE jobs
+                       SET status = ?, error = ?, error_code = ?, updated_at = ?
+                     WHERE status IN (?, ?)
+                    """,
+                    (
+                        JobStatus.FAILED.value,
+                        "Сервис перезапущен, задача прервана",
+                        "interrupted",
+                        utcnow().isoformat(),
+                        JobStatus.QUEUED.value,
+                        JobStatus.RUNNING.value,
+                    ),
+                )
+                await db.commit()
+            return interrupted
+
+    async def delete(self, job_id: str) -> None:
+        async with self._connect() as db:
+            await db.execute("DELETE FROM jobs WHERE job_id = ?", (job_id,))
             await db.commit()
-            return cursor.rowcount
 
     async def expire_before(self, cutoff: datetime) -> list[JobRecord]:
         async with self._connect() as db:
@@ -237,6 +257,8 @@ def _to_record(row: aiosqlite.Row) -> JobRecord:
         job_id=row["job_id"],
         tenant_id=row["tenant_id"],
         idempotency_key=row["idempotency_key"],
+        channel=Channel(row["channel"] or Channel.PWA.value),
+        chat_id=row["chat_id"],
         doc_type=row["doc_type"],
         status=row["status"],
         stage=row["stage"],

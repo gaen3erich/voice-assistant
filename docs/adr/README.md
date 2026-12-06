@@ -31,5 +31,5 @@
 | [ADR-0014](ADR-0014-readonly-transcript.md) | Сырой транскрипт read-only, словарь в контексте | Принято |
 | [ADR-0015](ADR-0015-vps-production.md) | Прод — выделенный VPS с Docker Compose | Принято |
 | [ADR-0016](ADR-0016-vps-delivery.md) | Доставка на VPS через GitHub Actions | Принято |
-| [ADR-0017](ADR-0017-max-bot-channel.md) | MAX-бот как второй канал (этап 2) | Предложено |
-| [ADR-0018](ADR-0018-google-sheets-catalog.md) | Синхронизация прайса из Google Sheets (этап 2) | Предложено |
+| [ADR-0017](ADR-0017-max-bot-channel.md) | MAX-бот как второй канал (этап 2) | Принято |
+| [ADR-0018](ADR-0018-google-sheets-catalog.md) | Синхронизация прайса из Google Sheets (этап 2) | Принято |

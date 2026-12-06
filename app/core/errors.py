@@ -122,3 +122,21 @@ class QueueFullError(AppError):
 class ValidationError(AppError):
     code = "validation_error"
     user_message = "Запрос заполнен неверно."
+
+
+class MaxError(AppError):
+    code = "max_error"
+    user_message = "Не удалось отправить ответ в MAX. Попробуйте позже."
+
+
+class MaxApiError(MaxError):
+    """Ошибка MAX API с машинным кодом (например, attachment.not.ready)."""
+
+    def __init__(self, message: str, *, api_code: str | None = None) -> None:
+        super().__init__(message)
+        self.api_code = api_code
+
+
+class MaxAuthError(MaxError):
+    code = "max_auth"
+    user_message = "MAX-бот не настроен. Сообщите администратору."

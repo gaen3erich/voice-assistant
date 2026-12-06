@@ -17,8 +17,12 @@ from fastapi.responses import JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
 from app.adapters.catalog.registry import TenantCatalogProvider
+from app.adapters.channels.max import router as max_router
 from app.adapters.channels.pwa import router as pwa_router
 from app.adapters.llm.openai_compat import OpenAICompatibleExtractor
+from app.adapters.max.notifier import MaxNotifier
+from app.adapters.max.registry import MaxClientRegistry
+from app.adapters.max.service import MaxService
 from app.adapters.renderer.pdf_weasy import WeasyPdfRenderer
 from app.adapters.stt.nexara import NexaraSTTProvider
 from app.config import PROJECT_ROOT, Settings, get_settings
@@ -27,6 +31,7 @@ from app.core.audio import AudioNormalizer, resolve_ffmpeg_binary
 from app.core.errors import AppError
 from app.core.pipeline import Pipeline
 from app.core.tenants import TenantRegistry
+from app.jobs.catalog_sync import catalog_sync_loop
 from app.jobs.maintenance import cleanup_loop
 from app.jobs.runner import JobRunner
 from app.logging_setup import configure_logging, correlation_id
@@ -95,6 +100,7 @@ def create_app(
     stt=None,
     llm=None,
     renderer=None,
+    max_clients=None,
 ) -> FastAPI:
     settings = settings or get_settings()
     configure_logging(settings.log_level)
@@ -105,12 +111,17 @@ def create_app(
     stt_provider = stt or build_stt(settings)
     llm_provider = llm or build_llm(settings)
     renderer = renderer or WeasyPdfRenderer(settings.render_timeout_sec)
+    catalog = TenantCatalogProvider(
+        registry,
+        cache_dir=settings.catalog_cache_dir,
+        refresh_sec=settings.catalog_refresh_sec,
+    )
 
     pipeline = Pipeline(
         stt=stt_provider,
         llm=llm_provider,
         renderer=renderer,
-        catalog=TenantCatalogProvider(registry),
+        catalog=catalog,
         audio_normalizer=AudioNormalizer(
             ffmpeg_bin=resolve_ffmpeg_binary(settings.ffmpeg_bin),
             max_bytes=settings.max_audio_mb * 1024 * 1024,
@@ -120,7 +131,21 @@ def create_app(
         ),
         silence_peak=settings.audio_silence_peak,
     )
-    runner = JobRunner(pipeline=pipeline, store=store, registry=registry, settings=settings)
+    max_clients = max_clients or MaxClientRegistry(registry, settings)
+    runner = JobRunner(
+        pipeline=pipeline,
+        store=store,
+        registry=registry,
+        settings=settings,
+        notifier=MaxNotifier(max_clients),
+    )
+    max_service = MaxService(
+        registry=registry,
+        store=store,
+        runner=runner,
+        clients=max_clients,
+        settings=settings,
+    )
 
     @asynccontextmanager
     async def lifespan(_: FastAPI):
@@ -129,13 +154,19 @@ def create_app(
         await store.init()
         await runner.start()
         janitor = asyncio.create_task(cleanup_loop(store, settings))
+        catalog_sync = asyncio.create_task(
+            catalog_sync_loop(catalog, settings.catalog_refresh_sec)
+        )
         try:
             yield
         finally:
-            janitor.cancel()
-            with suppress(asyncio.CancelledError):
-                await janitor
+            for task in (janitor, catalog_sync):
+                task.cancel()
+                with suppress(asyncio.CancelledError):
+                    await task
             await runner.stop()
+            await catalog.aclose()
+            await max_clients.aclose()
             for provider in (stt_provider, llm_provider):
                 close = getattr(provider, "aclose", None)
                 if close is not None:
@@ -152,6 +183,7 @@ def create_app(
         runner=runner,
         signer=SessionSigner(settings.require_secret("session_secret"), settings.cookie_max_age_sec),
         limiter=LoginRateLimiter(settings.login_rate_limit_per_min),
+        max=max_service,
     )
 
     @app.exception_handler(AppError)
@@ -239,4 +271,5 @@ def create_app(
         app.mount("/static", StaticFiles(directory=static_dir), name="static")
 
     app.include_router(pwa_router)
+    app.include_router(max_router)
     return app

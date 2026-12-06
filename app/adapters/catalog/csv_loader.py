@@ -1,9 +1,10 @@
-"""Прайс тенанта из CSV с перечитыванием по времени изменения файла."""
+"""Прайс тенанта из CSV: локальный файл и общий парсер для Google Sheets."""
 
 from __future__ import annotations
 
 import asyncio
 import csv
+import io
 import re
 import threading
 from decimal import Decimal, InvalidOperation
@@ -18,7 +19,7 @@ ALIAS_SEPARATORS = re.compile(r"[|;]")
 
 
 def parse_price(raw: str) -> Decimal:
-    """Принимает «1 234,50», «1234.5», «1 234.50 ₽»."""
+    """Принимает «1 234,50», «1234.5», «1 234.50 ₽», в том числе с `\\xa0`."""
     cleaned = raw.strip().replace("\u00a0", "").replace(" ", "")
     cleaned = cleaned.replace(",", ".")
     cleaned = re.sub(r"[^0-9.\-]", "", cleaned)
@@ -26,6 +27,61 @@ def parse_price(raw: str) -> Decimal:
         return Decimal(cleaned)
     except InvalidOperation as exc:
         raise TenantConfigError(f"Не удалось разобрать цену: {raw!r}") from exc
+
+
+def parse_catalog_csv(text: str, source_name: str = "catalog.csv") -> list[CatalogItem]:
+    """Разбирает CSV-прайс из строки; общий код для файла и Google Sheets."""
+    reader = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
+    fieldnames = {name.strip().lower() for name in (reader.fieldnames or [])}
+    missing = REQUIRED_COLUMNS - fieldnames
+    if missing:
+        raise TenantConfigError(
+            f"В прайсе {source_name} нет колонок: {', '.join(sorted(missing))}"
+        )
+
+    items: list[CatalogItem] = []
+    seen: set[str] = set()
+    for line_number, row in enumerate(reader, start=2):
+        normalized = {
+            (key or "").strip().lower(): (value or "").strip()
+            for key, value in row.items()
+            if key is not None
+        }
+        sku = normalized.get("sku", "")
+        name = normalized.get("name", "")
+        if not sku and not name:
+            continue
+        if not sku or not name:
+            raise TenantConfigError(f"Прайс {source_name}, строка {line_number}: нет sku или названия")
+        if sku in seen:
+            raise TenantConfigError(f"Прайс {source_name}, строка {line_number}: дубль sku {sku}")
+        seen.add(sku)
+
+        aliases = [
+            alias.strip()
+            for alias in ALIAS_SEPARATORS.split(normalized.get("aliases", ""))
+            if alias.strip()
+        ]
+        try:
+            price = parse_price(normalized.get("price", ""))
+        except TenantConfigError as exc:
+            raise TenantConfigError(
+                f"Прайс {source_name}, строка {line_number}: {exc}"
+            ) from exc
+
+        items.append(
+            CatalogItem(
+                sku=sku,
+                name=name,
+                unit=normalized.get("unit") or "шт",
+                price=price,
+                aliases=aliases,
+            )
+        )
+
+    if not items:
+        raise TenantConfigError(f"Прайс {source_name} пуст")
+    return items
 
 
 class CsvCatalogProvider:
@@ -57,47 +113,5 @@ class CsvCatalogProvider:
             return list(items)
 
     def _read(self) -> list[CatalogItem]:
-        with self.path.open("r", encoding="utf-8-sig", newline="") as handle:
-            reader = csv.DictReader(handle)
-            fieldnames = {name.strip().lower() for name in (reader.fieldnames or [])}
-            missing = REQUIRED_COLUMNS - fieldnames
-            if missing:
-                raise TenantConfigError(
-                    f"В прайсе {self.path.name} нет колонок: {', '.join(sorted(missing))}"
-                )
-
-            items: list[CatalogItem] = []
-            seen: set[str] = set()
-            for line_number, row in enumerate(reader, start=2):
-                normalized = {
-                    (key or "").strip().lower(): (value or "").strip()
-                    for key, value in row.items()
-                }
-                sku = normalized.get("sku", "")
-                name = normalized.get("name", "")
-                if not sku and not name:
-                    continue
-                if not sku or not name:
-                    raise TenantConfigError(f"Прайс, строка {line_number}: нет sku или названия")
-                if sku in seen:
-                    raise TenantConfigError(f"Прайс, строка {line_number}: дубль sku {sku}")
-                seen.add(sku)
-
-                aliases = [
-                    alias.strip()
-                    for alias in ALIAS_SEPARATORS.split(normalized.get("aliases", ""))
-                    if alias.strip()
-                ]
-                items.append(
-                    CatalogItem(
-                        sku=sku,
-                        name=name,
-                        unit=normalized.get("unit") or "шт",
-                        price=parse_price(normalized.get("price", "")),
-                        aliases=aliases,
-                    )
-                )
-
-        if not items:
-            raise TenantConfigError(f"Прайс {self.path.name} пуст")
-        return items
+        text = self.path.read_text(encoding="utf-8-sig")
+        return parse_catalog_csv(text, self.path.name)

@@ -36,6 +36,11 @@ tenants/<tenant_id>/
 | `providers.llm` | строка | `openai_compat` |
 | `channels.pwa.access_token_env` | строка | имя переменной с кодом доступа PWA |
 | `channels.pwa.enabled` | bool | зарезервировано под будущие каналы |
+| `channels.max.enabled` | bool | включает webhook MAX |
+| `channels.max.bot_token_env` | строка | имя переменной с токеном MAX-бота |
+| `channels.max.webhook_secret_env` | строка | имя переменной с секретом webhook |
+| `channels.max.allowed_chat_ids` | список | разрешённые чаты MAX |
+| `channels.max.allowed_user_ids` | список | необязательное сужение по отправителям |
 
 Секреты в YAML не хранятся — только имена переменных окружения.
 
@@ -79,6 +84,28 @@ TENANT_DEMO_PWA_TOKEN=<сгенерированное-значение>
   и попадает в подсказку LLM.
 * Дубли `sku` и пустые `sku`/`name` — ошибка конфигурации с номером строки.
 * Файл перечитывается при изменении `mtime`; сервис перезапускать не нужно.
+
+## Google Sheets
+
+```yaml
+catalog:
+  type: "google_sheets_csv"
+  source: "https://docs.google.com/spreadsheets/d/<id>/export?format=csv&gid=0"
+```
+
+* В Google Sheets: «Доступ» → «Все, у кого есть ссылка — Читатель» (или
+  «Опубликовать в интернете» → CSV).
+* Основная ссылка — `export?format=csv`: правки видны сразу, без кэша
+  публикации Google.
+* TTL кэша — `CATALOG_REFRESH_SEC` (по умолчанию 300 с); фоновая задача
+  обновляет каталоги, повторный запрос идёт только при истечении TTL.
+* Последний удачный CSV лежит в `var/catalog_cache/<tenant_id>.csv`; при сбое
+  Google или битой строке заказы работают по нему.
+* Принудительное обновление:
+  `python -m app.cli.catalog_refresh --tenant <id>` (в контейнере —
+  `docker compose exec -T app python -m app.cli.catalog_refresh --tenant <id>`).
+* Ответ `text/html` от Google (страница входа) считается ошибкой доступа, а не
+  прайсом; невалидный лист не заменяет последний удачный кэш.
 
 ## `prompt_override.txt`
 

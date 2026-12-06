@@ -37,11 +37,13 @@ class JobRunner:
         store: SqliteJobStore,
         registry: TenantRegistry,
         settings: Settings,
+        notifier=None,
     ) -> None:
         self.pipeline = pipeline
         self.store = store
         self.registry = registry
         self.settings = settings
+        self.notifier = notifier
         self._semaphore = asyncio.Semaphore(settings.max_concurrent_jobs)
         self._tasks: set[asyncio.Task[None]] = set()
         self._pending: dict[str, PendingJob] = {}
@@ -56,7 +58,8 @@ class JobRunner:
     async def start(self) -> None:
         failed = await self.store.fail_interrupted()
         if failed:
-            logger.warning("прерванные задачи помечены ошибкой", extra={"count": failed})
+            logger.warning("прерванные задачи помечены ошибкой", extra={"count": len(failed)})
+            await self._safe_notify("interrupted", failed)
         shutil.rmtree(self.settings.tmp_dir, ignore_errors=True)
         self.settings.tmp_dir.mkdir(parents=True, exist_ok=True)
 
@@ -77,6 +80,7 @@ class JobRunner:
 
     async def _run(self, pending: PendingJob) -> None:
         job_id = pending.job.job_id
+        await self._safe_notify("ack", pending)
         async with self._semaphore:
             try:
                 tenant = self.registry.load(pending.job.tenant_id)
@@ -105,6 +109,7 @@ class JobRunner:
                     artifact_path=str(target),
                     expires_at=expires_at,
                 )
+                await self._safe_notify("completed", pending, result)
                 logger.info(
                     "задача завершена",
                     extra={
@@ -119,6 +124,7 @@ class JobRunner:
                     extra={"job_id": job_id, "error_code": exc.code, "error": str(exc)},
                 )
                 await self.store.fail(job_id, error=exc.user_message, error_code=exc.code)
+                await self._safe_notify("failed", pending, exc.user_message)
             except asyncio.CancelledError:
                 await self.store.fail(
                     job_id, error="Сервис остановлен", error_code="cancelled"
@@ -131,7 +137,21 @@ class JobRunner:
                     error="Внутренняя ошибка сервиса. Попробуйте ещё раз.",
                     error_code="internal_error",
                 )
+                await self._safe_notify(
+                    "failed", pending, "Внутренняя ошибка сервиса. Попробуйте ещё раз."
+                )
             finally:
                 self._pending.pop(job_id, None)
                 if pending.audio_path:
                     pending.audio_path.unlink(missing_ok=True)
+
+    async def _safe_notify(self, method_name: str, *args) -> None:
+        if self.notifier is None:
+            return
+        method = getattr(self.notifier, method_name, None)
+        if method is None:
+            return
+        try:
+            await method(*args)
+        except Exception:  # noqa: BLE001 - сбой уведомления не должен ломать задачу
+            logger.exception("ошибка уведомления", extra={"notify": method_name})

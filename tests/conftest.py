@@ -25,6 +25,7 @@ def settings(tmp_path) -> Settings:
         state_db_path=tmp_path / "state.db",
         artifacts_dir=tmp_path / "artifacts",
         tmp_dir=tmp_path / "tmp",
+        catalog_cache_dir=tmp_path / "catalog_cache",
         session_secret="test-session-secret",
         cookie_secure=False,
         nexara_api_key="test-nexara-key",

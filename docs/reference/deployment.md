@@ -65,6 +65,31 @@ Caddy автоматически выпускает сертификат Let's E
 `.env`, `docker compose up -d caddy`; после смены домена подписку MAX нужно
 пересоздать.
 
+## Прайс Google Sheets
+
+TTL кэша — `CATALOG_REFRESH_SEC` в `.env`. Принудительное обновление:
+
+```bash
+cd /opt/voice-to-doc
+docker compose -f docker-compose.prod.yml exec -T app \
+  python -m app.cli.catalog_refresh --tenant demo
+```
+
+Кэш последнего удачного прайса — `var/catalog_cache/<tenant_id>.csv`.
+
+## MAX-бот
+
+Подписка на webhook (после смены домена — повторно):
+
+```bash
+cd /opt/voice-to-doc
+docker compose -f docker-compose.prod.yml exec -T app \
+  python -m app.cli.max_subscribe --tenant demo
+```
+
+Сертификат Минцифры лежит в образе: `deploy/certs/russian_trusted_root_ca.pem`.
+Протокол и ограничения — [max.md](max.md).
+
 ## Бэкап
 
 Ежедневный снапшот диска у провайдера. Дополнительно можно архивировать

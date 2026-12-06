@@ -130,6 +130,8 @@ class JobRecord(BaseModel):
     job_id: str
     tenant_id: str
     idempotency_key: str | None = None
+    channel: Channel = Channel.PWA
+    chat_id: str | None = None
     doc_type: DocumentType = DocumentType.PROPOSAL
     status: JobStatus = JobStatus.QUEUED
     stage: JobStage = JobStage.QUEUED

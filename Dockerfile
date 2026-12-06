@@ -32,6 +32,7 @@ RUN python -c "import tomllib, pathlib; print('\n'.join(tomllib.loads(pathlib.Pa
     && pip install --no-cache-dir -r /tmp/requirements.txt
 
 COPY tenants ./tenants
+COPY deploy/certs ./deploy/certs
 
 RUN mkdir -p /app/var/artifacts /app/var/tmp \
     && useradd --create-home --uid 10001 app \

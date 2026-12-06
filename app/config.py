@@ -36,6 +36,8 @@ class Settings(BaseSettings):
     state_db_path: Path = PROJECT_ROOT / "var" / "state.db"
     artifacts_dir: Path = PROJECT_ROOT / "var" / "artifacts"
     tmp_dir: Path = PROJECT_ROOT / "var" / "tmp"
+    catalog_cache_dir: Path = PROJECT_ROOT / "var" / "catalog_cache"
+    catalog_refresh_sec: int = Field(default=300, gt=0)
 
     max_audio_mb: int = Field(default=20, gt=0)
     max_audio_duration_sec: int = Field(default=300, gt=0)
@@ -66,6 +68,15 @@ class Settings(BaseSettings):
     login_rate_limit_per_min: int = Field(default=10, gt=0)
     render_timeout_sec: int = Field(default=20, gt=0)
 
+    # MAX — ADR-0017
+    max_transport: str = "webhook"
+    max_base_url: str = "https://platform-api2.max.ru"
+    max_http_timeout_sec: int = Field(default=20, gt=0)
+    max_upload_timeout_sec: int = Field(default=30, gt=0)
+    max_audio_timeout_sec: int = Field(default=20, gt=0)
+    max_audio_max_bytes: int = Field(default=20 * 1024 * 1024, gt=0)
+    max_ca_bundle: Path = PROJECT_ROOT / "deploy" / "certs" / "russian_trusted_root_ca.pem"
+
     @field_validator("log_level")
     @classmethod
     def _upper_log_level(cls, value: str) -> str:
@@ -75,6 +86,7 @@ class Settings(BaseSettings):
         self.state_db_path.parent.mkdir(parents=True, exist_ok=True)
         self.artifacts_dir.mkdir(parents=True, exist_ok=True)
         self.tmp_dir.mkdir(parents=True, exist_ok=True)
+        self.catalog_cache_dir.mkdir(parents=True, exist_ok=True)
 
     @property
     def is_dev(self) -> bool:

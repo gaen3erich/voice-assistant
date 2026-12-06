@@ -60,6 +60,7 @@ class ChannelSettings(BaseModel):
     enabled: bool = False
     access_token_env: str | None = None
     bot_token_env: str | None = None
+    webhook_secret_env: str | None = None
     allowed_chat_ids: list[str] = Field(default_factory=list)
     allowed_user_ids: list[str] = Field(default_factory=list)
 
@@ -109,6 +110,26 @@ class TenantConfig(BaseModel):
         """Токен доступа PWA читается только из окружения."""
         token = os.environ.get(self.pwa_token_env_name, "").strip()
         return token
+
+    @property
+    def max_token_env_name(self) -> str:
+        return (
+            self.channels.max.bot_token_env
+            or f"TENANT_{self.tenant_id.upper().replace('-', '_')}_MAX_TOKEN"
+        )
+
+    @property
+    def max_webhook_secret_env_name(self) -> str:
+        return (
+            self.channels.max.webhook_secret_env
+            or f"TENANT_{self.tenant_id.upper().replace('-', '_')}_MAX_WEBHOOK_SECRET"
+        )
+
+    def max_token(self) -> str:
+        return os.environ.get(self.max_token_env_name, "").strip()
+
+    def max_webhook_secret(self) -> str:
+        return os.environ.get(self.max_webhook_secret_env_name, "").strip()
 
     def catalog_path(self) -> Path:
         source = Path(self.catalog.source)

@@ -95,7 +95,8 @@ async def test_fail_and_interrupted(tmp_path) -> None:
     assert failed.error_code == "extraction_error"
 
     queued, _ = await store.create_or_get(make_job(key="q"))
-    assert await store.fail_interrupted() == 1
+    interrupted = await store.fail_interrupted()
+    assert [job.job_id for job in interrupted] == [queued.job_id]
     assert (await store.get(queued.job_id)).status is JobStatus.FAILED
 
 
