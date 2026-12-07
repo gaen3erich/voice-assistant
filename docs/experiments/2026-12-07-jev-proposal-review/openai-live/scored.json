@@ -1,0 +1,1571 @@
+[
+  {
+    "id": "sever_3_plural/next_agent_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.97
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "sever_exact/next_agent_demo/3",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.55,
+      "quantities_accurate": 0.01,
+      "pricing_accurate": 0.21,
+      "completeness": 0.31
+    },
+    "flagged": [
+      "recipient_accurate",
+      "quantities_accurate",
+      "pricing_accurate",
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "recipient_accurate",
+      "quantities_accurate"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [
+          "recipient_accurate"
+        ],
+        "candidate": {
+          "recipient": "Компания Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": 3,
+              "unit": "шт",
+              "price": "1499.90",
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": null
+        },
+        "seconds": 3.154
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "recipient",
+              "quote": "Для компании Север"
+            },
+            {
+              "field": "items[0].quantity",
+              "quote": "3 настольные светодиодные лампы"
+            }
+          ]
+        },
+        "seconds": 9.522
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "recipient",
+              "quote": "Для компании Север 3 настольные светодиодные лампы."
+            },
+            {
+              "field": "items[0].quantity",
+              "quote": "3 настольные светодиодные лампы"
+            }
+          ]
+        },
+        "seconds": 4.661
+      }
+    }
+  },
+  {
+    "id": "sever_company_last/short_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.72
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": 3,
+              "unit": "шт",
+              "price": 1499.9,
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": null
+        },
+        "seconds": 2.653
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 6.305
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 2.902
+      }
+    }
+  },
+  {
+    "id": "sever_3_same_number/next_agent_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 1.0
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "sever_singular/next_agent_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.99
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [
+      "recipient_accurate"
+    ],
+    "reviews": {}
+  },
+  {
+    "id": "sever_punctuation/next_agent_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.79
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": 3,
+              "unit": "шт",
+              "price": "1499.90",
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": null
+        },
+        "seconds": 3.581
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 2.424
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 4.811
+      }
+    }
+  },
+  {
+    "id": "sever_eleven/short_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.83,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.68,
+      "completeness": 0.85
+    },
+    "flagged": [
+      "pricing_accurate"
+    ],
+    "routed": true,
+    "initial": [],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": 11,
+              "unit": "шт",
+              "price": "2190.00",
+              "discount": 0
+            }
+          ],
+          "global_discount": 5,
+          "delivery": "5 рабочих дней",
+          "payment": null
+        },
+        "seconds": 2.911
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "11",
+              "unit": "шт",
+              "price": "2.19E+3",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "5",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 5.039
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "11",
+              "unit": "шт",
+              "price": "2.19E+3",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "5",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 4.429
+      }
+    }
+  },
+  {
+    "id": "sever_two_skus/next_agent_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.95,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.97,
+      "completeness": 0.67
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": 3,
+              "unit": "шт",
+              "price": 1499.9,
+              "discount": 0
+            },
+            {
+              "sku": "CH-400",
+              "quantity": 2,
+              "unit": "шт",
+              "price": 18990.0,
+              "discount": 7
+            }
+          ],
+          "global_discount": 4,
+          "delivery": "5 рабочих дней",
+          "payment": null
+        },
+        "seconds": 3.927
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "1.899E+4",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "4",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 7.272
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "1.899E+4",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "4",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 4.594
+      }
+    }
+  },
+  {
+    "id": "sever_exact/short_demo/2",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.91,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.93
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "vektor_boundary/next_agent_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.98,
+      "completeness": 0.85
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [
+      "recipient_accurate"
+    ],
+    "reviews": {}
+  },
+  {
+    "id": "sever_3_singular/short_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.95
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "vektor_boundary/short_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.86,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.5
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Вектор",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": 3,
+              "unit": "шт",
+              "price": 1499.9,
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": null
+        },
+        "seconds": 2.795
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Вектор",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 3.627
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Вектор",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.9",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 2.368
+      }
+    }
+  },
+  {
+    "id": "sever_words/next_agent_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.89
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "sever_ambiguous/next_agent_demo/1",
+    "split": "diagnostic",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 0.96,
+      "pricing_accurate": 1.0,
+      "completeness": 0.94
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": null,
+    "reviews": {}
+  },
+  {
+    "id": "sever_words/short_demo/1",
+    "split": "holdout",
+    "source": "archive",
+    "scores": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.76
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "pricing_accurate"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": 3,
+              "unit": "шт",
+              "price": 1499.9,
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": null
+        },
+        "seconds": 1.601
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.90",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "items[0].price",
+              "quote": "Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек."
+            }
+          ]
+        },
+        "seconds": 4.732
+      },
+      "C": {
+        "status": "ok",
+        "errors": [
+          "pricing_accurate"
+        ],
+        "candidate": {
+          "recipient": "Север",
+          "items": [
+            {
+              "sku": "LM-900",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "1499.99",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": null,
+          "decision": "confirm",
+          "evidence": []
+        },
+        "seconds": 3.325
+      }
+    }
+  },
+  {
+    "id": "chairs/control",
+    "split": "calibration",
+    "source": "control",
+    "scores": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.97,
+      "completeness": 0.99
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "chairs/quantity",
+    "split": "calibration",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 0.96,
+      "quantities_accurate": 0.98,
+      "pricing_accurate": 0.94,
+      "completeness": 0.77
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "quantities_accurate"
+    ],
+    "reviews": {}
+  },
+  {
+    "id": "chairs/delivery",
+    "split": "calibration",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.98,
+      "completeness": 0.45
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "completeness"
+    ],
+    "reviews": {}
+  },
+  {
+    "id": "chairs/payment",
+    "split": "calibration",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.97,
+      "completeness": 0.06
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "completeness"
+    ],
+    "reviews": {}
+  },
+  {
+    "id": "desks/control",
+    "split": "calibration",
+    "source": "control",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.99
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "desks/price",
+    "split": "calibration",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.01,
+      "completeness": 0.36
+    },
+    "flagged": [
+      "pricing_accurate",
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "pricing_accurate"
+    ],
+    "reviews": {}
+  },
+  {
+    "id": "desks/recipient",
+    "split": "calibration",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 0.06,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.93
+    },
+    "flagged": [
+      "recipient_accurate"
+    ],
+    "routed": true,
+    "initial": [
+      "recipient_accurate"
+    ],
+    "reviews": {}
+  },
+  {
+    "id": "rent/control",
+    "split": "holdout",
+    "source": "control",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.9,
+      "completeness": 0.99
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "rent/quantity",
+    "split": "holdout",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 0.15,
+      "pricing_accurate": 0.58,
+      "completeness": 0.12
+    },
+    "flagged": [
+      "quantities_accurate",
+      "pricing_accurate",
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "quantities_accurate"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": 2.5,
+              "unit": "час",
+              "price": 2300.0,
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": "Предоплата 30%"
+        },
+        "seconds": 3.432
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": "2.5",
+              "unit": "час",
+              "price": "2.3E+3",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": "предоплата 30%",
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "items[0].quantity",
+              "quote": "на два с половиной часа"
+            }
+          ]
+        },
+        "seconds": 4.218
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": "2.5",
+              "unit": "час",
+              "price": "2.3E+3",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": "предоплата 30%",
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "items[0].quantity",
+              "quote": "на два с половиной часа"
+            }
+          ]
+        },
+        "seconds": 2.693
+      }
+    }
+  },
+  {
+    "id": "rent/price",
+    "split": "holdout",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.05,
+      "completeness": 0.6
+    },
+    "flagged": [
+      "pricing_accurate",
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "pricing_accurate"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": 2.5,
+              "unit": "час",
+              "price": 2300.0,
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": "Предоплата 30%"
+        },
+        "seconds": 3.091
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": "2.5",
+              "unit": "час",
+              "price": "2300",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": "предоплата 30%",
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "items[0].price",
+              "quote": "по 2300 рублей в час"
+            }
+          ]
+        },
+        "seconds": 4.405
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": "2.5",
+              "unit": "час",
+              "price": "2300",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": "предоплата 30%",
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "items[0].price",
+              "quote": "по 2300 рублей в час"
+            }
+          ]
+        },
+        "seconds": 3.431
+      }
+    }
+  },
+  {
+    "id": "rent/payment",
+    "split": "holdout",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.38,
+      "completeness": 0.15
+    },
+    "flagged": [
+      "pricing_accurate",
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "completeness"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": 2.5,
+              "unit": "час",
+              "price": "2300.00",
+              "discount": 0
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "5 рабочих дней",
+          "payment": "Предоплата 30%"
+        },
+        "seconds": 3.231
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": "2.5",
+              "unit": "час",
+              "price": "2.3E+3",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": "Предоплата 30%",
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "payment",
+              "quote": "Предоплата 30%."
+            }
+          ]
+        },
+        "seconds": 4.21
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Ирина",
+          "items": [
+            {
+              "sku": "AS-1100",
+              "quantity": "2.5",
+              "unit": "час",
+              "price": "2.3E+3",
+              "discount": "0"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "5 рабочих дней",
+          "payment": "Предоплата 30%",
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "payment",
+              "quote": "Предоплата 30%."
+            }
+          ]
+        },
+        "seconds": 5.96
+      }
+    }
+  },
+  {
+    "id": "discount/control",
+    "split": "holdout",
+    "source": "control",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.9,
+      "completeness": 1.0
+    },
+    "flagged": [],
+    "routed": false,
+    "initial": [],
+    "reviews": {}
+  },
+  {
+    "id": "discount/scope",
+    "split": "holdout",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.02,
+      "completeness": 0.11
+    },
+    "flagged": [
+      "pricing_accurate",
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "pricing_accurate"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": 3,
+              "unit": "шт",
+              "price": 4590.0,
+              "discount": 0
+            },
+            {
+              "sku": "CH-400",
+              "quantity": 2,
+              "unit": "шт",
+              "price": 9000.0,
+              "discount": 7
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "В пятницу",
+          "payment": null
+        },
+        "seconds": 3.913
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "4.59E+3",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "9E+3",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "в пятницу",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "global_discount",
+              "quote": "Скидка 7% только на кресла."
+            }
+          ]
+        },
+        "seconds": 4.507
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "4.59E+3",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "9E+3",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "в пятницу",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "global_discount",
+              "quote": "Скидка 7% только на кресла."
+            }
+          ]
+        },
+        "seconds": 5.221
+      }
+    }
+  },
+  {
+    "id": "discount/missing_item",
+    "split": "holdout",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 0.69,
+      "pricing_accurate": 0.01,
+      "completeness": 0.0
+    },
+    "flagged": [
+      "quantities_accurate",
+      "pricing_accurate",
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "completeness"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": 3,
+              "unit": "шт",
+              "price": 4590.0,
+              "discount": 0
+            },
+            {
+              "sku": "CH-400",
+              "quantity": 2,
+              "unit": "шт",
+              "price": 9000.0,
+              "discount": 7
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "В пятницу",
+          "payment": null
+        },
+        "seconds": 3.643
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "4.59E+3",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "9000",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "в пятницу",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "items[1]",
+              "quote": "два кресла Босс по 9000 за штуку"
+            },
+            {
+              "field": "items[1].discount",
+              "quote": "Скидка 7% только на кресла."
+            }
+          ]
+        },
+        "seconds": 7.815
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "4.59E+3",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "9000",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "в пятницу",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "items[1]",
+              "quote": "два кресла Босс по 9000 за штуку"
+            },
+            {
+              "field": "items[1].discount",
+              "quote": "Скидка 7% только на кресла."
+            }
+          ]
+        },
+        "seconds": 5.45
+      }
+    }
+  },
+  {
+    "id": "discount/delivery",
+    "split": "holdout",
+    "source": "mutation",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.82,
+      "completeness": 0.4
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [
+      "completeness"
+    ],
+    "reviews": {
+      "A": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": 3,
+              "unit": "шт",
+              "price": 4590.0,
+              "discount": 0
+            },
+            {
+              "sku": "CH-400",
+              "quantity": 2,
+              "unit": "шт",
+              "price": 9000.0,
+              "discount": 7
+            }
+          ],
+          "global_discount": 0,
+          "delivery": "В пятницу",
+          "payment": null
+        },
+        "seconds": 3.799
+      },
+      "B": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "4.59E+3",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "9E+3",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "в пятницу",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "delivery",
+              "quote": "Поставка в пятницу."
+            }
+          ]
+        },
+        "seconds": 3.953
+      },
+      "C": {
+        "status": "ok",
+        "errors": [],
+        "candidate": {
+          "recipient": "Альта",
+          "items": [
+            {
+              "sku": "CH-300",
+              "quantity": "3",
+              "unit": "шт",
+              "price": "4.59E+3",
+              "discount": "0"
+            },
+            {
+              "sku": "CH-400",
+              "quantity": "2",
+              "unit": "шт",
+              "price": "9E+3",
+              "discount": "7"
+            }
+          ],
+          "global_discount": "0",
+          "delivery": "в пятницу",
+          "payment": null,
+          "decision": "correct",
+          "evidence": [
+            {
+              "field": "delivery",
+              "quote": "Поставка в пятницу."
+            }
+          ]
+        },
+        "seconds": 4.78
+      }
+    }
+  },
+  {
+    "id": "chairs/stt_loss",
+    "split": "diagnostic",
+    "source": "stt_loss",
+    "scores": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.99,
+      "completeness": 0.47
+    },
+    "flagged": [
+      "completeness"
+    ],
+    "routed": true,
+    "initial": [],
+    "reviews": {}
+  }
+]

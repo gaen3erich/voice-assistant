@@ -1,0 +1,53 @@
+[
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "kopecks",
+    "baseline": {
+      "attempt": 1,
+      "elapsed_sec": 5.0497,
+      "response_bytes": 803,
+      "transcript": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "1c88f2a49c1b",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false
+    },
+    "words": {
+      "attempt": 2,
+      "elapsed_sec": 35.9404,
+      "response_bytes": 1797,
+      "transcript": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "1c88f2a49c1b",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 15,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true
+    }
+  }
+]

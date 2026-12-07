@@ -1,0 +1,532 @@
+{
+  "planned_pairs": 48,
+  "attempt_outcomes": {
+    "1:200": 95,
+    "1:ReadTimeout": 1,
+    "2:200": 1
+  },
+  "overall": {
+    "pairs": 47,
+    "baseline": {
+      "raw_reference_exact": 0,
+      "normalized_reference_exact": 0,
+      "edits": 327,
+      "reference_tokens": 1295,
+      "median_sec": 1.4612,
+      "p95_sec": 1.6361,
+      "median_response_bytes": 967,
+      "with_words": 0,
+      "with_segments": 47,
+      "word_intervals": 0,
+      "invalid_word_intervals": 0,
+      "invalid_segment_intervals": 0,
+      "segment_words": 0,
+      "segment_mismatches": 0,
+      "strict_segment_prefix_missing_tail": 0,
+      "word_text_matches": 0
+    },
+    "words": {
+      "raw_reference_exact": 0,
+      "normalized_reference_exact": 0,
+      "edits": 320,
+      "reference_tokens": 1295,
+      "median_sec": 1.4658,
+      "p95_sec": 1.7305,
+      "median_response_bytes": 2651,
+      "with_words": 47,
+      "with_segments": 47,
+      "word_intervals": 1156,
+      "invalid_word_intervals": 0,
+      "invalid_segment_intervals": 0,
+      "segment_words": 0,
+      "segment_mismatches": 0,
+      "strict_segment_prefix_missing_tail": 0,
+      "word_text_matches": 41
+    },
+    "raw_text_identical": 43,
+    "normalized_text_identical": 46,
+    "words_fewer_edits": 1,
+    "words_more_edits": 0,
+    "median_paired_latency_delta_sec": -0.0007
+  },
+  "semantic": {
+    "baseline": {
+      "all_fields": {
+        "correct": 251,
+        "wrong_binding": 2,
+        "ambiguous": 4,
+        "missing": 3
+      },
+      "by_field": {
+        "quantity_11": {
+          "correct": 6
+        },
+        "unit_price_1500": {
+          "correct": 12
+        },
+        "no_discount": {
+          "correct": 28,
+          "missing": 1
+        },
+        "delivery_friday": {
+          "correct": 11,
+          "missing": 1
+        },
+        "prepayment_50_pct": {
+          "correct": 11,
+          "missing": 1
+        },
+        "original_quantity_1": {
+          "correct": 6
+        },
+        "corrected_quantity_11": {
+          "correct": 6
+        },
+        "explicit_correction": {
+          "correct": 6
+        },
+        "unit_price_1650": {
+          "correct": 6
+        },
+        "duration_2_5_hours": {
+          "correct": 6
+        },
+        "hourly_price_2300": {
+          "correct": 6
+        },
+        "quantity_1": {
+          "correct": 6
+        },
+        "lamps_quantity_5": {
+          "correct": 6
+        },
+        "lamps_unit_price_2000": {
+          "correct": 6
+        },
+        "chairs_quantity_2": {
+          "correct": 6
+        },
+        "chairs_unit_price_18000": {
+          "correct": 6
+        },
+        "last_item_discount_7_pct": {
+          "correct": 6
+        },
+        "lamps_no_discount": {
+          "correct": 6
+        },
+        "no_global_discount": {
+          "correct": 12
+        },
+        "quantity_3_visible": {
+          "correct": 5
+        },
+        "quantity_3_linked_to_lamps": {
+          "wrong_binding": 2,
+          "ambiguous": 3
+        },
+        "unit_price_1499_90": {
+          "correct": 5
+        },
+        "desks_quantity_2": {
+          "correct": 12
+        },
+        "desks_dimensions_120_x_60": {
+          "correct": 12
+        },
+        "desks_unit_price_15000": {
+          "correct": 12
+        },
+        "chairs_quantity_3": {
+          "correct": 12
+        },
+        "chairs_unit_price_4500": {
+          "correct": 11,
+          "ambiguous": 1
+        },
+        "chairs_only_discount_10_pct": {
+          "correct": 6
+        },
+        "desks_no_discount": {
+          "correct": 6
+        },
+        "global_discount_10_pct": {
+          "correct": 6
+        },
+        "no_additional_line_discounts": {
+          "correct": 6
+        }
+      }
+    },
+    "words": {
+      "all_fields": {
+        "correct": 254,
+        "wrong_binding": 2,
+        "ambiguous": 4
+      },
+      "by_field": {
+        "quantity_11": {
+          "correct": 6
+        },
+        "unit_price_1500": {
+          "correct": 12
+        },
+        "no_discount": {
+          "correct": 29
+        },
+        "delivery_friday": {
+          "correct": 12
+        },
+        "prepayment_50_pct": {
+          "correct": 12
+        },
+        "original_quantity_1": {
+          "correct": 6
+        },
+        "corrected_quantity_11": {
+          "correct": 6
+        },
+        "explicit_correction": {
+          "correct": 6
+        },
+        "unit_price_1650": {
+          "correct": 6
+        },
+        "duration_2_5_hours": {
+          "correct": 6
+        },
+        "hourly_price_2300": {
+          "correct": 6
+        },
+        "quantity_1": {
+          "correct": 6
+        },
+        "lamps_quantity_5": {
+          "correct": 6
+        },
+        "lamps_unit_price_2000": {
+          "correct": 6
+        },
+        "chairs_quantity_2": {
+          "correct": 6
+        },
+        "chairs_unit_price_18000": {
+          "correct": 6
+        },
+        "last_item_discount_7_pct": {
+          "correct": 6
+        },
+        "lamps_no_discount": {
+          "correct": 6
+        },
+        "no_global_discount": {
+          "correct": 12
+        },
+        "quantity_3_visible": {
+          "correct": 5
+        },
+        "quantity_3_linked_to_lamps": {
+          "wrong_binding": 2,
+          "ambiguous": 3
+        },
+        "unit_price_1499_90": {
+          "correct": 5
+        },
+        "desks_quantity_2": {
+          "correct": 12
+        },
+        "desks_dimensions_120_x_60": {
+          "correct": 12
+        },
+        "desks_unit_price_15000": {
+          "correct": 12
+        },
+        "chairs_quantity_3": {
+          "correct": 12
+        },
+        "chairs_unit_price_4500": {
+          "correct": 11,
+          "ambiguous": 1
+        },
+        "chairs_only_discount_10_pct": {
+          "correct": 6
+        },
+        "desks_no_discount": {
+          "correct": 6
+        },
+        "global_discount_10_pct": {
+          "correct": 6
+        },
+        "no_additional_line_discounts": {
+          "correct": 6
+        }
+      }
+    }
+  },
+  "by_profile": {
+    "clean": {
+      "pairs": 7,
+      "baseline": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 54,
+        "reference_tokens": 200,
+        "median_sec": 1.4539,
+        "p95_sec": 42.5583,
+        "median_response_bytes": 955,
+        "with_words": 0,
+        "with_segments": 7,
+        "word_intervals": 0,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 0
+      },
+      "words": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 47,
+        "reference_tokens": 200,
+        "median_sec": 1.4651,
+        "p95_sec": 1.7395,
+        "median_response_bytes": 2671,
+        "with_words": 7,
+        "with_segments": 7,
+        "word_intervals": 180,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 6
+      },
+      "raw_text_identical": 6,
+      "normalized_text_identical": 6,
+      "words_fewer_edits": 1,
+      "words_more_edits": 0,
+      "median_paired_latency_delta_sec": -0.0025
+    },
+    "dropouts": {
+      "pairs": 8,
+      "baseline": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 57,
+        "reference_tokens": 219,
+        "median_sec": 1.4609999999999999,
+        "p95_sec": 1.4904,
+        "median_response_bytes": 1040.5,
+        "with_words": 0,
+        "with_segments": 8,
+        "word_intervals": 0,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 0
+      },
+      "words": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 57,
+        "reference_tokens": 219,
+        "median_sec": 1.4884,
+        "p95_sec": 1.6311,
+        "median_response_bytes": 2519.0,
+        "with_words": 8,
+        "with_segments": 8,
+        "word_intervals": 194,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 7
+      },
+      "raw_text_identical": 7,
+      "normalized_text_identical": 8,
+      "words_fewer_edits": 0,
+      "words_more_edits": 0,
+      "median_paired_latency_delta_sec": 0.0738
+    },
+    "noise_20db": {
+      "pairs": 8,
+      "baseline": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 53,
+        "reference_tokens": 219,
+        "median_sec": 1.4668999999999999,
+        "p95_sec": 1.5638,
+        "median_response_bytes": 1035.0,
+        "with_words": 0,
+        "with_segments": 8,
+        "word_intervals": 0,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 0
+      },
+      "words": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 53,
+        "reference_tokens": 219,
+        "median_sec": 1.45865,
+        "p95_sec": 1.4966,
+        "median_response_bytes": 2497.0,
+        "with_words": 8,
+        "with_segments": 8,
+        "word_intervals": 195,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 7
+      },
+      "raw_text_identical": 7,
+      "normalized_text_identical": 8,
+      "words_fewer_edits": 0,
+      "words_more_edits": 0,
+      "median_paired_latency_delta_sec": -0.0161
+    },
+    "noise_5db": {
+      "pairs": 8,
+      "baseline": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 55,
+        "reference_tokens": 219,
+        "median_sec": 1.4634,
+        "p95_sec": 1.6361,
+        "median_response_bytes": 1042.5,
+        "with_words": 0,
+        "with_segments": 8,
+        "word_intervals": 0,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 0
+      },
+      "words": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 55,
+        "reference_tokens": 219,
+        "median_sec": 1.48385,
+        "p95_sec": 1.7305,
+        "median_response_bytes": 2515.5,
+        "with_words": 8,
+        "with_segments": 8,
+        "word_intervals": 197,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 7
+      },
+      "raw_text_identical": 8,
+      "normalized_text_identical": 8,
+      "words_fewer_edits": 0,
+      "words_more_edits": 0,
+      "median_paired_latency_delta_sec": 0.0159
+    },
+    "pauses": {
+      "pairs": 8,
+      "baseline": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 54,
+        "reference_tokens": 219,
+        "median_sec": 1.45895,
+        "p95_sec": 1.5029,
+        "median_response_bytes": 1042.5,
+        "with_words": 0,
+        "with_segments": 8,
+        "word_intervals": 0,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 0
+      },
+      "words": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 54,
+        "reference_tokens": 219,
+        "median_sec": 1.46805,
+        "p95_sec": 1.4872,
+        "median_response_bytes": 2507.0,
+        "with_words": 8,
+        "with_segments": 8,
+        "word_intervals": 195,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 7
+      },
+      "raw_text_identical": 8,
+      "normalized_text_identical": 8,
+      "words_fewer_edits": 0,
+      "words_more_edits": 0,
+      "median_paired_latency_delta_sec": 0.0071
+    },
+    "quiet_24db": {
+      "pairs": 8,
+      "baseline": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 54,
+        "reference_tokens": 219,
+        "median_sec": 1.4617,
+        "p95_sec": 1.4829,
+        "median_response_bytes": 1033.5,
+        "with_words": 0,
+        "with_segments": 8,
+        "word_intervals": 0,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 0
+      },
+      "words": {
+        "raw_reference_exact": 0,
+        "normalized_reference_exact": 0,
+        "edits": 54,
+        "reference_tokens": 219,
+        "median_sec": 1.4531,
+        "p95_sec": 1.5679,
+        "median_response_bytes": 2482.5,
+        "with_words": 8,
+        "with_segments": 8,
+        "word_intervals": 195,
+        "invalid_word_intervals": 0,
+        "invalid_segment_intervals": 0,
+        "segment_words": 0,
+        "segment_mismatches": 0,
+        "strict_segment_prefix_missing_tail": 0,
+        "word_text_matches": 7
+      },
+      "raw_text_identical": 7,
+      "normalized_text_identical": 8,
+      "words_fewer_edits": 0,
+      "words_more_edits": 0,
+      "median_paired_latency_delta_sec": -0.0069
+    }
+  }
+}

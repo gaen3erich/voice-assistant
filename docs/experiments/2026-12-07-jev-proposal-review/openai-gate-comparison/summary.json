@@ -1,0 +1,41 @@
+{
+  "cases": 36,
+  "correct_initial": 28,
+  "correct_with_gate": 33,
+  "correct_always_review": 34,
+  "skipped_corrected": [
+    "platon"
+  ],
+  "skipped_spoiled": [],
+  "sol_calls_with_gate": 21,
+  "sol_calls_always_review": 36,
+  "luna_calls_with_gate": 36,
+  "tokens": {
+    "luna": {
+      "input_tokens": 50167,
+      "output_tokens": 0
+    },
+    "sol_with_gate": {
+      "input_tokens": 17494,
+      "output_tokens": 3850
+    },
+    "sol_always": {
+      "input_tokens": 29683,
+      "output_tokens": 6858
+    },
+    "sol_extra": {
+      "input_tokens": 12189,
+      "output_tokens": 3008
+    }
+  },
+  "seconds": {
+    "with_gate": {
+      "p50": 3.679,
+      "p95": 7.628
+    },
+    "always_review": {
+      "p50": 4.435,
+      "p95": 10.022
+    }
+  }
+}

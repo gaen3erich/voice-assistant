@@ -1,0 +1,241 @@
+{
+  "scores": {
+    "aurora": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.71,
+      "completeness": 0.33
+    },
+    "zenith": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.99
+    },
+    "horizon": {
+      "recipient_accurate": 0.94,
+      "quantities_accurate": 0.08,
+      "pricing_accurate": 0.0,
+      "completeness": 0.44
+    },
+    "module": {
+      "recipient_accurate": 0.49,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.85
+    },
+    "office": {
+      "recipient_accurate": 0.94,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.01,
+      "completeness": 0.85
+    },
+    "mir": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.93
+    },
+    "orion7": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.99,
+      "completeness": 0.91
+    },
+    "contour23": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.91,
+      "completeness": 0.52
+    },
+    "sector4": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.81
+    },
+    "beta3": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.75
+    },
+    "orbit": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.9
+    },
+    "matrix": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.85
+    },
+    "factor": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 0.98,
+      "pricing_accurate": 0.99,
+      "completeness": 0.42
+    },
+    "gamma": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.95,
+      "completeness": 0.7
+    },
+    "alto": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.56,
+      "completeness": 0.89
+    },
+    "basis": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.75
+    },
+    "atlas": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.52,
+      "completeness": 0.4
+    },
+    "vega": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.99,
+      "completeness": 0.86
+    },
+    "sigma": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.98,
+      "completeness": 0.35
+    },
+    "dialog": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.98,
+      "completeness": 0.71
+    },
+    "platon": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.9
+    },
+    "marina": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.03,
+      "completeness": 0.79
+    },
+    "matrix9": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.89
+    },
+    "delta": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.99
+    },
+    "sirius": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.01
+    },
+    "spring": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.98
+    },
+    "vector12": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.95
+    },
+    "office7": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.38,
+      "completeness": 0.62
+    },
+    "lira": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 0.8,
+      "pricing_accurate": 0.61,
+      "completeness": 0.32
+    },
+    "reed": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.97
+    },
+    "taiga": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.97,
+      "completeness": 0.79
+    },
+    "omega": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.99,
+      "completeness": 0.99
+    },
+    "sfera": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.99
+    },
+    "gorizont11": {
+      "recipient_accurate": 0.97,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.19,
+      "completeness": 0.95
+    },
+    "alpha": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.14
+    },
+    "cobalt": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.96,
+      "completeness": 0.53
+    }
+  },
+  "calibration": [
+    {
+      "threshold": 0.5
+    },
+    {
+      "threshold": 0.6
+    },
+    {
+      "threshold": 0.7
+    },
+    {
+      "threshold": 0.8
+    },
+    {
+      "threshold": 0.9
+    },
+    {
+      "threshold": 0.95
+    }
+  ],
+  "threshold": 0.8
+}

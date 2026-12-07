@@ -1,0 +1,232 @@
+{
+  "threshold": 0.8,
+  "calibration": [
+    {
+      "threshold": 0.5,
+      "misses": 1,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.6,
+      "misses": 1,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.7,
+      "misses": 1,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.8,
+      "misses": 0,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.9,
+      "misses": 0,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.95,
+      "misses": 0,
+      "false_alarms": 0
+    }
+  ],
+  "splits": {
+    "holdout": 22,
+    "diagnostic": 2,
+    "calibration": 7
+  },
+  "api_attempts": {
+    "decision:200": 31,
+    "B:400": 13,
+    "A:400": 13,
+    "C:400": 13,
+    "A:200": 13,
+    "C:200": 13,
+    "B:200": 13
+  },
+  "groups": {
+    "all": {
+      "n": 22,
+      "initial_errors": 10,
+      "routed": 13,
+      "missed": 2,
+      "false_alarms": 5,
+      "A": {
+        "valid": 13,
+        "corrected": 7,
+        "spoiled": 0,
+        "incorrect": 1,
+        "ambiguous": 0,
+        "median_seconds": 3.231
+      },
+      "B": {
+        "valid": 13,
+        "corrected": 8,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": 4.507
+      },
+      "C": {
+        "valid": 13,
+        "corrected": 7,
+        "spoiled": 0,
+        "incorrect": 1,
+        "ambiguous": 0,
+        "median_seconds": 4.594
+      }
+    },
+    "archive": {
+      "n": 14,
+      "initial_errors": 4,
+      "routed": 7,
+      "missed": 2,
+      "false_alarms": 5,
+      "A": {
+        "valid": 7,
+        "corrected": 1,
+        "spoiled": 0,
+        "incorrect": 1,
+        "ambiguous": 0,
+        "median_seconds": 2.911
+      },
+      "B": {
+        "valid": 7,
+        "corrected": 2,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": 5.039
+      },
+      "C": {
+        "valid": 7,
+        "corrected": 1,
+        "spoiled": 0,
+        "incorrect": 1,
+        "ambiguous": 0,
+        "median_seconds": 4.429
+      }
+    },
+    "control": {
+      "n": 2,
+      "initial_errors": 0,
+      "routed": 0,
+      "missed": 0,
+      "false_alarms": 0,
+      "A": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "B": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "C": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      }
+    },
+    "mutation": {
+      "n": 6,
+      "initial_errors": 6,
+      "routed": 6,
+      "missed": 0,
+      "false_alarms": 0,
+      "A": {
+        "valid": 6,
+        "corrected": 6,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": 3.5374999999999996
+      },
+      "B": {
+        "valid": 6,
+        "corrected": 6,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": 4.3115000000000006
+      },
+      "C": {
+        "valid": 6,
+        "corrected": 6,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": 5.000500000000001
+      }
+    }
+  },
+  "axes": {
+    "recipient_accurate": {
+      "gold_False:flag_False": 19,
+      "gold_True:flag_True": 1,
+      "gold_True:flag_False": 2
+    },
+    "quantities_accurate": {
+      "gold_False:flag_False": 19,
+      "gold_True:flag_True": 2,
+      "gold_False:flag_True": 1
+    },
+    "pricing_accurate": {
+      "gold_False:flag_False": 14,
+      "gold_False:flag_True": 5,
+      "gold_True:flag_False": 1,
+      "gold_True:flag_True": 2
+    },
+    "completeness": {
+      "gold_False:flag_False": 10,
+      "gold_False:flag_True": 9,
+      "gold_True:flag_True": 3
+    }
+  },
+  "usage": {
+    "decision": {
+      "models": [
+        "gpt-6-luna"
+      ],
+      "input_tokens": 31595,
+      "output_tokens": 0,
+      "median_sec": 0.342
+    },
+    "A": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "input_tokens": 4271,
+      "output_tokens": 1506,
+      "median_sec": 3.231
+    },
+    "B": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "input_tokens": 5972,
+      "output_tokens": 2748,
+      "median_sec": 4.507
+    },
+    "C": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "input_tokens": 7104,
+      "output_tokens": 2089,
+      "median_sec": 4.594
+    }
+  }
+}

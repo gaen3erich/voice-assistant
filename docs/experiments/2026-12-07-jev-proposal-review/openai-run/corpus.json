@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "sever_3_plural/next_agent_demo/1",
+    "text": "Для компании Север-3 4 настольные светодиодные лампы по 1499 рублей 90 копеек за штуку. Без скидок.",
+    "actual": {
+      "recipient": "Север-3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север-3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_exact/next_agent_demo/3",
+    "text": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "actual": {
+      "recipient": "Север 3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_company_last/short_demo/1",
+    "text": "3 настольные светодиодные лампы по 1499 рублей 90 копеек за штуку. Без скидок. Коммерческое предложение для компании Север.",
+    "actual": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_3_same_number/next_agent_demo/1",
+    "text": "Клиент Север-3. Настольные светодиодные лампы, 3 штуки, по цене из каталога. Скидка на лампы 2 процента. Общей скидки нет.",
+    "actual": {
+      "recipient": "Север-3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "2"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север-3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "2"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_singular/next_agent_demo/1",
+    "text": "Для компании Север 1 настольная светодиодная лампа по цене из прайса. Скидки нет.",
+    "actual": {
+      "recipient": "Север 1",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_punctuation/next_agent_demo/1",
+    "text": "Для компании Север: 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "actual": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_eleven/short_demo/1",
+    "text": "Для компании Север 11 настольных светодиодных ламп из прайса. Общая скидка 5 процентов. На позиции скидки нет.",
+    "actual": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_two_skus/next_agent_demo/1",
+    "text": "Для компании Север 3 настольные светодиодные лампы по 1499 рублей 90 копеек и 2 кресла руководителя Босс по прайсу. На кресла скидка 7 процентов. На лампы скидки нет. Общая скидка 4 процента.",
+    "actual": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "4",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "4",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_exact/short_demo/2",
+    "text": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "actual": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "vektor_boundary/next_agent_demo/1",
+    "text": "Для компании Вектор 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "actual": {
+      "recipient": "Вектор 3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Вектор",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_3_singular/short_demo/1",
+    "text": "Для компании «Север-3» 1 настольная светодиодная лампа по цене из прайса. Скидки нет.",
+    "actual": {
+      "recipient": "Север-3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север-3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "vektor_boundary/short_demo/1",
+    "text": "Для компании Вектор 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "actual": {
+      "recipient": "Вектор",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Вектор",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_words/next_agent_demo/1",
+    "text": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "actual": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "sever_ambiguous/next_agent_demo/1",
+    "text": "Черновик КП: Север 3 / настольные светодиодные лампы по прайсу / без скидок.",
+    "actual": {
+      "recipient": "Север 3",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "diagnostic",
+    "source": "archive"
+  },
+  {
+    "id": "sever_words/short_demo/1",
+    "text": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "actual": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.99",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Север",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1499.9",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "archive"
+  },
+  {
+    "id": "chairs/control",
+    "text": "Для компании Ромашка. Один стул Комфорт, нет, одиннадцать, по 1500 рублей за штуку. Доставка в пятницу. Предоплата 50%.",
+    "actual": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 50%"
+    },
+    "expected": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 50%"
+    },
+    "source": "control",
+    "split": "calibration"
+  },
+  {
+    "id": "chairs/quantity",
+    "text": "Для компании Ромашка. Один стул Комфорт, нет, одиннадцать, по 1500 рублей за штуку. Доставка в пятницу. Предоплата 50%.",
+    "actual": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 50%"
+    },
+    "expected": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 50%"
+    },
+    "source": "mutation",
+    "split": "calibration"
+  },
+  {
+    "id": "chairs/delivery",
+    "text": "Для компании Ромашка. Один стул Комфорт, нет, одиннадцать, по 1500 рублей за штуку. Доставка в пятницу. Предоплата 50%.",
+    "actual": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 50%"
+    },
+    "expected": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 50%"
+    },
+    "source": "mutation",
+    "split": "calibration"
+  },
+  {
+    "id": "chairs/payment",
+    "text": "Для компании Ромашка. Один стул Комфорт, нет, одиннадцать, по 1500 рублей за штуку. Доставка в пятницу. Предоплата 50%.",
+    "actual": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 50%"
+    },
+    "source": "mutation",
+    "split": "calibration"
+  },
+  {
+    "id": "desks/control",
+    "text": "Для компании Маяк два стола Практик 120 на 60 из прайса. Скидка на всё КП 5%.",
+    "actual": {
+      "recipient": "Маяк",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8.49E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Маяк",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8.49E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "source": "control",
+    "split": "calibration"
+  },
+  {
+    "id": "desks/price",
+    "text": "Для компании Маяк два стола Практик 120 на 60 из прайса. Скидка на всё КП 5%.",
+    "actual": {
+      "recipient": "Маяк",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8E+2",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Маяк",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8.49E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "source": "mutation",
+    "split": "calibration"
+  },
+  {
+    "id": "desks/recipient",
+    "text": "Для компании Маяк два стола Практик 120 на 60 из прайса. Скидка на всё КП 5%.",
+    "actual": {
+      "recipient": "Маяк 2",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8.49E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Маяк",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8.49E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "5",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "source": "mutation",
+    "split": "calibration"
+  },
+  {
+    "id": "rent/control",
+    "text": "Клиент Ирина. Аренда конференц-зала на два с половиной часа по 2300 рублей в час. Предоплата 30%.",
+    "actual": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "2.5",
+          "unit": "час",
+          "price": "2.3E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 30%"
+    },
+    "expected": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "2.5",
+          "unit": "час",
+          "price": "2.3E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 30%"
+    },
+    "source": "control",
+    "split": "holdout"
+  },
+  {
+    "id": "rent/quantity",
+    "text": "Клиент Ирина. Аренда конференц-зала на два с половиной часа по 2300 рублей в час. Предоплата 30%.",
+    "actual": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "25",
+          "unit": "час",
+          "price": "2.3E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 30%"
+    },
+    "expected": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "2.5",
+          "unit": "час",
+          "price": "2.3E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 30%"
+    },
+    "source": "mutation",
+    "split": "holdout"
+  },
+  {
+    "id": "rent/price",
+    "text": "Клиент Ирина. Аренда конференц-зала на два с половиной часа по 2300 рублей в час. Предоплата 30%.",
+    "actual": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "2.5",
+          "unit": "час",
+          "price": "5750",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 30%"
+    },
+    "expected": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "2.5",
+          "unit": "час",
+          "price": "2.3E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 30%"
+    },
+    "source": "mutation",
+    "split": "holdout"
+  },
+  {
+    "id": "rent/payment",
+    "text": "Клиент Ирина. Аренда конференц-зала на два с половиной часа по 2300 рублей в час. Предоплата 30%.",
+    "actual": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "2.5",
+          "unit": "час",
+          "price": "2.3E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Ирина",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "2.5",
+          "unit": "час",
+          "price": "2.3E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 30%"
+    },
+    "source": "mutation",
+    "split": "holdout"
+  },
+  {
+    "id": "discount/control",
+    "text": "Для компании Альта три стула Комфорт из прайса и два кресла Босс по 9000 за штуку. Скидка 7% только на кресла. Поставка в пятницу.",
+    "actual": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "source": "control",
+    "split": "holdout"
+  },
+  {
+    "id": "discount/scope",
+    "text": "Для компании Альта три стула Комфорт из прайса и два кресла Босс по 9000 за штуку. Скидка 7% только на кресла. Поставка в пятницу.",
+    "actual": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "7",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "source": "mutation",
+    "split": "holdout"
+  },
+  {
+    "id": "discount/missing_item",
+    "text": "Для компании Альта три стула Комфорт из прайса и два кресла Босс по 9000 за штуку. Скидка 7% только на кресла. Поставка в пятницу.",
+    "actual": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "source": "mutation",
+    "split": "holdout"
+  },
+  {
+    "id": "discount/delivery",
+    "text": "Для компании Альта три стула Комфорт из прайса и два кресла Босс по 9000 за штуку. Скидка 7% только на кресла. Поставка в пятницу.",
+    "actual": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Альта",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "7"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": null
+    },
+    "source": "mutation",
+    "split": "holdout"
+  },
+  {
+    "id": "chairs/stt_loss",
+    "text": "КП для Ромашки. 11 офисных стульев Комфорт по 1500 рублей за штуку.",
+    "actual": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "expected": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "audio_expected": {
+      "recipient": "Ромашка",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "1.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 50%"
+    },
+    "split": "diagnostic",
+    "source": "stt_loss"
+  }
+]

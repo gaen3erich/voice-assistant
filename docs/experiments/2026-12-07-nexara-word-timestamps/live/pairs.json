@@ -1,0 +1,3013 @@
+[
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "eleven",
+    "baseline": {
+      "elapsed_sec": 1.4639,
+      "response_bytes": 1116,
+      "transcript": "Сделай коммерческое предложение для компании Ромашка. 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "8bfda62f2330",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании Ромашка. 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 0.968,
+      "response_bytes": 2668,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 23,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "eleven",
+    "baseline": {
+      "elapsed_sec": 1.4656,
+      "response_bytes": 1132,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4649,
+      "response_bytes": 2714,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 23,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "self_correction",
+    "baseline": {
+      "elapsed_sec": 1.4695,
+      "response_bytes": 954,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4664,
+      "response_bytes": 2326,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 21,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "fractional_quantity",
+    "baseline": {
+      "elapsed_sec": 1.4444,
+      "response_bytes": 768,
+      "transcript": "Для компании Маяк аренда конференц-зал на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "539bc9efd759",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зал на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4401,
+      "response_bytes": 1822,
+      "transcript": "Для компании Маяк аренда конференц-зал на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "539bc9efd759",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 16,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зал на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "self_correction",
+    "baseline": {
+      "elapsed_sec": 1.48,
+      "response_bytes": 954,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4628,
+      "response_bytes": 2314,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 21,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "one",
+    "baseline": {
+      "elapsed_sec": 1.4442,
+      "response_bytes": 924,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.568,
+      "response_bytes": 2129,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 18,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "last_item",
+    "baseline": {
+      "elapsed_sec": 1.4524,
+      "response_bytes": 1250,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4499,
+      "response_bytes": 3206,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 30,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "kopecks",
+    "baseline": {
+      "elapsed_sec": 1.4576,
+      "response_bytes": 823,
+      "transcript": "Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "ad7b6db2a524",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "wrong_binding",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4404,
+      "response_bytes": 1818,
+      "transcript": "Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "ad7b6db2a524",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 15,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "wrong_binding",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "fractional_quantity",
+    "baseline": {
+      "elapsed_sec": 1.4643,
+      "response_bytes": 769,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4468,
+      "response_bytes": 1817,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 16,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "line_discount",
+    "baseline": {
+      "elapsed_sec": 1.4729,
+      "response_bytes": 1495,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4967,
+      "response_bytes": 3930,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 37,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "self_correction",
+    "baseline": {
+      "elapsed_sec": 1.4904,
+      "response_bytes": 967,
+      "transcript": "Для компании Мальяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "8adaf3352ccb",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Мальяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4631,
+      "response_bytes": 2348,
+      "transcript": "Для компании Мальяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "8adaf3352ccb",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 21,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Мальяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "one",
+    "baseline": {
+      "elapsed_sec": 1.4561,
+      "response_bytes": 921,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4688,
+      "response_bytes": 2121,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 18,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "line_discount",
+    "baseline": {
+      "elapsed_sec": 1.5029,
+      "response_bytes": 1494,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4872,
+      "response_bytes": 3944,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 37,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "fractional_quantity",
+    "baseline": {
+      "elapsed_sec": 1.4517,
+      "response_bytes": 773,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4673,
+      "response_bytes": 1813,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 16,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "global_discount",
+    "baseline": {
+      "elapsed_sec": 1.4539,
+      "response_bytes": 1450,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.7395,
+      "response_bytes": 3778,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 35,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    }
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "self_correction",
+    "baseline": {
+      "elapsed_sec": 1.4599,
+      "response_bytes": 953,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4613,
+      "response_bytes": 2328,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 21,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "self_correction",
+    "baseline": {
+      "elapsed_sec": 0.9489,
+      "response_bytes": 955,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.1962,
+      "response_bytes": 2337,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 21,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "one",
+    "baseline": {
+      "elapsed_sec": 1.4621,
+      "response_bytes": 903,
+      "transcript": "Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "30d2e1963a4d",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4966,
+      "response_bytes": 2081,
+      "transcript": "Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "30d2e1963a4d",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 18,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "global_discount",
+    "baseline": {
+      "elapsed_sec": 1.4676,
+      "response_bytes": 1449,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4658,
+      "response_bytes": 3772,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 35,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    }
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "line_discount",
+    "baseline": {
+      "elapsed_sec": 1.4612,
+      "response_bytes": 1492,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4922,
+      "response_bytes": 3944,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 37,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "global_discount",
+    "baseline": {
+      "elapsed_sec": 1.4625,
+      "response_bytes": 1444,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "1f535e0be403",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "ambiguous",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.6311,
+      "response_bytes": 3703,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "1f535e0be403",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 34,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "ambiguous",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    }
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "fractional_quantity",
+    "baseline": {
+      "elapsed_sec": 1.1779,
+      "response_bytes": 779,
+      "transcript": "Для компании Майяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "48c80858408d",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Майяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4558,
+      "response_bytes": 1818,
+      "transcript": "Для компании Майяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "48c80858408d",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 16,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Майяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "kopecks",
+    "baseline": {
+      "elapsed_sec": 1.4395,
+      "response_bytes": 800,
+      "transcript": "Для компании Север 3 настойные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "cbca3952ba04",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 8,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настойные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "ambiguous",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4403,
+      "response_bytes": 1798,
+      "transcript": "Для компании Север 3 настойные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "cbca3952ba04",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 8,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 15,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настойные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "ambiguous",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "fractional_quantity",
+    "baseline": {
+      "elapsed_sec": 1.4576,
+      "response_bytes": 772,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4378,
+      "response_bytes": 1817,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 16,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "one",
+    "baseline": {
+      "elapsed_sec": 1.4508,
+      "response_bytes": 925,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4416,
+      "response_bytes": 2115,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 18,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "self_correction",
+    "baseline": {
+      "elapsed_sec": 1.6361,
+      "response_bytes": 953,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4755,
+      "response_bytes": 2317,
+      "transcript": "Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "review_id": "ee816a04a9a1",
+      "raw_reference_exact": false,
+      "reference_tokens": 23,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 21,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк один офисный стул комфорт. Нет, поправка, не один, а 11 стульев комфорт. Цена каждого 1650 рублей. Скидок нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "original_quantity_1": "correct",
+        "corrected_quantity_11": "correct",
+        "explicit_correction": "correct",
+        "unit_price_1650": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "last_item",
+    "baseline": {
+      "elapsed_sec": 1.461,
+      "response_bytes": 1251,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.451,
+      "response_bytes": 3196,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 30,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "eleven",
+    "baseline": {
+      "elapsed_sec": 1.458,
+      "response_bytes": 1132,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4765,
+      "response_bytes": 2686,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 23,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "line_discount",
+    "baseline": {
+      "elapsed_sec": 1.2051,
+      "response_bytes": 1493,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.227,
+      "response_bytes": 3930,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 37,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "fractional_quantity",
+    "baseline": {
+      "elapsed_sec": 0.9059,
+      "response_bytes": 771,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4449,
+      "response_bytes": 1793,
+      "transcript": "Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "review_id": "b263349ee9a6",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 6,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 16,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Маяк аренда конференц-зала на 2,5 часа. Стоимость часа 2300 рублей. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "duration_2_5_hours": "correct",
+        "hourly_price_2300": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "line_discount",
+    "baseline": {
+      "elapsed_sec": 0.9327,
+      "response_bytes": 1493,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.7343,
+      "response_bytes": 3923,
+      "transcript": "Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "0b31695f7834",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 37,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании «Вектор». Два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "eleven",
+    "baseline": {
+      "elapsed_sec": 42.5583,
+      "response_bytes": 840,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку.",
+      "review_id": "74cbc4f4bd13",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 12,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "missing",
+        "delivery_friday": "missing",
+        "prepayment_50_pct": "missing"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4651,
+      "response_bytes": 2671,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 23,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "line_discount",
+    "baseline": {
+      "elapsed_sec": 1.4753,
+      "response_bytes": 1445,
+      "transcript": "Коммерческое предложение для компании Вектор. Два письменных стола практик размером 120 на 60 по 15 тысяч рублей и три офисных стула комфорт по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "4fdf1b09cd4c",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании Вектор. Два письменных стола практик размером 120 на 60 по 15 тысяч рублей и три офисных стула комфорт по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.2232,
+      "response_bytes": 3848,
+      "transcript": "Коммерческое предложение для компании Вектор. Два письменных стола практик размером 120 на 60 по 15 тысяч рублей и три офисных стула комфорт по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "review_id": "4fdf1b09cd4c",
+      "raw_reference_exact": false,
+      "reference_tokens": 41,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 37,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Коммерческое предложение для компании Вектор. Два письменных стола практик размером 120 на 60 по 15 тысяч рублей и три офисных стула комфорт по 4500 рублей. Только на стулья скидка 10%. На столы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "chairs_only_discount_10_pct": "correct",
+        "desks_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "last_item",
+    "baseline": {
+      "elapsed_sec": 1.4829,
+      "response_bytes": 1251,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4615,
+      "response_bytes": 3199,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 30,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "global_discount",
+    "baseline": {
+      "elapsed_sec": 1.5638,
+      "response_bytes": 1451,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4673,
+      "response_bytes": 3747,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 35,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    }
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "kopecks",
+    "baseline": {
+      "elapsed_sec": 1.4552,
+      "response_bytes": 827,
+      "transcript": "Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "ad7b6db2a524",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "wrong_binding",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4509,
+      "response_bytes": 1817,
+      "transcript": "Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "ad7b6db2a524",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 15,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Север-3» настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "wrong_binding",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "eleven",
+    "baseline": {
+      "elapsed_sec": 1.4825,
+      "response_bytes": 1113,
+      "transcript": "Сделай коммерческое предложение для компании Ромашка. 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "8bfda62f2330",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании Ромашка. 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.5679,
+      "response_bytes": 2651,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 23,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "eleven",
+    "baseline": {
+      "elapsed_sec": 1.4705,
+      "response_bytes": 1114,
+      "transcript": "Сделай коммерческое предложение для компании Ромашка. 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "8bfda62f2330",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании Ромашка. 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4801,
+      "response_bytes": 2690,
+      "transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "ff1aa89caeeb",
+      "raw_reference_exact": false,
+      "reference_tokens": 25,
+      "edits": 5,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 23,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_11": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__pauses",
+    "profile": "pauses",
+    "case": "kopecks",
+    "baseline": {
+      "elapsed_sec": 1.436,
+      "response_bytes": 806,
+      "transcript": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "1c88f2a49c1b",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "ambiguous",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4845,
+      "response_bytes": 1798,
+      "transcript": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "1c88f2a49c1b",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 15,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "ambiguous",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__quiet_24db",
+    "profile": "quiet_24db",
+    "case": "global_discount",
+    "baseline": {
+      "elapsed_sec": 1.4658,
+      "response_bytes": 1448,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4613,
+      "response_bytes": 3758,
+      "transcript": "Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "b97c9ad54f23",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 35,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Практик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    }
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "global_discount",
+    "baseline": {
+      "elapsed_sec": 1.4549,
+      "response_bytes": 1500,
+      "transcript": "Для компании «Вектор» два письменных стола «Трактик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4 тысячи 500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "879fbd2cd3a5",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Трактик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4 тысячи 500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.7305,
+      "response_bytes": 3962,
+      "transcript": "Для компании «Вектор» два письменных стола «Трактик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4 тысячи 500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "review_id": "879fbd2cd3a5",
+      "raw_reference_exact": false,
+      "reference_tokens": 39,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 37,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Вектор» два письменных стола «Трактик» размером 120 на 60 по 15 тысяч рублей и три офисных стула «Комфорт» по 4 тысячи 500 рублей. Общая скидка на все коммерческое предложение 10%, дополнительных скидок на позиции нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "desks_quantity_2": "correct",
+        "desks_dimensions_120_x_60": "correct",
+        "desks_unit_price_15000": "correct",
+        "chairs_quantity_3": "correct",
+        "chairs_unit_price_4500": "correct",
+        "global_discount_10_pct": "correct",
+        "no_additional_line_discounts": "correct"
+      }
+    }
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "kopecks",
+    "baseline": {
+      "elapsed_sec": 1.4451,
+      "response_bytes": 806,
+      "transcript": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "1c88f2a49c1b",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "ambiguous",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4317,
+      "response_bytes": 1808,
+      "transcript": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "review_id": "1c88f2a49c1b",
+      "raw_reference_exact": false,
+      "reference_tokens": 19,
+      "edits": 7,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 15,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_3_visible": "correct",
+        "quantity_3_linked_to_lamps": "ambiguous",
+        "unit_price_1499_90": "correct",
+        "no_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "last_item",
+    "baseline": {
+      "elapsed_sec": 1.47,
+      "response_bytes": 1288,
+      "transcript": "Для компании «Север» 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя «Босс» по 18000 рублей. На последнюю позицию скидка 7%. На лампу скидки нет. Общей скидки нет.",
+      "review_id": "0e6ed8fde99f",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Север» 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя «Босс» по 18000 рублей. На последнюю позицию скидка 7%. На лампу скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.6417,
+      "response_bytes": 3226,
+      "transcript": "Для компании «Север» 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя «Босс» по 18000 рублей. На последнюю позицию скидка 7%. На лампу скидки нет. Общей скидки нет.",
+      "review_id": "0e6ed8fde99f",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 30,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Север» 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя «Босс» по 18000 рублей. На последнюю позицию скидка 7%. На лампу скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__dropouts",
+    "profile": "dropouts",
+    "case": "last_item",
+    "baseline": {
+      "elapsed_sec": 1.4595,
+      "response_bytes": 1250,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.6192,
+      "response_bytes": 3201,
+      "transcript": "Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "9f0e7341bd64",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 10,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 30,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиадных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__noise_20db",
+    "profile": "noise_20db",
+    "case": "last_item",
+    "baseline": {
+      "elapsed_sec": 1.4952,
+      "response_bytes": 1251,
+      "transcript": "Для компании Север 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "16b346d72fd3",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4805,
+      "response_bytes": 3204,
+      "transcript": "Для компании Север 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "review_id": "16b346d72fd3",
+      "raw_reference_exact": false,
+      "reference_tokens": 33,
+      "edits": 9,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 30,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании Север 5 настольных светодиодных ламп по 2000 рублей и 2 кресла руководителя БОС по 18000 рублей. На последнюю позицию скидка 7%. На лампы скидки нет. Общей скидки нет.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "lamps_quantity_5": "correct",
+        "lamps_unit_price_2000": "correct",
+        "chairs_quantity_2": "correct",
+        "chairs_unit_price_18000": "correct",
+        "last_item_discount_7_pct": "correct",
+        "lamps_no_discount": "correct",
+        "no_global_discount": "correct"
+      }
+    }
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__clean",
+    "profile": "clean",
+    "case": "one",
+    "baseline": {
+      "elapsed_sec": 1.7347,
+      "response_bytes": 924,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.4728,
+      "response_bytes": 2123,
+      "transcript": "Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "b9d41a0da89c",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 18,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул «Комфорт» по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__noise_5db",
+    "profile": "noise_5db",
+    "case": "one",
+    "baseline": {
+      "elapsed_sec": 1.5116,
+      "response_bytes": 901,
+      "transcript": "Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "30d2e1963a4d",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 0,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": false,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    },
+    "words": {
+      "elapsed_sec": 1.6095,
+      "response_bytes": 2113,
+      "transcript": "Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "review_id": "30d2e1963a4d",
+      "raw_reference_exact": false,
+      "reference_tokens": 20,
+      "edits": 4,
+      "segments": {
+        "count": 1,
+        "invalid": 0
+      },
+      "words": {
+        "count": 18,
+        "invalid": 0
+      },
+      "segment_words": 0,
+      "segment_match": true,
+      "segment_text": " Для компании «Ромашка» один офисный стул комфорт по 1500 рублей. Без скидки. Срок поставки в пятницу. Предоплата 50%.",
+      "strict_segment_prefix_missing_tail": false,
+      "word_text_match": true,
+      "semantic_fields": {
+        "quantity_1": "correct",
+        "unit_price_1500": "correct",
+        "no_discount": "correct",
+        "delivery_friday": "correct",
+        "prepayment_50_pct": "correct"
+      }
+    }
+  }
+]

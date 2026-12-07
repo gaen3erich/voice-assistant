@@ -1,0 +1,16 @@
+{
+  "started_at": "2026-12-07T10:25:40.692355+00:00",
+  "provider_host": "api.nexara.ru",
+  "endpoint_path": "/v1/audio/transcriptions",
+  "requested_model": "whisper-1",
+  "language": "ru",
+  "timeout_sec": 45,
+  "pair_concurrency": 2,
+  "retry_budget": 4,
+  "fields": {
+    "response_format": "verbose_json",
+    "words_extra": {
+      "timestamp_granularities[]": "word"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "eleven": ["quantity_11", "unit_price_1500", "no_discount", "delivery_friday", "prepayment_50_pct"],
+  "one": ["quantity_1", "unit_price_1500", "no_discount", "delivery_friday", "prepayment_50_pct"],
+  "line_discount": ["desks_quantity_2", "desks_dimensions_120_x_60", "desks_unit_price_15000", "chairs_quantity_3", "chairs_unit_price_4500", "chairs_only_discount_10_pct", "desks_no_discount", "no_global_discount"],
+  "global_discount": ["desks_quantity_2", "desks_dimensions_120_x_60", "desks_unit_price_15000", "chairs_quantity_3", "chairs_unit_price_4500", "global_discount_10_pct", "no_additional_line_discounts"],
+  "self_correction": ["original_quantity_1", "corrected_quantity_11", "explicit_correction", "unit_price_1650", "no_discount"],
+  "fractional_quantity": ["duration_2_5_hours", "hourly_price_2300", "no_discount"],
+  "kopecks": ["quantity_3_visible", "quantity_3_linked_to_lamps", "unit_price_1499_90", "no_discount"],
+  "last_item": ["lamps_quantity_5", "lamps_unit_price_2000", "chairs_quantity_2", "chairs_unit_price_18000", "last_item_discount_7_pct", "lamps_no_discount", "no_global_discount"]
+}

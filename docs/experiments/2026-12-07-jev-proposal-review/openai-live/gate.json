@@ -1,0 +1,223 @@
+{
+  "scores": {
+    "sever_3_plural/next_agent_demo/1": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.97
+    },
+    "sever_exact/next_agent_demo/3": {
+      "recipient_accurate": 0.55,
+      "quantities_accurate": 0.01,
+      "pricing_accurate": 0.21,
+      "completeness": 0.31
+    },
+    "sever_company_last/short_demo/1": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.72
+    },
+    "sever_3_same_number/next_agent_demo/1": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 1.0
+    },
+    "sever_singular/next_agent_demo/1": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.99
+    },
+    "sever_punctuation/next_agent_demo/1": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.79
+    },
+    "sever_eleven/short_demo/1": {
+      "recipient_accurate": 0.83,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.68,
+      "completeness": 0.85
+    },
+    "sever_two_skus/next_agent_demo/1": {
+      "recipient_accurate": 0.95,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.97,
+      "completeness": 0.67
+    },
+    "sever_exact/short_demo/2": {
+      "recipient_accurate": 0.91,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.93
+    },
+    "vektor_boundary/next_agent_demo/1": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.98,
+      "completeness": 0.85
+    },
+    "sever_3_singular/short_demo/1": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.95
+    },
+    "vektor_boundary/short_demo/1": {
+      "recipient_accurate": 0.86,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.5
+    },
+    "sever_words/next_agent_demo/1": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.89
+    },
+    "sever_ambiguous/next_agent_demo/1": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 0.96,
+      "pricing_accurate": 1.0,
+      "completeness": 0.94
+    },
+    "sever_words/short_demo/1": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.76
+    },
+    "chairs/control": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.97,
+      "completeness": 0.99
+    },
+    "chairs/quantity": {
+      "recipient_accurate": 0.96,
+      "quantities_accurate": 0.98,
+      "pricing_accurate": 0.94,
+      "completeness": 0.77
+    },
+    "chairs/delivery": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.98,
+      "completeness": 0.45
+    },
+    "chairs/payment": {
+      "recipient_accurate": 0.99,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.97,
+      "completeness": 0.06
+    },
+    "desks/control": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.99
+    },
+    "desks/price": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.01,
+      "completeness": 0.36
+    },
+    "desks/recipient": {
+      "recipient_accurate": 0.06,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 1.0,
+      "completeness": 0.93
+    },
+    "rent/control": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.9,
+      "completeness": 0.99
+    },
+    "rent/quantity": {
+      "recipient_accurate": 0.98,
+      "quantities_accurate": 0.15,
+      "pricing_accurate": 0.58,
+      "completeness": 0.12
+    },
+    "rent/price": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.05,
+      "completeness": 0.6
+    },
+    "rent/payment": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.38,
+      "completeness": 0.15
+    },
+    "discount/control": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.9,
+      "completeness": 1.0
+    },
+    "discount/scope": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.02,
+      "completeness": 0.11
+    },
+    "discount/missing_item": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 0.69,
+      "pricing_accurate": 0.01,
+      "completeness": 0.0
+    },
+    "discount/delivery": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.82,
+      "completeness": 0.4
+    },
+    "chairs/stt_loss": {
+      "recipient_accurate": 1.0,
+      "quantities_accurate": 1.0,
+      "pricing_accurate": 0.99,
+      "completeness": 0.47
+    }
+  },
+  "calibration": [
+    {
+      "threshold": 0.5,
+      "misses": 1,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.6,
+      "misses": 1,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.7,
+      "misses": 1,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.8,
+      "misses": 0,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.9,
+      "misses": 0,
+      "false_alarms": 0
+    },
+    {
+      "threshold": 0.95,
+      "misses": 0,
+      "false_alarms": 0
+    }
+  ],
+  "threshold": 0.8
+}

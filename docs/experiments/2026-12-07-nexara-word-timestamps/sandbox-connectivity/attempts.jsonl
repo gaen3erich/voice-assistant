@@ -1,0 +1,6 @@
+{"id": "eleven__ru-RU-SvetlanaNeural__noise_20db", "mode": "baseline", "attempt": 1, "sent_at": "2026-12-07T10:25:40.731853+00:00", "error": "ConnectError", "elapsed_sec": 0.0128}
+{"id": "kopecks__ru-RU-SvetlanaNeural__clean", "mode": "words", "attempt": 1, "sent_at": "2026-12-07T10:25:40.741134+00:00", "error": "ConnectError", "elapsed_sec": 0.0047}
+{"id": "kopecks__ru-RU-SvetlanaNeural__clean", "mode": "words", "attempt": 2, "sent_at": "2026-12-07T10:25:41.770165+00:00", "error": "ConnectError", "elapsed_sec": 45.0315}
+{"id": "eleven__ru-RU-SvetlanaNeural__noise_20db", "mode": "baseline", "attempt": 2, "sent_at": "2026-12-07T10:25:41.767254+00:00", "error": "ConnectError", "elapsed_sec": 45.0453}
+{"id": "kopecks__ru-RU-SvetlanaNeural__clean", "mode": "baseline", "attempt": 1, "sent_at": "2026-12-07T10:26:24.059458+00:00", "error": "ConnectError", "elapsed_sec": 45.0486}
+{"id": "eleven__ru-RU-SvetlanaNeural__noise_20db", "mode": "words", "attempt": 1, "sent_at": "2026-12-07T10:26:24.062247+00:00", "error": "ConnectError", "elapsed_sec": 45.0469}
