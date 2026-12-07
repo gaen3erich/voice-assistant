@@ -1,0 +1,101 @@
+[
+  {
+    "id": "sever_exact",
+    "group": "boundary",
+    "text": "Для компании Север 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "company": "Север",
+    "items": [{"sku": "LM-900", "quantity": 3, "unit_price": "1499.90", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_words",
+    "group": "control",
+    "text": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "company": "Север",
+    "items": [{"sku": "LM-900", "quantity": 3, "unit_price": "1499.90", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_punctuation",
+    "group": "control",
+    "text": "Для компании Север: 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "company": "Север",
+    "items": [{"sku": "LM-900", "quantity": 3, "unit_price": "1499.90", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_company_last",
+    "group": "control",
+    "text": "3 настольные светодиодные лампы по 1499 рублей 90 копеек за штуку. Без скидок. Коммерческое предложение для компании Север.",
+    "company": "Север",
+    "items": [{"sku": "LM-900", "quantity": 3, "unit_price": "1499.90", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_singular",
+    "group": "boundary",
+    "text": "Для компании Север 1 настольная светодиодная лампа по цене из прайса. Скидки нет.",
+    "company": "Север",
+    "items": [{"sku": "LM-900", "quantity": 1, "unit_price": "2190.00", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_eleven",
+    "group": "boundary",
+    "text": "Для компании Север 11 настольных светодиодных ламп из прайса. Общая скидка 5 процентов. На позиции скидки нет.",
+    "company": "Север",
+    "items": [{"sku": "LM-900", "quantity": 11, "unit_price": "2190.00", "discount_percent": 0}],
+    "global_discount": 5
+  },
+  {
+    "id": "sever_3_singular",
+    "group": "numbered",
+    "text": "Для компании «Север-3» 1 настольная светодиодная лампа по цене из прайса. Скидки нет.",
+    "company": "Север-3",
+    "items": [{"sku": "LM-900", "quantity": 1, "unit_price": "2190.00", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_3_plural",
+    "group": "numbered",
+    "text": "Для компании Север-3 4 настольные светодиодные лампы по 1499 рублей 90 копеек за штуку. Без скидок.",
+    "company": "Север-3",
+    "items": [{"sku": "LM-900", "quantity": 4, "unit_price": "1499.90", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_3_same_number",
+    "group": "numbered",
+    "text": "Клиент Север-3. Настольные светодиодные лампы, 3 штуки, по цене из каталога. Скидка на лампы 2 процента. Общей скидки нет.",
+    "company": "Север-3",
+    "items": [{"sku": "LM-900", "quantity": 3, "unit_price": "2190.00", "discount_percent": 2}],
+    "global_discount": 0
+  },
+  {
+    "id": "vektor_boundary",
+    "group": "boundary",
+    "text": "Для компании Вектор 3 настольные светодиодные лампы. Цена каждой 1499 рублей 90 копеек. Без скидок.",
+    "company": "Вектор",
+    "items": [{"sku": "LM-900", "quantity": 3, "unit_price": "1499.90", "discount_percent": 0}],
+    "global_discount": 0
+  },
+  {
+    "id": "sever_two_skus",
+    "group": "boundary",
+    "text": "Для компании Север 3 настольные светодиодные лампы по 1499 рублей 90 копеек и 2 кресла руководителя Босс по прайсу. На кресла скидка 7 процентов. На лампы скидки нет. Общая скидка 4 процента.",
+    "company": "Север",
+    "items": [
+      {"sku": "LM-900", "quantity": 3, "unit_price": "1499.90", "discount_percent": 0},
+      {"sku": "CH-400", "quantity": 2, "unit_price": "18990.00", "discount_percent": 7}
+    ],
+    "global_discount": 4
+  },
+  {
+    "id": "sever_ambiguous",
+    "group": "ambiguous",
+    "text": "Черновик КП: Север 3 / настольные светодиодные лампы по прайсу / без скидок.",
+    "company": "Север",
+    "items": [{"sku": "LM-900", "quantity": 3, "unit_price": "2190.00", "discount_percent": 0}],
+    "global_discount": 0
+  }
+]

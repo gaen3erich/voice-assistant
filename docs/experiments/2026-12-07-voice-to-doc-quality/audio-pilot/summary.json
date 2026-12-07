@@ -1,0 +1,89 @@
+{
+  "groups": [
+    {
+      "profile": "text",
+      "attempts": 10,
+      "completed": 10,
+      "financial_errors": 0,
+      "pipeline_failures": 0,
+      "silent_financial_errors": 0,
+      "terms_review": 0,
+      "mean_seconds": 4.16
+    },
+    {
+      "profile": "clean",
+      "attempts": 8,
+      "completed": 8,
+      "financial_errors": 1,
+      "pipeline_failures": 0,
+      "silent_financial_errors": 0,
+      "terms_review": 1,
+      "mean_seconds": 7.89
+    },
+    {
+      "profile": "quiet_24db",
+      "attempts": 8,
+      "completed": 8,
+      "financial_errors": 1,
+      "pipeline_failures": 0,
+      "silent_financial_errors": 0,
+      "terms_review": 0,
+      "mean_seconds": 7.93
+    },
+    {
+      "profile": "noise_20db",
+      "attempts": 8,
+      "completed": 8,
+      "financial_errors": 1,
+      "pipeline_failures": 0,
+      "silent_financial_errors": 0,
+      "terms_review": 0,
+      "mean_seconds": 7.6
+    },
+    {
+      "profile": "noise_5db",
+      "attempts": 8,
+      "completed": 8,
+      "financial_errors": 1,
+      "pipeline_failures": 0,
+      "silent_financial_errors": 0,
+      "terms_review": 0,
+      "mean_seconds": 7.73
+    },
+    {
+      "profile": "pauses",
+      "attempts": 8,
+      "completed": 8,
+      "financial_errors": 1,
+      "pipeline_failures": 0,
+      "silent_financial_errors": 0,
+      "terms_review": 0,
+      "mean_seconds": 8.05
+    },
+    {
+      "profile": "dropouts",
+      "attempts": 8,
+      "completed": 8,
+      "financial_errors": 1,
+      "pipeline_failures": 0,
+      "silent_financial_errors": 0,
+      "terms_review": 0,
+      "mean_seconds": 7.67
+    }
+  ],
+  "total_attempts": 58,
+  "audio_minutes_attempted": 12.04,
+  "llm_total_tokens": 111941,
+  "limits": [
+    "Synthetic screening, not a production error-rate estimate.",
+    "Audio variants share source texts and synthetic voices; observations are dependent. Actual voice count is in manifest.json.",
+    "Dropouts erase information and must be interpreted separately.",
+    "Financial oracle is exact; client identity, units, wording, payment/delivery semantics and PDF layout require manual review.",
+    "Audio versus text differences do not prove STT causality: inspect transcript and repeat if needed.",
+    "No mobile browser, microphone, queue or delivery testing."
+  ],
+  "run_status": "partial_finished_at_user_request",
+  "audio_prepared": 60,
+  "audio_evaluated": 48,
+  "text_evaluated": 10
+}

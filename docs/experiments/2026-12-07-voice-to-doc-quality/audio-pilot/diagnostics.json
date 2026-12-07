@@ -1,0 +1,11 @@
+{
+  "kind": "additional_connectivity_and_tail_probes_not_in_benchmark_counts",
+  "case_id": "eleven",
+  "source": "audio/eleven__ru-RU-SvetlanaNeural__source.wav",
+  "source_sha256": "6538595cdc768b019f57d87a11126a7091ffd2a5b6971c2b946072b422c51be7",
+  "full_transcript": "Сделай коммерческое предложение для компании «Ромашка». 11 офисных стульев комфорт по 1500 рублей за штуку.",
+  "tail_start_sec": 8,
+  "tail_audio": "audio/diagnostic_eleven_tail.wav",
+  "tail_transcript": "Без скидки Срок поставки в пятницу Предоплата 50%",
+  "interpretation": "Separate recognition of the tail recovers payment and delivery terms omitted in the full-file probe; this is a diagnostic observation, not an independent population error-rate estimate."
+}
