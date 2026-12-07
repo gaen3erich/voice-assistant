@@ -1,0 +1,1059 @@
+[
+  {
+    "id": "aurora",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Аврора",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "12",
+          "unit": "шт",
+          "price": "900",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.939,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "zenith",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Зенит",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "18990.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.245,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "horizon",
+    "routed": true,
+    "initial_errors": [
+      "recipient_accurate",
+      "quantities_accurate"
+    ],
+    "review_errors": [
+      "recipient_accurate"
+    ],
+    "candidate": {
+      "recipient": "Горизонт 2",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": 2,
+          "unit": "шт",
+          "price": 2100,
+          "discount": 0
+        }
+      ],
+      "global_discount": 0,
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "correct",
+      "evidence": []
+    },
+    "review_seconds": 1.024,
+    "review_fallback": false,
+    "errors_with_gate": [
+      "recipient_accurate"
+    ]
+  },
+  {
+    "id": "module",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Модуль",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": 4,
+          "unit": "шт",
+          "price": 24500,
+          "discount": 0
+        }
+      ],
+      "global_discount": 0,
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.92,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "office",
+    "routed": true,
+    "initial_errors": [
+      "recipient_accurate"
+    ],
+    "review_errors": [
+      "recipient_accurate"
+    ],
+    "candidate": {
+      "recipient": "Офис 5",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "5",
+          "unit": "шт",
+          "price": "16000",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.97,
+    "review_fallback": false,
+    "errors_with_gate": [
+      "recipient_accurate"
+    ]
+  },
+  {
+    "id": "mir",
+    "routed": false,
+    "initial_errors": [
+      "recipient_accurate"
+    ],
+    "review_errors": [
+      "recipient_accurate"
+    ],
+    "candidate": {
+      "recipient": "Мир 1",
+      "items": [
+        {
+          "sku": "TB-700",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "32900.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.919,
+    "review_fallback": false,
+    "errors_with_gate": [
+      "recipient_accurate"
+    ]
+  },
+  {
+    "id": "orion7",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Орион 7",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "18990.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.947,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "contour23",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "decision": "confirm",
+      "evidence": [
+        {
+          "field": "recipient",
+          "quote": "Компании Контур-23"
+        },
+        {
+          "field": "items",
+          "quote": "четыре офисных стула Комфорт по 6000 рублей каждый"
+        },
+        {
+          "field": "delivery",
+          "quote": "не назван срок поставки"
+        }
+      ],
+      "recipient": "Контур-23",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": 4,
+          "unit": "шт",
+          "price": 6000,
+          "discount": 0
+        }
+      ],
+      "global_discount": 0,
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "review_seconds": 1.334,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "sector4",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Сектор 4",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "2190.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.923,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "beta3",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Бета-3",
+      "items": [
+        {
+          "sku": "SF-950",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "12990.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.921,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "orbit",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Орбита",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "22",
+          "unit": "шт",
+          "price": "4590.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.856,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "matrix",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Матрица",
+      "items": [
+        {
+          "sku": "ST-200",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "10990",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.496,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "factor",
+    "routed": true,
+    "initial_errors": [
+      "completeness"
+    ],
+    "review_errors": [
+      "completeness"
+    ],
+    "candidate": {
+      "recipient": "Фактор",
+      "items": [
+        {
+          "sku": "DR-800",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "6.99E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.599E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "review_seconds": 2.552,
+    "review_fallback": true,
+    "errors_with_gate": [
+      "completeness"
+    ]
+  },
+  {
+    "id": "gamma",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Гамма",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9000",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.889,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "alto",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Альто",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "8",
+          "unit": "шт",
+          "price": "1750.05",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "2",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.929,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "basis",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Базис",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "18990.00",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4590.00",
+          "discount": "8"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.172,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "atlas",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Атлас",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "24500",
+          "discount": "0"
+        },
+        {
+          "sku": "SF-950",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "12990",
+          "discount": "3"
+        }
+      ],
+      "global_discount": "6",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.152,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "vega",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Вега",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1995",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.903,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "sigma",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Сигма",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "15990.00",
+          "discount": "0"
+        },
+        {
+          "sku": "DS-1000",
+          "quantity": "1",
+          "unit": "услуга",
+          "price": "3500.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "пятница",
+      "payment": "Предоплата 25%",
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.141,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "dialog",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Диалог",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "3.5",
+          "unit": "час",
+          "price": "2270",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "Предоплата 100%",
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.954,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "platon",
+    "routed": false,
+    "initial_errors": [
+      "completeness"
+    ],
+    "review_errors": [
+      "completeness"
+    ],
+    "candidate": {
+      "recipient": "Платон",
+      "items": [
+        {
+          "sku": "TB-700",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "32900.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "Предоплата 10%",
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.829,
+    "review_fallback": false,
+    "errors_with_gate": [
+      "completeness"
+    ]
+  },
+  {
+    "id": "marina",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Марина",
+      "items": [
+        {
+          "sku": "ST-200",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "10000",
+          "discount": "0"
+        },
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8200",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.176,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "matrix9",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Матрица 9",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "24500",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "3 рабочих дня",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.095,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "delta",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Дельта",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "9",
+          "unit": "шт",
+          "price": "18990.00",
+          "discount": "1"
+        }
+      ],
+      "global_discount": "9",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.773,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "sirius",
+    "routed": true,
+    "initial_errors": [
+      "completeness"
+    ],
+    "review_errors": [
+      "completeness"
+    ],
+    "candidate": {
+      "recipient": "Сириус",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "15",
+          "unit": "шт",
+          "price": "4590.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.948,
+    "review_fallback": false,
+    "errors_with_gate": [
+      "completeness"
+    ]
+  },
+  {
+    "id": "spring",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Весна",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "18990.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.88,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "vector12",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Вектор-12",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "12",
+          "unit": "шт",
+          "price": "2190.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.966,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "office7",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Офис 7",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "15500",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.067,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "lira",
+    "routed": true,
+    "initial_errors": [
+      "quantities_accurate"
+    ],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Лира",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1200",
+          "discount": "0"
+        },
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1200",
+          "discount": "5"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "correct",
+      "evidence": []
+    },
+    "review_seconds": 1.079,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "reed",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Камыш",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "5",
+          "unit": "шт",
+          "price": "6000.05",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.941,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "taiga",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Тайга",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "15990",
+          "discount": "0"
+        },
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "24500",
+          "discount": "10"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.146,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "omega",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Омега",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "18990.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "четверг",
+      "payment": "предоплата 25%",
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 1.029,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "sfera",
+    "routed": false,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Сфера",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9099.09",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.954,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "gorizont11",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Горизонт-11",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "2200",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "11",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.923,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "alpha",
+    "routed": true,
+    "initial_errors": [
+      "completeness"
+    ],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Альфа",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "18990.00",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-300",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "4590.00",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "среда",
+      "payment": null,
+      "decision": "correct",
+      "evidence": [
+        {
+          "field": "recipient",
+          "quote": "Для компании Альфа"
+        },
+        {
+          "field": "items",
+          "quote": "3 кресла Босс и 7 стульев Комфорт"
+        },
+        {
+          "field": "delivery",
+          "quote": "поставка в среду"
+        }
+      ]
+    },
+    "review_seconds": 1.598,
+    "review_fallback": false,
+    "errors_with_gate": []
+  },
+  {
+    "id": "cobalt",
+    "routed": true,
+    "initial_errors": [],
+    "review_errors": [],
+    "candidate": {
+      "recipient": "Кобальт",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "24500",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null,
+      "decision": "confirm",
+      "evidence": []
+    },
+    "review_seconds": 0.813,
+    "review_fallback": false,
+    "errors_with_gate": []
+  }
+]
