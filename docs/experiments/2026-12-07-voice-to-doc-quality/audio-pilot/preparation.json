@@ -1,0 +1,14 @@
+{
+  "cases_sha256": "11b9cdebe7be347b11fb7b950bdbecdb2c748463d981a5f301e3dcff3499de53",
+  "voices": [
+    "ru-RU-SvetlanaNeural"
+  ],
+  "profiles": [
+    "clean",
+    "quiet_24db",
+    "noise_20db",
+    "noise_5db",
+    "pauses",
+    "dropouts"
+  ]
+}

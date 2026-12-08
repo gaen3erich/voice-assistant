@@ -1,0 +1,770 @@
+[
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "eleven",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/eleven__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 16.656,
+    "sha256": "a680438a8f14e408c24be03c231efc2ede859a50dda2f7247d3995d55c8001ec",
+    "seed": 861084895,
+    "destructive": false,
+    "reference": "Сделай коммерческое предложение для компании Ромашка. Одиннадцать офисных стульев Комфорт по полторы тысячи рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__clean",
+    "case_id": "kopecks",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/kopecks__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 11.208,
+    "sha256": "664fb886f4f5c99f4ae87c43a05379baf873971d20187c8184ca97a9288e420b",
+    "seed": 1368117905,
+    "destructive": false,
+    "reference": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "eleven",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/eleven__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 16.656,
+    "sha256": "6edcbd9e32f7e82e926c2ca53ed8c8109edb72de851c5e13cba1ad52550d7e86",
+    "seed": 3177303564,
+    "destructive": false,
+    "reference": "Сделай коммерческое предложение для компании Ромашка. Одиннадцать офисных стульев Комфорт по полторы тысячи рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "self_correction",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/self_correction__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 14.544,
+    "sha256": "0e0a28b2edf2bc49f31684b8d563f7f03bd536c8f72a02207568339fc50c822c",
+    "seed": 1530660233,
+    "destructive": false,
+    "reference": "Для компании Маяк один офисный стул Комфорт. Нет, поправка: не один, а одиннадцать стульев Комфорт. Цена каждого тысяча шестьсот пятьдесят рублей. Скидок нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "fractional_quantity",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/fractional_quantity__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 10.128,
+    "sha256": "61c6f68bb3441727c95621d72a74626b89590728cd95b00622598e8cda1575aa",
+    "seed": 1963022185,
+    "destructive": false,
+    "reference": "Для компании Маяк аренда конференц-зала на два с половиной часа. Стоимость часа две тысячи триста рублей. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "self_correction",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/self_correction__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 14.544,
+    "sha256": "2a6eff318006fc106e1677a533798cf4e985744f82f49178b4de898c9bd55a1d",
+    "seed": 2965015068,
+    "destructive": false,
+    "reference": "Для компании Маяк один офисный стул Комфорт. Нет, поправка: не один, а одиннадцать стульев Комфорт. Цена каждого тысяча шестьсот пятьдесят рублей. Скидок нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "one",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/one__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 13.104,
+    "sha256": "e027c3a75bf344dfbafeaac92bd9931391079aefa91b4d923d5cbb05c303b07f",
+    "seed": 1582785025,
+    "destructive": true,
+    "reference": "Для компании Ромашка один офисный стул Комфорт по полторы тысячи рублей. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__clean",
+    "case_id": "last_item",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/last_item__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 16.608,
+    "sha256": "60c7f9f84c3c5f311480dea27925364b7d29fd7a05717c97410f814d42cfc53f",
+    "seed": 1195588057,
+    "destructive": false,
+    "reference": "Для компании Север пять настольных светодиодных ламп по две тысячи рублей и два кресла руководителя Босс по восемнадцать тысяч рублей. На последнюю позицию скидка семь процентов. На лампы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "kopecks",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/kopecks__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 11.208,
+    "sha256": "332553911f2628e49ba5f25d080b08bbb8802b21d2e7e6d8334e94e5d575ab8f",
+    "seed": 2382663622,
+    "destructive": false,
+    "reference": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "fractional_quantity",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/fractional_quantity__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 10.128,
+    "sha256": "303a8566aa8439dbb9810be51ea9990e6a24fa317f95d55ab473a599f54e61cc",
+    "seed": 636586573,
+    "destructive": false,
+    "reference": "Для компании Маяк аренда конференц-зала на два с половиной часа. Стоимость часа две тысячи триста рублей. Без скидок.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "line_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/line_discount__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 20.112,
+    "sha256": "df684ca1f89c79b53c60aec2cfe6b7482c64c6da72d3e13d7faa95c2a0dce9df",
+    "seed": 2405137447,
+    "destructive": true,
+    "reference": "Коммерческое предложение для компании Вектор. Два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Только на стулья скидка десять процентов. На столы скидки нет. Общей скидки нет.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "self_correction",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/self_correction__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 14.544,
+    "sha256": "a16f0d3ae162db9d9790e3f8a430f2813daeefd7d26c854858eeac8f4c793337",
+    "seed": 1937311337,
+    "destructive": true,
+    "reference": "Для компании Маяк один офисный стул Комфорт. Нет, поправка: не один, а одиннадцать стульев Комфорт. Цена каждого тысяча шестьсот пятьдесят рублей. Скидок нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "one",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/one__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 14.504,
+    "sha256": "00be65da454afc0be3e1efa5628ea037a3f902ade7f713ea1b1158d867e5a978",
+    "seed": 3793177545,
+    "destructive": false,
+    "reference": "Для компании Ромашка один офисный стул Комфорт по полторы тысячи рублей. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "line_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/line_discount__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 21.512,
+    "sha256": "42a4657098f163d9ed92e0d8fe98617deeac1ef25c9ed2a17a1ccc4490ab5767",
+    "seed": 3598504769,
+    "destructive": false,
+    "reference": "Коммерческое предложение для компании Вектор. Два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Только на стулья скидка десять процентов. На столы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "fractional_quantity",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/fractional_quantity__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 11.528,
+    "sha256": "e1f398a5081526ad226263e84846ea72d5827c926a06e7b2842ccc88a04db429",
+    "seed": 1638982877,
+    "destructive": false,
+    "reference": "Для компании Маяк аренда конференц-зала на два с половиной часа. Стоимость часа две тысячи триста рублей. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__clean",
+    "case_id": "global_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/global_discount__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 16.152,
+    "sha256": "e76492649a160851291fc700014eb162abc10741cd4b503687e62a4f7f095ecd",
+    "seed": 2456530291,
+    "destructive": false,
+    "reference": "Для компании Вектор два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Общая скидка на всё коммерческое предложение десять процентов, дополнительных скидок на позиции нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "self_correction",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/self_correction__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 15.944,
+    "sha256": "145d185d93782add036b6460928df5fc538dc23802e7bbe519af654b7e1d8a27",
+    "seed": 455457071,
+    "destructive": false,
+    "reference": "Для компании Маяк один офисный стул Комфорт. Нет, поправка: не один, а одиннадцать стульев Комфорт. Цена каждого тысяча шестьсот пятьдесят рублей. Скидок нет.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__clean",
+    "case_id": "self_correction",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/self_correction__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 14.544,
+    "sha256": "2fd395915b1aa227e1eeade1392c38825c1b297f1c73b2629ea7b4a81faef257",
+    "seed": 1148421735,
+    "destructive": false,
+    "reference": "Для компании Маяк один офисный стул Комфорт. Нет, поправка: не один, а одиннадцать стульев Комфорт. Цена каждого тысяча шестьсот пятьдесят рублей. Скидок нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "one",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/one__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 13.104,
+    "sha256": "a7bd7c541c9eeb0ac41c688a89595db024f02ec67de43ddcc3a54792eeb2e357",
+    "seed": 3202907758,
+    "destructive": false,
+    "reference": "Для компании Ромашка один офисный стул Комфорт по полторы тысячи рублей. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "global_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/global_discount__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 17.552,
+    "sha256": "90c99039776993a0eba6e8e6bd20c40108735992300668eaf5406a380dc69a8b",
+    "seed": 1595847690,
+    "destructive": false,
+    "reference": "Для компании Вектор два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Общая скидка на всё коммерческое предложение десять процентов, дополнительных скидок на позиции нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "line_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/line_discount__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 20.112,
+    "sha256": "5921cf3e720859c70b2b04f63e544f54165af77a293163376f98f131a1bab10e",
+    "seed": 3800465794,
+    "destructive": false,
+    "reference": "Коммерческое предложение для компании Вектор. Два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Только на стулья скидка десять процентов. На столы скидки нет. Общей скидки нет.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "global_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/global_discount__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 16.152,
+    "sha256": "5b42d6ae7e4ce05d26859e596362649f597021a5bc9118e36b76a27be0720651",
+    "seed": 1640787476,
+    "destructive": true,
+    "reference": "Для компании Вектор два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Общая скидка на всё коммерческое предложение десять процентов, дополнительных скидок на позиции нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "fractional_quantity",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/fractional_quantity__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 10.128,
+    "sha256": "2cc95da39c4430a22996a6e5cdf63e601810751a69b2a42157352978c3d2874d",
+    "seed": 2134129279,
+    "destructive": true,
+    "reference": "Для компании Маяк аренда конференц-зала на два с половиной часа. Стоимость часа две тысячи триста рублей. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "kopecks",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/kopecks__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 11.208,
+    "sha256": "a14138560110b75581cb7b48444637724a4bb36358c44a8bca6520b0a4b6cd7f",
+    "seed": 2293230017,
+    "destructive": false,
+    "reference": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__clean",
+    "case_id": "fractional_quantity",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/fractional_quantity__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 10.128,
+    "sha256": "2a961f402ad5e8beb49222123e2b4639c6b998bec1cd8389c36809ba6f7831ae",
+    "seed": 2343692387,
+    "destructive": false,
+    "reference": "Для компании Маяк аренда конференц-зала на два с половиной часа. Стоимость часа две тысячи триста рублей. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "one",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/one__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 13.104,
+    "sha256": "d48789fd3cfc44087da5b6d60fa2a4d19a3b305fcc649c0289ae90a6bb7fb5ec",
+    "seed": 1947882806,
+    "destructive": false,
+    "reference": "Для компании Ромашка один офисный стул Комфорт по полторы тысячи рублей. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "self_correction__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "self_correction",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/self_correction__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 14.544,
+    "sha256": "0d4d48ebf00a6720128fe4236bf6d628e9b992e6ebc30d8359a928a7d3c37460",
+    "seed": 3887924331,
+    "destructive": false,
+    "reference": "Для компании Маяк один офисный стул Комфорт. Нет, поправка: не один, а одиннадцать стульев Комфорт. Цена каждого тысяча шестьсот пятьдесят рублей. Скидок нет.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "last_item",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/last_item__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 18.008,
+    "sha256": "5c88e06f42d86ca82d4bf16d7cda079ee0fc4858167f5e1de023a27113c1f14b",
+    "seed": 1233725082,
+    "destructive": false,
+    "reference": "Для компании Север пять настольных светодиодных ламп по две тысячи рублей и два кресла руководителя Босс по восемнадцать тысяч рублей. На последнюю позицию скидка семь процентов. На лампы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "eleven",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/eleven__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 18.056,
+    "sha256": "c0ed20ce550943d540b2b4d046e51857608b3044dbe2598778fe1d404faccf23",
+    "seed": 3360683173,
+    "destructive": false,
+    "reference": "Сделай коммерческое предложение для компании Ромашка. Одиннадцать офисных стульев Комфорт по полторы тысячи рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "line_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/line_discount__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 20.112,
+    "sha256": "8c829e297702d6d55ce8d529c7503b941c7d80dc01fd6d89342083124f0250f2",
+    "seed": 744324453,
+    "destructive": false,
+    "reference": "Коммерческое предложение для компании Вектор. Два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Только на стулья скидка десять процентов. На столы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "fractional_quantity__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "fractional_quantity",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/fractional_quantity__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 10.128,
+    "sha256": "1152e10ce2c22859e043cdae5f74df73018f7f0b436b715fb9dac3c296cab212",
+    "seed": 856417427,
+    "destructive": false,
+    "reference": "Для компании Маяк аренда конференц-зала на два с половиной часа. Стоимость часа две тысячи триста рублей. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__clean",
+    "case_id": "line_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/line_discount__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 20.112,
+    "sha256": "cb7bcb01d2e25f3644f92e5489f03158d71e6a4186f862e0ffb76e55cfd8d015",
+    "seed": 2268908946,
+    "destructive": false,
+    "reference": "Коммерческое предложение для компании Вектор. Два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Только на стулья скидка десять процентов. На столы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__clean",
+    "case_id": "eleven",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/eleven__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 16.656,
+    "sha256": "ae04ece53968f41ba3039e5e653057401f5e67877d395e5c97a572bca39a7473",
+    "seed": 1564290752,
+    "destructive": false,
+    "reference": "Сделай коммерческое предложение для компании Ромашка. Одиннадцать офисных стульев Комфорт по полторы тысячи рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "line_discount__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "line_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/line_discount__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 20.112,
+    "sha256": "7a1977a6fa33f682d189915d514f2066de458137132d96150aef620eb7f4439e",
+    "seed": 3467996589,
+    "destructive": false,
+    "reference": "Коммерческое предложение для компании Вектор. Два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Только на стулья скидка десять процентов. На столы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "last_item",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/last_item__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 16.608,
+    "sha256": "54697fa9c7af2be3880f4763b38b63f237bd50c00045f167767bfc7eb860b737",
+    "seed": 1105728306,
+    "destructive": false,
+    "reference": "Для компании Север пять настольных светодиодных ламп по две тысячи рублей и два кресла руководителя Босс по восемнадцать тысяч рублей. На последнюю позицию скидка семь процентов. На лампы скидки нет. Общей скидки нет.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "global_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/global_discount__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 16.152,
+    "sha256": "0728ff8cb561782a57e829001fabcf3206345334b964dde75f475f740e33e218",
+    "seed": 2990748050,
+    "destructive": false,
+    "reference": "Для компании Вектор два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Общая скидка на всё коммерческое предложение десять процентов, дополнительных скидок на позиции нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "kopecks",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/kopecks__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 11.208,
+    "sha256": "c28309b05d017777743174829406c57a88f1b64ab367bc5ef0960510e92638d8",
+    "seed": 1639607359,
+    "destructive": false,
+    "reference": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "eleven",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/eleven__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 16.656,
+    "sha256": "7160d91997ec42aaabad2de771aea339f3a3f617f5704bc7e829af91a3023dd1",
+    "seed": 2587041365,
+    "destructive": false,
+    "reference": "Сделай коммерческое предложение для компании Ромашка. Одиннадцать офисных стульев Комфорт по полторы тысячи рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "eleven__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "eleven",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/eleven__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 16.656,
+    "sha256": "e5d51650a232bd3f4d485884eb0f3c128b2d7b7d6f6fb0e4594f0f8c4712a54e",
+    "seed": 1054511462,
+    "destructive": true,
+    "reference": "Сделай коммерческое предложение для компании Ромашка. Одиннадцать офисных стульев Комфорт по полторы тысячи рублей за штуку. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__pauses",
+    "case_id": "kopecks",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "pauses",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/kopecks__ru-RU-SvetlanaNeural__pauses.wav",
+    "duration_sec": 12.608,
+    "sha256": "a905eff25b469780d24d72208c83d2ea5000d2abcf15e02d92ceb9aedc71dc03",
+    "seed": 300959932,
+    "destructive": false,
+    "reference": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__quiet_24db",
+    "case_id": "global_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "quiet_24db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/global_discount__ru-RU-SvetlanaNeural__quiet_24db.wav",
+    "duration_sec": 16.152,
+    "sha256": "1b8ec859d98935612bf82f8e6acc27b3bd9cd8f0c9696158da702433bbfdfdb6",
+    "seed": 980230067,
+    "destructive": false,
+    "reference": "Для компании Вектор два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Общая скидка на всё коммерческое предложение десять процентов, дополнительных скидок на позиции нет.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "global_discount__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "global_discount",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/global_discount__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 16.152,
+    "sha256": "68a64da1d1ffc331d41d3ba5eb738f061371bbfa13946427ececcf026c9b810d",
+    "seed": 1221177902,
+    "destructive": false,
+    "reference": "Для компании Вектор два письменных стола Практик размером сто двадцать на шестьдесят по пятнадцать тысяч рублей и три офисных стула Комфорт по четыре тысячи пятьсот рублей. Общая скидка на всё коммерческое предложение десять процентов, дополнительных скидок на позиции нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "kopecks__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "kopecks",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/kopecks__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 11.208,
+    "sha256": "960db68c9118f81893f069ff67c5d8a4963695358fa0c791f9e1e022797d843f",
+    "seed": 2820142810,
+    "destructive": true,
+    "reference": "Для компании Север три настольные светодиодные лампы. Цена каждой одна тысяча четыреста девяносто девять рублей девяносто копеек. Без скидок.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "last_item",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/last_item__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 16.608,
+    "sha256": "c23573c72f96599442a0ab3f31224393648da5ae38e92f8d2f528be5960159c5",
+    "seed": 4120680630,
+    "destructive": false,
+    "reference": "Для компании Север пять настольных светодиодных ламп по две тысячи рублей и два кресла руководителя Босс по восемнадцать тысяч рублей. На последнюю позицию скидка семь процентов. На лампы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__dropouts",
+    "case_id": "last_item",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "dropouts",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/last_item__ru-RU-SvetlanaNeural__dropouts.wav",
+    "duration_sec": 16.608,
+    "sha256": "e27701fd72065011bc325a81ea77e7bbf7a171af2185f93d29ea9148b87927ed",
+    "seed": 1151478199,
+    "destructive": true,
+    "reference": "Для компании Север пять настольных светодиодных ламп по две тысячи рублей и два кресла руководителя Босс по восемнадцать тысяч рублей. На последнюю позицию скидка семь процентов. На лампы скидки нет. Общей скидки нет.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "last_item__ru-RU-SvetlanaNeural__noise_20db",
+    "case_id": "last_item",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_20db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/last_item__ru-RU-SvetlanaNeural__noise_20db.wav",
+    "duration_sec": 16.608,
+    "sha256": "03b3da82a24939b974ce0f3ccfc891c3e7cc4808c2051249dc10f69c48fe6e4c",
+    "seed": 2084905,
+    "destructive": false,
+    "reference": "Для компании Север пять настольных светодиодных ламп по две тысячи рублей и два кресла руководителя Босс по восемнадцать тысяч рублей. На последнюю позицию скидка семь процентов. На лампы скидки нет. Общей скидки нет.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__clean",
+    "case_id": "one",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "clean",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/one__ru-RU-SvetlanaNeural__clean.wav",
+    "duration_sec": 13.104,
+    "sha256": "faeb72625ca27a7709119d04b3dc01bcb6079376342d09eb886350eff6b1df7f",
+    "seed": 3420854425,
+    "destructive": false,
+    "reference": "Для компании Ромашка один офисный стул Комфорт по полторы тысячи рублей. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "baseline",
+      "words"
+    ]
+  },
+  {
+    "id": "one__ru-RU-SvetlanaNeural__noise_5db",
+    "case_id": "one",
+    "voice": "ru-RU-SvetlanaNeural",
+    "profile": "noise_5db",
+    "audio": "docs/experiments/2026-12-07-voice-to-doc-quality/audio-pilot/audio/one__ru-RU-SvetlanaNeural__noise_5db.wav",
+    "duration_sec": 13.104,
+    "sha256": "b421fe8ccf0d310d2b5e301ffa876504e3fd03548e3ff6396a5f58db105e9996",
+    "seed": 2034224109,
+    "destructive": false,
+    "reference": "Для компании Ромашка один офисный стул Комфорт по полторы тысячи рублей. Без скидки. Срок поставки в пятницу. Предоплата пятьдесят процентов.",
+    "order": [
+      "words",
+      "baseline"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "cases": 36,
+  "correct_initial": 28,
+  "correct_with_gate": 25,
+  "correct_always_review": 23,
+  "skipped_corrected": [],
+  "skipped_spoiled": [
+    "matrix9",
+    "sfera"
+  ],
+  "luna_calls_with_gate": 36,
+  "tokens": {
+    "luna": {
+      "input_tokens": 50167,
+      "output_tokens": 0
+    },
+    "gigachat_with_gate": {
+      "input_tokens": 15826,
+      "output_tokens": 2695
+    },
+    "gigachat_always": {
+      "input_tokens": 26559,
+      "output_tokens": 4180
+    },
+    "gigachat_extra": {
+      "input_tokens": 10733,
+      "output_tokens": 1485
+    }
+  },
+  "seconds": {
+    "with_gate": {
+      "p50": 0.777,
+      "p95": 1.873
+    },
+    "always_review": {
+      "p50": 0.516,
+      "p95": 1.054
+    }
+  },
+  "returned_models": [
+    "GigaChat-3-Lightning:32.4.16.3"
+  ],
+  "retries": [
+    "gamma",
+    "dialog"
+  ],
+  "fallback_to_original": [],
+  "gigachat_calls_with_gate": 21,
+  "gigachat_calls_always_review": 36
+}

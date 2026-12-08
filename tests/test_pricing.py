@@ -108,6 +108,53 @@ def test_unknown_matched_sku_warns_and_keeps_name() -> None:
     assert item.unit_price == Decimal("0")
     assert item.price_source == "missing"
     assert any("GHOST-1" in warning for warning in proposal.warnings)
+    assert proposal.pricing_complete is False
+    assert proposal.missing_price_count == 1
+
+
+def test_catalog_zero_price_is_missing_and_counts() -> None:
+    catalog = dict(CATALOG)
+    catalog["FREE"] = CatalogItem(sku="FREE", name="Бесплатно", price=Decimal("0"))
+    draft = make_draft(
+        items=[
+            ExtractedLineItem(
+                raw_mention="бесплатно",
+                matched_sku="FREE",
+                name="Бесплатно",
+                quantity=Decimal("1"),
+            )
+        ]
+    )
+    proposal = price_proposal(
+        draft,
+        catalog,
+        proposal_number="КП-1",
+        date_str="03.12.2026",
+        vat_mode="none",
+        vat_rate=Decimal("0"),
+    )
+    assert proposal.items[0].price_source == "missing"
+    assert proposal.pricing_complete is False
+    assert proposal.missing_price_count == 1
+
+
+def test_voice_override_zero_is_known_and_complete() -> None:
+    draft = make_draft(
+        items=[
+            ExtractedLineItem(
+                raw_mention="бесплатно",
+                matched_sku="ST-100",
+                name="Стол",
+                quantity=Decimal("1"),
+                override_price=Decimal("0"),
+            )
+        ]
+    )
+    proposal = price(draft)
+    assert proposal.items[0].price_source == "voice_override"
+    assert proposal.pricing_complete is True
+    assert proposal.missing_price_count == 0
+    assert proposal.grand_total == Decimal("0.00")
 
 
 def test_voice_override_price() -> None:

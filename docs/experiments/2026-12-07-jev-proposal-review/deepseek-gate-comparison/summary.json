@@ -1,0 +1,82 @@
+{
+  "cases": 36,
+  "correct_initial": 28,
+  "correct_with_gate": 32,
+  "correct_always_review": 33,
+  "skipped_corrected": [
+    "platon"
+  ],
+  "skipped_spoiled": [],
+  "luna_calls_with_gate": 36,
+  "tokens": {
+    "luna": {
+      "input_tokens": 50167,
+      "output_tokens": 0
+    },
+    "deepseek_with_gate": {
+      "input_tokens": 32230,
+      "output_tokens": 86414
+    },
+    "deepseek_always": {
+      "input_tokens": 49830,
+      "output_tokens": 118386
+    },
+    "deepseek_extra": {
+      "input_tokens": 17600,
+      "output_tokens": 31972
+    }
+  },
+  "seconds": {
+    "with_gate": {
+      "p50": 7.123,
+      "p95": 40.404
+    },
+    "always_review": {
+      "p50": 9.841,
+      "p95": 39.401
+    }
+  },
+  "deepseek_calls_with_gate": 21,
+  "deepseek_calls_always_review": 36,
+  "first_pass_truncated": [
+    "aurora",
+    "horizon",
+    "module",
+    "office",
+    "orbit",
+    "gamma",
+    "alto",
+    "atlas",
+    "dialog",
+    "platon",
+    "marina",
+    "delta",
+    "spring",
+    "taiga",
+    "gorizont11",
+    "alpha",
+    "cobalt"
+  ],
+  "fallback_to_original": [
+    "office"
+  ],
+  "returned_models": [
+    "deepseek-flash"
+  ],
+  "deepseek_usage": {
+    "with_gate": {
+      "calls": 34,
+      "prompt_cache_hit_tokens": 9984,
+      "prompt_cache_miss_tokens": 22246,
+      "completion_tokens": 86414,
+      "reasoning_tokens": 83774
+    },
+    "always_review": {
+      "calls": 53,
+      "prompt_cache_hit_tokens": 13056,
+      "prompt_cache_miss_tokens": 36774,
+      "completion_tokens": 118386,
+      "reasoning_tokens": 114029
+    }
+  }
+}

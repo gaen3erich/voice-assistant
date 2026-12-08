@@ -7,6 +7,7 @@ import csv
 import io
 import re
 import threading
+from collections.abc import Mapping
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
@@ -14,8 +15,52 @@ from app.core.errors import TenantConfigError
 from app.core.grounding import build_vocabulary_hint
 from app.core.models import CatalogItem
 
-REQUIRED_COLUMNS = {"sku", "name", "price"}
+DEFAULT_COLUMNS = {
+    "sku": "sku",
+    "name": "name",
+    "price": "price",
+    "unit": "unit",
+    "aliases": "aliases",
+}
+REQUIRED_ROLES = {"sku", "name", "price"}
 ALIAS_SEPARATORS = re.compile(r"[|;]")
+
+
+def _resolve_columns(
+    columns: Mapping[str, str] | None,
+    available: dict[str, str],
+    source_name: str,
+) -> dict[str, str]:
+    requested = dict(columns if columns is not None else DEFAULT_COLUMNS)
+    unknown = set(requested) - set(DEFAULT_COLUMNS)
+    if unknown:
+        raise TenantConfigError(
+            f"В прайсе {source_name} неизвестные роли колонок: {', '.join(sorted(unknown))}"
+        )
+    missing_roles = REQUIRED_ROLES - set(requested)
+    if missing_roles:
+        raise TenantConfigError(
+            f"В прайсе {source_name} не заданы роли: {', '.join(sorted(missing_roles))}"
+        )
+
+    resolved: dict[str, str] = {}
+    used_headers: set[str] = set()
+    for role, header in requested.items():
+        actual = available.get(header.strip().casefold())
+        if actual is None:
+            if role in REQUIRED_ROLES or columns is not None:
+                raise TenantConfigError(
+                    f"В прайсе {source_name} нет колонки {header!r} для роли {role}"
+                )
+            continue
+        key = actual.casefold()
+        if key in used_headers:
+            raise TenantConfigError(
+                f"В прайсе {source_name} колонка {actual!r} назначена на две роли"
+            )
+        used_headers.add(key)
+        resolved[role] = actual
+    return resolved
 
 
 def parse_price(raw: str) -> Decimal:
@@ -29,52 +74,67 @@ def parse_price(raw: str) -> Decimal:
         raise TenantConfigError(f"Не удалось разобрать цену: {raw!r}") from exc
 
 
-def parse_catalog_csv(text: str, source_name: str = "catalog.csv") -> list[CatalogItem]:
-    """Разбирает CSV-прайс из строки; общий код для файла и Google Sheets."""
+def parse_catalog_csv(
+    text: str,
+    source_name: str = "catalog.csv",
+    columns: Mapping[str, str] | None = None,
+) -> list[CatalogItem]:
+    """Разбирает CSV-прайс по явному маппингу колонок (ADR-0024)."""
     reader = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
-    fieldnames = {name.strip().lower() for name in (reader.fieldnames or [])}
-    missing = REQUIRED_COLUMNS - fieldnames
-    if missing:
-        raise TenantConfigError(
-            f"В прайсе {source_name} нет колонок: {', '.join(sorted(missing))}"
-        )
+    headers = [
+        (name, name.strip())
+        for name in (reader.fieldnames or [])
+        if name is not None
+    ]
+    available = {stripped.casefold(): original for original, stripped in headers}
+    resolved = _resolve_columns(columns, available, source_name)
 
     items: list[CatalogItem] = []
     seen: set[str] = set()
     for line_number, row in enumerate(reader, start=2):
-        normalized = {
-            (key or "").strip().lower(): (value or "").strip()
-            for key, value in row.items()
-            if key is not None
+        values = {
+            role: (row.get(header) or "").strip()
+            for role, header in resolved.items()
         }
-        sku = normalized.get("sku", "")
-        name = normalized.get("name", "")
+        sku = values.get("sku", "")
+        name = values.get("name", "")
         if not sku and not name:
             continue
         if not sku or not name:
-            raise TenantConfigError(f"Прайс {source_name}, строка {line_number}: нет sku или названия")
+            raise TenantConfigError(
+                f"Прайс {source_name}, строка {line_number}: нет sku или названия"
+            )
         if sku in seen:
             raise TenantConfigError(f"Прайс {source_name}, строка {line_number}: дубль sku {sku}")
         seen.add(sku)
 
         aliases = [
             alias.strip()
-            for alias in ALIAS_SEPARATORS.split(normalized.get("aliases", ""))
+            for alias in ALIAS_SEPARATORS.split(values.get("aliases", ""))
             if alias.strip()
         ]
-        try:
-            price = parse_price(normalized.get("price", ""))
-        except TenantConfigError as exc:
-            raise TenantConfigError(
-                f"Прайс {source_name}, строка {line_number}: {exc}"
-            ) from exc
+        raw_price = values.get("price", "")
+        price_missing = not raw_price
+        if price_missing:
+            price = Decimal("0")
+        else:
+            try:
+                price = parse_price(raw_price)
+            except TenantConfigError as exc:
+                raise TenantConfigError(
+                    f"Прайс {source_name}, строка {line_number}: {exc}"
+                ) from exc
+            if price <= 0:
+                price = Decimal("0")
+                price_missing = True
 
         items.append(
             CatalogItem(
                 sku=sku,
                 name=name,
-                unit=normalized.get("unit") or "шт",
+                unit=values.get("unit") or "шт",
                 price=price,
+                price_missing=price_missing,
                 aliases=aliases,
             )
         )
@@ -87,8 +147,9 @@ def parse_catalog_csv(text: str, source_name: str = "catalog.csv") -> list[Catal
 class CsvCatalogProvider:
     """`CatalogProvider` для локального CSV; кэш сбрасывается по mtime."""
 
-    def __init__(self, path: Path) -> None:
+    def __init__(self, path: Path, columns: Mapping[str, str] | None = None) -> None:
         self.path = Path(path)
+        self.columns = dict(columns) if columns else None
         self._lock = threading.Lock()
         self._cached_mtime: float | None = None
         self._cached_items: list[CatalogItem] = []
@@ -114,4 +175,4 @@ class CsvCatalogProvider:
 
     def _read(self) -> list[CatalogItem]:
         text = self.path.read_text(encoding="utf-8-sig")
-        return parse_catalog_csv(text, self.path.name)
+        return parse_catalog_csv(text, self.path.name, columns=self.columns)

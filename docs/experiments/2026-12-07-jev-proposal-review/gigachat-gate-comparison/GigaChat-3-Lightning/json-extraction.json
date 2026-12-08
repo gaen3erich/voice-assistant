@@ -1,0 +1,307 @@
+{
+  "usable_outputs": 36,
+  "recovered_from_surrounding_text": [
+    "dialog"
+  ],
+  "correct_with_gate": 25,
+  "correct_always_review": 23,
+  "results": [
+    {
+      "id": "aurora",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "zenith",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "horizon",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [
+        "recipient_accurate",
+        "quantities_accurate"
+      ],
+      "review_errors": [
+        "recipient_accurate",
+        "quantities_accurate"
+      ]
+    },
+    {
+      "id": "module",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "office",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [
+        "recipient_accurate"
+      ],
+      "review_errors": [
+        "recipient_accurate"
+      ]
+    },
+    {
+      "id": "mir",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [
+        "recipient_accurate"
+      ],
+      "review_errors": [
+        "recipient_accurate"
+      ]
+    },
+    {
+      "id": "orion7",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "contour23",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "sector4",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "beta3",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "orbit",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "matrix",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "factor",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [
+        "completeness"
+      ],
+      "review_errors": [
+        "completeness"
+      ]
+    },
+    {
+      "id": "gamma",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": [
+        "pricing_accurate"
+      ]
+    },
+    {
+      "id": "alto",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "basis",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "atlas",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "vega",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "sigma",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "dialog",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": [
+        "completeness"
+      ]
+    },
+    {
+      "id": "platon",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [
+        "completeness"
+      ],
+      "review_errors": [
+        "completeness"
+      ]
+    },
+    {
+      "id": "marina",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": [
+        "pricing_accurate"
+      ]
+    },
+    {
+      "id": "matrix9",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": [
+        "completeness"
+      ]
+    },
+    {
+      "id": "delta",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "sirius",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [
+        "completeness"
+      ],
+      "review_errors": []
+    },
+    {
+      "id": "spring",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "vector12",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "office7",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "lira",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [
+        "quantities_accurate"
+      ],
+      "review_errors": [
+        "completeness"
+      ]
+    },
+    {
+      "id": "reed",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "taiga",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "omega",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "sfera",
+      "routed": false,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": [
+        "pricing_accurate",
+        "completeness"
+      ]
+    },
+    {
+      "id": "gorizont11",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": []
+    },
+    {
+      "id": "alpha",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [
+        "completeness"
+      ],
+      "review_errors": [
+        "completeness"
+      ]
+    },
+    {
+      "id": "cobalt",
+      "routed": true,
+      "usable": true,
+      "initial_errors": [],
+      "review_errors": [
+        "completeness"
+      ]
+    }
+  ]
+}

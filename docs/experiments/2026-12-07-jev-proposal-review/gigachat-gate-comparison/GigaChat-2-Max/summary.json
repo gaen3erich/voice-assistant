@@ -1,0 +1,107 @@
+{
+  "cases": 36,
+  "correct_initial": 28,
+  "correct_with_gate": 30,
+  "correct_always_review": 31,
+  "skipped_corrected": [
+    "platon"
+  ],
+  "skipped_spoiled": [],
+  "luna_calls_with_gate": 36,
+  "tokens": {
+    "luna": {
+      "input_tokens": 50167,
+      "output_tokens": 0
+    },
+    "gigachat_with_gate": {
+      "input_tokens": 24886,
+      "output_tokens": 8968
+    },
+    "gigachat_always": {
+      "input_tokens": 42785,
+      "output_tokens": 13489
+    },
+    "gigachat_extra": {
+      "input_tokens": 17899,
+      "output_tokens": 4521
+    }
+  },
+  "seconds": {
+    "with_gate": {
+      "p50": 5.373,
+      "p95": 14.72
+    },
+    "always_review": {
+      "p50": 7.22,
+      "p95": 14.381
+    }
+  },
+  "returned_models": [
+    "GigaChat-2-Max:2.0.30.01"
+  ],
+  "retries": [
+    "aurora",
+    "module",
+    "office",
+    "mir",
+    "orion7",
+    "contour23",
+    "sector4",
+    "orbit",
+    "matrix",
+    "factor",
+    "gamma",
+    "alto",
+    "basis",
+    "atlas",
+    "vega",
+    "sigma",
+    "dialog",
+    "platon",
+    "marina",
+    "matrix9",
+    "delta",
+    "sirius",
+    "spring",
+    "vector12",
+    "office7",
+    "lira",
+    "taiga",
+    "sfera",
+    "gorizont11",
+    "alpha",
+    "cobalt"
+  ],
+  "fallback_to_original": [
+    "aurora",
+    "module",
+    "office",
+    "mir",
+    "orion7",
+    "contour23",
+    "sector4",
+    "orbit",
+    "matrix",
+    "factor",
+    "gamma",
+    "alto",
+    "basis",
+    "atlas",
+    "vega",
+    "sigma",
+    "dialog",
+    "marina",
+    "matrix9",
+    "delta",
+    "spring",
+    "vector12",
+    "office7",
+    "lira",
+    "taiga",
+    "sfera",
+    "gorizont11",
+    "cobalt"
+  ],
+  "gigachat_calls_with_gate": 21,
+  "gigachat_calls_always_review": 36
+}

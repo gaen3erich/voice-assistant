@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "aurora",
+    "text": "Для компании Аврора 12 офисных стульев Комфорт. Цена каждого девятьсот рублей.",
+    "expected": {
+      "recipient": "Аврора",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "12",
+          "unit": "шт",
+          "price": "9E+2",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Аврора",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "12",
+          "unit": "шт",
+          "price": "9E+2",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "zenith",
+    "text": "Для компании Зенит 7 кресел руководителя Босс по каталогу.",
+    "expected": {
+      "recipient": "Зенит",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Зенит",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "horizon",
+    "text": "Для компании Горизонт 2 настольные лампы. Цена каждой 2100 рублей.",
+    "expected": {
+      "recipient": "Горизонт",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "2.1E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Горизонт 2",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.1E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "module",
+    "text": "КП для компании Модуль 4 шкафа-купе Модерн по прайсу.",
+    "expected": {
+      "recipient": "Модуль",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Модуль",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "office",
+    "text": "Для компании Офис 5 металлических архивных шкафов, по 16000 за шкаф.",
+    "expected": {
+      "recipient": "Офис",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "5",
+          "unit": "шт",
+          "price": "1.6E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Офис 5",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "5",
+          "unit": "шт",
+          "price": "1.6E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "mir",
+    "text": "Для компании Мир 1 овальный переговорный стол по прайсу.",
+    "expected": {
+      "recipient": "Мир",
+      "items": [
+        {
+          "sku": "TB-700",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "3.29E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Мир 1",
+      "items": [
+        {
+          "sku": "TB-700",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "3.29E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "orion7",
+    "text": "Клиент компания Орион 7. Нужно 2 кресла Босс из прайса.",
+    "expected": {
+      "recipient": "Орион 7",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Орион 7",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "contour23",
+    "text": "Компании Контур-23 предложи четыре офисных стула Комфорт по 6000 рублей каждый.",
+    "expected": {
+      "recipient": "Контур-23",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "6E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Контур-23",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "6E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "sector4",
+    "text": "Клиент Сектор 4. Для них четыре лампы настольные из прайса.",
+    "expected": {
+      "recipient": "Сектор 4",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Сектор 4",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "beta3",
+    "text": "Название покупателя Бета-3, товар один сейф офисный 30 на 40 из прайса.",
+    "expected": {
+      "recipient": "Бета-3",
+      "items": [
+        {
+          "sku": "SF-950",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.299E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Бета-3",
+      "items": [
+        {
+          "sku": "SF-950",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.299E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "orbit",
+    "text": "Для Орбиты два стула Комфорт, точнее двадцать два. Цена каждого из прайса.",
+    "expected": {
+      "recipient": "Орбита",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "22",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Орбита",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "22",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "matrix",
+    "text": "Компания Матрица. Три стола Практик 140 на 70. Не три, а четыре. По каталогу.",
+    "expected": {
+      "recipient": "Матрица",
+      "items": [
+        {
+          "sku": "ST-200",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "1.099E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Матрица",
+      "items": [
+        {
+          "sku": "ST-200",
+          "quantity": "4",
+          "unit": "шт",
+          "price": "1.099E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "factor",
+    "text": "Компания Фактор. Закажем две тумбы подкатные, а нет, вместо тумб один архивный шкаф металлический из каталога.",
+    "expected": {
+      "recipient": "Фактор",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.599E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Фактор",
+      "items": [
+        {
+          "sku": "DR-800",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "6.99E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.599E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "gamma",
+    "text": "Компания Гамма. Нужен стол Практик 120 на 60. Два штуки. Общая сумма за оба стола 18000 рублей, то есть 9000 за штуку.",
+    "expected": {
+      "recipient": "Гамма",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Гамма",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "alto",
+    "text": "Компания Альто. Настольные лампы 8 штук, каждая по 1750 рублей 5 копеек. Общая скидка 2 процента.",
+    "expected": {
+      "recipient": "Альто",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "8",
+          "unit": "шт",
+          "price": "1750.05",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "2",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Альто",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "8",
+          "unit": "шт",
+          "price": "1750.05",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "2",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "basis",
+    "text": "Компания Базис. Два кресла Босс и три стула Комфорт по прайсу. На эту последнюю позицию скидка 8%, а на кресла без скидки.",
+    "expected": {
+      "recipient": "Базис",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "8"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Базис",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-300",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "8"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "atlas",
+    "text": "Компания Атлас. Два шкафа-купе Модерн и один сейф офисный 30 на 40, всё по каталогу. По всему КП скидка 6%, по сейфу ещё скидка 3%.",
+    "expected": {
+      "recipient": "Атлас",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "SF-950",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.299E+4",
+          "discount": "3"
+        }
+      ],
+      "global_discount": "6",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Атлас",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "SF-950",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.299E+4",
+          "discount": "3"
+        }
+      ],
+      "global_discount": "6",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "vega",
+    "text": "Компания Вега. Две лампы по 1599 рублей, нет, по 1995 рублей каждая. Без скидок.",
+    "expected": {
+      "recipient": "Вега",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1995",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Вега",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1995",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "sigma",
+    "text": "Компания Сигма. Один шкаф архивный металлический. Доставка и сборка одной строкой. Оба по прайсу. Срок поставки в пятницу. Предоплата 25%.",
+    "expected": {
+      "recipient": "Сигма",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.599E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "DS-1000",
+          "quantity": "1",
+          "unit": "услуга",
+          "price": "3.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в пятницу",
+      "payment": "предоплата 25%"
+    },
+    "actual": {
+      "recipient": "Сигма",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.599E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "DS-1000",
+          "quantity": "1",
+          "unit": "услуга",
+          "price": "3.5E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "пятница",
+      "payment": "Предоплата 25%"
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "dialog",
+    "text": "Компания Диалог. Аренда конференц-зала на три с половиной часа по 2270 рублей в час. Предоплата 100%.",
+    "expected": {
+      "recipient": "Диалог",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "3.5",
+          "unit": "час",
+          "price": "2.27E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "предоплата 100%"
+    },
+    "actual": {
+      "recipient": "Диалог",
+      "items": [
+        {
+          "sku": "AS-1100",
+          "quantity": "3.5",
+          "unit": "час",
+          "price": "2.27E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "Предоплата 100%"
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "platon",
+    "text": "Клиент Платон. Один переговорный стол овальный по цене из прайса. Поставка в понедельник. Предоплата 10%.",
+    "expected": {
+      "recipient": "Платон",
+      "items": [
+        {
+          "sku": "TB-700",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "3.29E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в понедельник",
+      "payment": "предоплата 10%"
+    },
+    "actual": {
+      "recipient": "Платон",
+      "items": [
+        {
+          "sku": "TB-700",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "3.29E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": "Предоплата 10%"
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "marina",
+    "text": "Покупатель Марина. Два стола письменных Практик размер 140 на 70 по 10000 рублей за штуку, и два стола Практик 120 на 60 по 8200 за штуку.",
+    "expected": {
+      "recipient": "Марина",
+      "items": [
+        {
+          "sku": "ST-200",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8.2E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Марина",
+      "items": [
+        {
+          "sku": "ST-200",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "8.2E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "matrix9",
+    "text": "Покупатель компания Матрица 9. Шкаф Модерн, один по цене из прайса. Доставка через 3 рабочих дня.",
+    "expected": {
+      "recipient": "Матрица 9",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "через 3 рабочих дня",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Матрица 9",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "3 рабочих дня",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "delta",
+    "text": "Покупатель Дельта. Девять кресел Босс по прайсу. Общая скидка 9 процентов. На кресла дополнительно 1 процент.",
+    "expected": {
+      "recipient": "Дельта",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "9",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "1"
+        }
+      ],
+      "global_discount": "9",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Дельта",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "9",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "1"
+        }
+      ],
+      "global_discount": "9",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "sirius",
+    "text": "Для компании Сириус 15 стульев Комфорт из прайса. Поставка в четверг.",
+    "expected": {
+      "recipient": "Сириус",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "15",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в четверг",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Сириус",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "15",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "spring",
+    "text": "Для компании Весна семь кресел Босс по каталожной цене.",
+    "expected": {
+      "recipient": "Весна",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Весна",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "vector12",
+    "text": "Компания Вектор-12 берёт двенадцать настольных ламп из прайса.",
+    "expected": {
+      "recipient": "Вектор-12",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "12",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Вектор-12",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "12",
+          "unit": "шт",
+          "price": "2.19E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "office7",
+    "text": "Покупатель называется Офис 7. Семь архивных металлических шкафов по 15500 за штуку.",
+    "expected": {
+      "recipient": "Офис 7",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "1.55E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Офис 7",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "1.55E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "lira",
+    "text": "Компания Лира. 2 настольные лампы по 1200. На первую скидка 5%, на вторую скидки нет.",
+    "expected": {
+      "recipient": "Лира",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.2E+3",
+          "discount": "5"
+        },
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.2E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Лира",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "1.2E+3",
+          "discount": "0"
+        },
+        {
+          "sku": "LM-900",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.2E+3",
+          "discount": "5"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "reed",
+    "text": "Компания Камыш. Пять стульев Комфорт по 6000 за штуку. Цену исправь на шесть тысяч рублей пять копеек за штуку.",
+    "expected": {
+      "recipient": "Камыш",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "5",
+          "unit": "шт",
+          "price": "6000.05",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Камыш",
+      "items": [
+        {
+          "sku": "CH-300",
+          "quantity": "5",
+          "unit": "шт",
+          "price": "6000.05",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "taiga",
+    "text": "Компания Тайга. Один архивный шкаф металлический и два шкафа-купе Модерн. Скидка десять на Модерн. На весь заказ скидки нет.",
+    "expected": {
+      "recipient": "Тайга",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.599E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "1E+1"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Тайга",
+      "items": [
+        {
+          "sku": "SH-500",
+          "quantity": "1",
+          "unit": "шт",
+          "price": "1.599E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "1E+1"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "omega",
+    "text": "Компания Омега. Три кресла Босс по прайсу. Срок поставки был вторник, меняем на четверг. Оплата — предоплата 25 процентов.",
+    "expected": {
+      "recipient": "Омега",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в четверг",
+      "payment": "предоплата 25%"
+    },
+    "actual": {
+      "recipient": "Омега",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "четверг",
+      "payment": "предоплата 25%"
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "sfera",
+    "text": "Компания Сфера. Стол Практик 120 на 60 — два штуки, цена каждого девять тысяч девяносто девять рублей девять копеек.",
+    "expected": {
+      "recipient": "Сфера",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9099.09",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Сфера",
+      "items": [
+        {
+          "sku": "ST-100",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "9099.09",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "gorizont11",
+    "text": "Компания Горизонт-11. Для неё одиннадцать настольных ламп по 2200 рублей за штуку. Скидка на всю сумму 11 процентов.",
+    "expected": {
+      "recipient": "Горизонт-11",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "2.2E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "11",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Горизонт-11",
+      "items": [
+        {
+          "sku": "LM-900",
+          "quantity": "11",
+          "unit": "шт",
+          "price": "2.2E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "11",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "alpha",
+    "text": "Для компании Альфа 3 кресла Босс и 7 стульев Комфорт по ценам каталога, поставка в среду.",
+    "expected": {
+      "recipient": "Альфа",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-300",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "в среду",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Альфа",
+      "items": [
+        {
+          "sku": "CH-400",
+          "quantity": "3",
+          "unit": "шт",
+          "price": "1.899E+4",
+          "discount": "0"
+        },
+        {
+          "sku": "CH-300",
+          "quantity": "7",
+          "unit": "шт",
+          "price": "4.59E+3",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  },
+  {
+    "id": "cobalt",
+    "text": "Компания Кобальт. Один офисный сейф 30 на 40 по 14000 рублей, нет, сейф вычеркни. Вместо него два шкафа Модерн по прайсу.",
+    "expected": {
+      "recipient": "Кобальт",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "actual": {
+      "recipient": "Кобальт",
+      "items": [
+        {
+          "sku": "SH-600",
+          "quantity": "2",
+          "unit": "шт",
+          "price": "2.45E+4",
+          "discount": "0"
+        }
+      ],
+      "global_discount": "0",
+      "delivery": "5 рабочих дней",
+      "payment": null
+    },
+    "split": "holdout",
+    "source": "extractor",
+    "catalog_skus": [
+      "ST-100",
+      "ST-200",
+      "CH-300",
+      "CH-400",
+      "SH-500",
+      "SH-600",
+      "TB-700",
+      "DR-800",
+      "LM-900",
+      "SF-950",
+      "DS-1000",
+      "AS-1100"
+    ]
+  }
+]

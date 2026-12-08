@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from decimal import Decimal
 
+import pytest
+
 from app.core.grounding import build_vocabulary_hint, select_candidates
 from app.core.models import CatalogItem
 
@@ -35,6 +37,55 @@ def test_aliases_used_for_matching() -> None:
     )
     selected = select_candidates("нужно кресло босс", items, limit=10)
     assert selected[0].sku == "AL-1"
+
+
+def test_exact_sku_included_before_fuzzy_limit() -> None:
+    items = make_items(300)
+    items.append(CatalogItem(sku="Z-169М150", name="Для Свинины 500", price=Decimal("253.49")))
+    selected = select_candidates("нужен Z-169М150", items, limit=30)
+    assert any(item.sku == "Z-169М150" for item in selected)
+
+
+def test_exact_sku_normalizes_cyrillic_latin_lookalikes() -> None:
+    items = make_items(300)
+    items.append(CatalogItem(sku="Z-169М150", name="Для Свинины 500", price=Decimal("253.49")))
+    selected = select_candidates("нужен Z-169M150", items, limit=30)
+    assert any(item.sku == "Z-169М150" for item in selected)
+
+
+def test_separatorless_sku_included_when_unambiguous() -> None:
+    items = make_items(300)
+    items.append(CatalogItem(sku="Z-169М150", name="Для Свинины 500", price=Decimal("253.49")))
+    selected = select_candidates("Z169M150, 2 шт", items, limit=30)
+    assert any(item.sku == "Z-169М150" for item in selected)
+
+
+@pytest.mark.parametrize(
+    "separator",
+    ["", "-", "_", ".", "/", "\\", " ", ":", "+", ",", ";", "|", "·", "–", "—", "\u00a0"],
+)
+def test_sku_separator_variants_are_equivalent(separator: str) -> None:
+    items = make_items(300)
+    items.append(CatalogItem(sku="Z-169М150", name="Для Свинины 500", price=Decimal("253.49")))
+    spoken = f"Z{separator}169{separator}M150"
+    selected = select_candidates(spoken, items, limit=30)
+    assert any(item.sku == "Z-169М150" for item in selected)
+
+
+def test_separatorless_sku_ambiguous_is_not_guessed() -> None:
+    items = make_items(300)
+    items.append(CatalogItem(sku="AB-1", name="Первый", price=Decimal("100")))
+    items.append(CatalogItem(sku="AB1", name="Второй", price=Decimal("200")))
+    selected = select_candidates("AB1", items, limit=30)
+    assert any(item.sku == "AB1" for item in selected)
+    assert all(item.sku != "AB-1" for item in selected)
+
+
+def test_exact_sku_does_not_match_as_substring() -> None:
+    items = make_items(200)
+    items.append(CatalogItem(sku="Z-1", name="Первый", price=Decimal("100")))
+    selected = select_candidates("нужен Z-10", items, limit=30)
+    assert all(item.sku != "Z-1" for item in selected)
 
 
 def test_vocabulary_hint_dedupes_and_limits() -> None:

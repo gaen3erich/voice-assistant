@@ -1,0 +1,291 @@
+{
+  "threshold": 0.8,
+  "calibration": [
+    {
+      "threshold": 0.5
+    },
+    {
+      "threshold": 0.6
+    },
+    {
+      "threshold": 0.7
+    },
+    {
+      "threshold": 0.8
+    },
+    {
+      "threshold": 0.9
+    },
+    {
+      "threshold": 0.95
+    }
+  ],
+  "splits": {
+    "holdout": 36
+  },
+  "api_attempts": {
+    "decision:200": 36,
+    "B:200": 21,
+    "A:200": 21,
+    "C:200": 21
+  },
+  "groups": {
+    "all": {
+      "n": 36,
+      "initial_errors": 8,
+      "routed": 21,
+      "missed": 2,
+      "false_alarms": 15,
+      "A": {
+        "valid": 21,
+        "corrected": 3,
+        "spoiled": 8,
+        "incorrect": 11,
+        "ambiguous": 0,
+        "median_seconds": 2.841
+      },
+      "B": {
+        "valid": 21,
+        "corrected": 5,
+        "spoiled": 0,
+        "incorrect": 1,
+        "ambiguous": 1,
+        "median_seconds": 4.165
+      },
+      "C": {
+        "valid": 21,
+        "corrected": 6,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 1,
+        "median_seconds": 3.609
+      }
+    },
+    "archive": {
+      "n": 0,
+      "initial_errors": 0,
+      "routed": 0,
+      "missed": 0,
+      "false_alarms": 0,
+      "A": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "B": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "C": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      }
+    },
+    "control": {
+      "n": 0,
+      "initial_errors": 0,
+      "routed": 0,
+      "missed": 0,
+      "false_alarms": 0,
+      "A": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "B": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "C": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      }
+    },
+    "mutation": {
+      "n": 0,
+      "initial_errors": 0,
+      "routed": 0,
+      "missed": 0,
+      "false_alarms": 0,
+      "A": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "B": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      },
+      "C": {
+        "valid": 0,
+        "corrected": 0,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 0,
+        "median_seconds": null
+      }
+    },
+    "extractor": {
+      "n": 36,
+      "initial_errors": 8,
+      "routed": 21,
+      "missed": 2,
+      "false_alarms": 15,
+      "A": {
+        "valid": 21,
+        "corrected": 3,
+        "spoiled": 8,
+        "incorrect": 11,
+        "ambiguous": 0,
+        "median_seconds": 2.841
+      },
+      "B": {
+        "valid": 21,
+        "corrected": 5,
+        "spoiled": 0,
+        "incorrect": 1,
+        "ambiguous": 1,
+        "median_seconds": 4.165
+      },
+      "C": {
+        "valid": 21,
+        "corrected": 6,
+        "spoiled": 0,
+        "incorrect": 0,
+        "ambiguous": 1,
+        "median_seconds": 3.609
+      }
+    }
+  },
+  "flow": {
+    "A": {
+      "correct": 23,
+      "measured": 36,
+      "p50_seconds": 2.8064999999999998,
+      "p95_seconds": 5.633
+    },
+    "B": {
+      "correct": 33,
+      "measured": 36,
+      "p50_seconds": 3.679,
+      "p95_seconds": 7.628
+    },
+    "C": {
+      "correct": 34,
+      "measured": 36,
+      "p50_seconds": 3.268,
+      "p95_seconds": 9.067
+    }
+  },
+  "recipient_prefix_sensitivity": {
+    "A": {
+      "accepted_company_prefix": [
+        "factor",
+        "gamma",
+        "alto",
+        "basis",
+        "atlas",
+        "sigma",
+        "dialog",
+        "lira",
+        "taiga",
+        "alpha",
+        "cobalt"
+      ],
+      "correct": 34
+    },
+    "B": {
+      "accepted_company_prefix": [],
+      "correct": 33
+    },
+    "C": {
+      "accepted_company_prefix": [],
+      "correct": 34
+    }
+  },
+  "axes": {
+    "recipient_accurate": {
+      "gold_False:flag_False": 32,
+      "gold_True:flag_False": 3,
+      "gold_False:flag_True": 1
+    },
+    "quantities_accurate": {
+      "gold_False:flag_False": 34,
+      "gold_True:flag_True": 1,
+      "gold_True:flag_False": 1
+    },
+    "pricing_accurate": {
+      "gold_False:flag_True": 9,
+      "gold_False:flag_False": 27
+    },
+    "completeness": {
+      "gold_False:flag_True": 14,
+      "gold_False:flag_False": 18,
+      "gold_True:flag_True": 3,
+      "gold_True:flag_False": 1
+    }
+  },
+  "usage": {
+    "decision": {
+      "models": [
+        "gpt-6-luna"
+      ],
+      "input_tokens": 50167,
+      "output_tokens": 0,
+      "median_sec": 0.3345
+    },
+    "A": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "input_tokens": 14595,
+      "output_tokens": 2376,
+      "median_sec": 2.841
+    },
+    "B": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "input_tokens": 17494,
+      "output_tokens": 3850,
+      "median_sec": 4.165
+    },
+    "C": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "input_tokens": 18963,
+      "output_tokens": 3921,
+      "median_sec": 3.609
+    }
+  }
+}

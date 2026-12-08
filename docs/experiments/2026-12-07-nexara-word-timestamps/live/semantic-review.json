@@ -1,0 +1,50 @@
+{
+  "74cbc4f4bd13": {
+    "exceptions": {
+      "no_discount": "missing",
+      "delivery_friday": "missing",
+      "prepayment_50_pct": "missing"
+    },
+    "note": "Транскрипт заканчивается на «за штуку»."
+  },
+  "8bfda62f2330": {},
+  "ff1aa89caeeb": {},
+  "48c80858408d": {},
+  "539bc9efd759": {},
+  "b263349ee9a6": {},
+  "1f535e0be403": {
+    "exceptions": {
+      "chairs_unit_price_4500": "ambiguous"
+    },
+    "note": "4500 рублей стоят рядом со стульями, но пропуск «по» оставляет неоднозначность между ценой за штуку и суммой за три."
+  },
+  "879fbd2cd3a5": {},
+  "b97c9ad54f23": {},
+  "1c88f2a49c1b": {
+    "exceptions": {
+      "quantity_3_linked_to_lamps": "ambiguous"
+    },
+    "note": "Цифра 3 после «Север» без разделения может войти в название компании или относиться к лампам."
+  },
+  "ad7b6db2a524": {
+    "exceptions": {
+      "quantity_3_linked_to_lamps": "wrong_binding"
+    },
+    "note": "Цифра 3 включена в название компании кавычками и дефисом."
+  },
+  "cbca3952ba04": {
+    "exceptions": {
+      "quantity_3_linked_to_lamps": "ambiguous"
+    },
+    "note": "Цифра 3 после «Север» без разделения может войти в название компании или относиться к лампам."
+  },
+  "0e6ed8fde99f": {},
+  "16b346d72fd3": {},
+  "9f0e7341bd64": {},
+  "0b31695f7834": {},
+  "4fdf1b09cd4c": {},
+  "30d2e1963a4d": {},
+  "b9d41a0da89c": {},
+  "8adaf3352ccb": {},
+  "ee816a04a9a1": {}
+}

@@ -1,0 +1,7 @@
+{
+  "endpoint_host": "api.deepseek.com",
+  "requested_model": "deepseek-chat",
+  "thinking": "enabled",
+  "reasoning_effort": "high",
+  "retry_on_length_max_tokens": 8192
+}

@@ -42,6 +42,7 @@ class GoogleSheetsCatalogProvider:
         timeout_sec: int = 10,
         max_bytes: int = 5 * 1024 * 1024,
         retry_delay: float = 0.2,
+        columns: dict[str, str] | None = None,
         client: httpx.AsyncClient | None = None,
     ) -> None:
         self.tenant_id = tenant_id
@@ -51,6 +52,7 @@ class GoogleSheetsCatalogProvider:
         self.timeout_sec = timeout_sec
         self.max_bytes = max_bytes
         self.retry_delay = retry_delay
+        self.columns = dict(columns) if columns else None
         self._client = client
         self._owns_client = client is None
         self._lock = asyncio.Lock()
@@ -156,7 +158,11 @@ class GoogleSheetsCatalogProvider:
                 return
 
             text = response.content.decode("utf-8-sig")
-            items = parse_catalog_csv(text, f"Google Sheets ({self.tenant_id})")
+            items = parse_catalog_csv(
+                text,
+                f"Google Sheets ({self.tenant_id})",
+                columns=self.columns,
+            )
             self._write_cache(response.content)
             self._items = items
             self._digest = digest
@@ -201,7 +207,11 @@ class GoogleSheetsCatalogProvider:
             return None
         try:
             text = self.cache_path.read_text(encoding="utf-8")
-            return parse_catalog_csv(text, f"кэш прайса ({self.tenant_id})")
+            return parse_catalog_csv(
+                text,
+                f"кэш прайса ({self.tenant_id})",
+                columns=self.columns,
+            )
         except Exception:  # noqa: BLE001 - битый кэш равнозначен его отсутствию
             return None
 

@@ -1,0 +1,68 @@
+{
+  "scores": {
+    "sever_3_plural/next_agent_demo/1": {},
+    "sever_exact/next_agent_demo/3": {},
+    "sever_company_last/short_demo/1": {},
+    "sever_3_same_number/next_agent_demo/1": {},
+    "sever_singular/next_agent_demo/1": {},
+    "sever_punctuation/next_agent_demo/1": {},
+    "sever_eleven/short_demo/1": {},
+    "sever_two_skus/next_agent_demo/1": {},
+    "sever_exact/short_demo/2": {},
+    "vektor_boundary/next_agent_demo/1": {},
+    "sever_3_singular/short_demo/1": {},
+    "vektor_boundary/short_demo/1": {},
+    "sever_words/next_agent_demo/1": {},
+    "sever_ambiguous/next_agent_demo/1": {},
+    "sever_words/short_demo/1": {},
+    "chairs/control": {},
+    "chairs/quantity": {},
+    "chairs/delivery": {},
+    "chairs/payment": {},
+    "desks/control": {},
+    "desks/price": {},
+    "desks/recipient": {},
+    "rent/control": {},
+    "rent/quantity": {},
+    "rent/price": {},
+    "rent/payment": {},
+    "discount/control": {},
+    "discount/scope": {},
+    "discount/missing_item": {},
+    "discount/delivery": {},
+    "chairs/stt_loss": {}
+  },
+  "calibration": [
+    {
+      "threshold": 0.5,
+      "misses": 0,
+      "false_alarms": 2
+    },
+    {
+      "threshold": 0.6,
+      "misses": 0,
+      "false_alarms": 2
+    },
+    {
+      "threshold": 0.7,
+      "misses": 0,
+      "false_alarms": 2
+    },
+    {
+      "threshold": 0.8,
+      "misses": 0,
+      "false_alarms": 2
+    },
+    {
+      "threshold": 0.9,
+      "misses": 0,
+      "false_alarms": 2
+    },
+    {
+      "threshold": 0.95,
+      "misses": 0,
+      "false_alarms": 2
+    }
+  ],
+  "threshold": 0.5
+}
