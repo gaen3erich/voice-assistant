@@ -44,6 +44,7 @@ class CatalogItem(BaseModel):
     name: str
     unit: str = "шт"
     price: Decimal
+    price_missing: bool = False
     aliases: list[str] = Field(default_factory=list)
 
 
@@ -97,6 +98,8 @@ class PricedProposal(BaseModel):
     vat_mode: str
     vat_amount: Decimal
     grand_total: Decimal
+    pricing_complete: bool = True
+    missing_price_count: int = 0
     currency: str = "RUB"
     warnings: list[str] = Field(default_factory=list)
 

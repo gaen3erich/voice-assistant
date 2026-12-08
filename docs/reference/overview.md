@@ -32,10 +32,10 @@ Voice-to-Doc принимает голосовое сообщение или т�
 | `app/core/pricing.py` | детерминированные скидки, НДС, итоги |
 | `app/core/audio.py` | ffmpeg-нормализация, лимиты, пиковая амплитуда |
 | `app/core/tenants.py` | загрузка `tenant.yaml`, реестр тенантов |
-| `app/core/grounding.py` | отбор кандидатов прайса для LLM |
+| `app/core/grounding.py` | отбор кандидатов прайса для LLM, включая точный SKU |
 | `app/adapters/stt/nexara.py` | Nexara STT |
 | `app/adapters/llm/openai_compat.py` | OpenAI-совместимое извлечение структуры |
-| `app/adapters/catalog/csv_loader.py` | CSV-прайс с hot-reload по mtime |
+| `app/adapters/catalog/csv_loader.py` | CSV-прайс: маппинг колонок, `0`/пусто = `price_missing` |
 | `app/adapters/catalog/google_sheets.py` | Google Sheets-прайс, кэш и fallback |
 | `app/adapters/max/` | MAX Bot API: клиент, webhook-сервис, уведомления |
 | `app/adapters/renderer/pdf_weasy.py` | Jinja2 + WeasyPrint, резюме и имя файла |

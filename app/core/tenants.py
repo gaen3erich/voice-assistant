@@ -45,6 +45,26 @@ class CatalogConfig(BaseModel):
 
     type: Literal["csv", "google_sheets_csv"] = "csv"
     source: str = "catalog.csv"
+    columns: dict[str, str] | None = None
+
+    @field_validator("columns")
+    @classmethod
+    def _valid_columns(cls, value: dict[str, str] | None) -> dict[str, str] | None:
+        if value is None:
+            return None
+        allowed = {"sku", "name", "price", "unit", "aliases"}
+        unknown = set(value) - allowed
+        if unknown:
+            raise ValueError(f"catalog.columns: неизвестные роли {sorted(unknown)}")
+        missing = {"sku", "name", "price"} - set(value)
+        if missing:
+            raise ValueError(f"catalog.columns: нет обязательных ролей {sorted(missing)}")
+        cleaned = {role: str(header).strip() for role, header in value.items()}
+        if any(not header for header in cleaned.values()):
+            raise ValueError("catalog.columns: пустое имя колонки")
+        if len(set(cleaned.values())) != len(cleaned):
+            raise ValueError("catalog.columns: одна колонка назначена на две роли")
+        return cleaned
 
 
 class ProvidersConfig(BaseModel):

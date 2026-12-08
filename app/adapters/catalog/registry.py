@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import logging
 from pathlib import Path
 from typing import Any
@@ -33,7 +34,7 @@ class TenantCatalogProvider:
         self.cache_dir = Path(cache_dir or PROJECT_ROOT / "var" / "catalog_cache")
         self.refresh_sec = refresh_sec
         self.http_client = http_client
-        self._providers: dict[str, tuple[tuple[str, str], Any]] = {}
+        self._providers: dict[str, tuple[tuple[str, str, str], Any]] = {}
 
     async def get_items(self, tenant_id: str) -> list[CatalogItem]:
         provider = await self._provider_for(tenant_id)
@@ -82,7 +83,11 @@ class TenantCatalogProvider:
                 "(доступны csv и google_sheets_csv)"
             )
 
-        key = (tenant.catalog.type, tenant.catalog.source)
+        key = (
+            tenant.catalog.type,
+            tenant.catalog.source,
+            json.dumps(tenant.catalog.columns or {}, sort_keys=True, ensure_ascii=False),
+        )
         cached = self._providers.get(tenant_id)
         if cached and cached[0] == key:
             return cached[1]
@@ -97,11 +102,15 @@ class TenantCatalogProvider:
 
     def _build(self, tenant: TenantConfig) -> Any:
         if tenant.catalog.type == "csv":
-            return CsvCatalogProvider(tenant.catalog_path())
+            return CsvCatalogProvider(
+                tenant.catalog_path(),
+                columns=tenant.catalog.columns,
+            )
         return GoogleSheetsCatalogProvider(
             tenant.tenant_id,
             tenant.catalog.source,
             self.cache_dir,
             ttl_sec=self.refresh_sec,
+            columns=tenant.catalog.columns,
             client=self.http_client,
         )

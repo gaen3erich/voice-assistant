@@ -48,8 +48,9 @@ def price_proposal(
 ) -> PricedProposal:
     """Подставляет цены из прайса и считает итоги.
 
-    Позиция без совпадения в прайсе не роняет расчёт: цена ставится 0,
-    `price_source="missing"`, а пользователь получает предупреждение.
+    Позиция без совпадения в прайсе или с незаполненной/нулевой ценой не
+    роняет расчёт: цена ставится 0, `price_source="missing"`, а пользователь
+    получает предупреждение.
     """
     if vat_mode not in VAT_MODES:
         raise ValueError(f"Неизвестный режим НДС: {vat_mode}")
@@ -65,8 +66,14 @@ def price_proposal(
             unit_price = item.override_price
             source = "voice_override"
         elif item.matched_sku and item.matched_sku in catalog:
-            unit_price = catalog[item.matched_sku].price
-            source = "catalog"
+            catalog_item = catalog[item.matched_sku]
+            if catalog_item.price_missing or catalog_item.price <= 0:
+                warnings.append(
+                    f'Позиция «{item.name}»: в прайсе не заполнена цена — проверьте цену.'
+                )
+            else:
+                unit_price = catalog_item.price
+                source = "catalog"
         elif item.matched_sku:
             warnings.append(
                 f'Позиция «{item.name}»: артикул «{item.matched_sku}» отсутствует '
@@ -110,6 +117,8 @@ def price_proposal(
         if warning not in deduplicated:
             deduplicated.append(warning)
 
+    missing_price_count = sum(1 for item in priced_items if item.price_source == "missing")
+
     return PricedProposal(
         proposal_number=proposal_number,
         date_str=date_str,
@@ -121,6 +130,8 @@ def price_proposal(
         vat_rate=Decimal(vat_rate),
         vat_amount=money(vat_amount),
         grand_total=money(grand_total),
+        pricing_complete=missing_price_count == 0,
+        missing_price_count=missing_price_count,
         currency=currency,
         warnings=deduplicated,
     )

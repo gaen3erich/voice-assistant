@@ -38,11 +38,17 @@ class WeasyPdfRenderer:
         summary_lines = [
             f"Коммерческое предложение №{proposal.proposal_number} от {proposal.date_str}.",
             f"Получатель: {proposal.draft.client_company or proposal.draft.client_name or 'не указан'}.",
-            (
+        ]
+        if proposal.pricing_complete:
+            summary_lines.append(
                 f"Позиций: {len(proposal.items)}. Итого: "
                 f"{format_money(proposal.grand_total)} {currency_symbol(proposal.currency)}."
-            ),
-        ]
+            )
+        else:
+            summary_lines.append(
+                f"Позиций: {len(proposal.items)}. Итог требует уточнения: "
+                f"{proposal.missing_price_count} поз. без цены."
+            )
         if proposal.warnings:
             summary_lines.append("Проверьте: " + "; ".join(proposal.warnings))
 

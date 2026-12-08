@@ -78,6 +78,16 @@
 
   .notes { margin-top: 12px; font-size: 9.5pt; }
 
+  .pricing-incomplete {
+    margin: 12px 0 8px 0;
+    padding: 9px 12px;
+    background: #fff7ed;
+    border-left: 3px solid #c2410c;
+    color: #9a3412;
+    font-size: 9pt;
+    page-break-inside: avoid;
+  }
+
   .warnings {
     margin-top: 14px;
     padding: 10px 12px;
@@ -154,7 +164,14 @@
   <tr>
     <td style="width: 45%"></td>
     <td style="width: 55%">
+      {% if not proposal.pricing_complete %}
+      <div class="pricing-incomplete">
+        Расчёт неполный: {{ proposal.missing_price_count }} поз. без цены.
+        Итог будет пересчитан после уточнения цен.
+      </div>
+      {% endif %}
       <table class="totals">
+        {% if proposal.pricing_complete %}
         <tr>
           <td>Сумма по позициям</td>
           <td>{{ proposal.subtotal|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
@@ -180,6 +197,28 @@
           <td>Итого{% if proposal.vat_mode == 'none' %} (без НДС){% endif %}</td>
           <td>{{ proposal.grand_total|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
         </tr>
+        {% else %}
+        <tr>
+          <td>Сумма по позициям с известной ценой</td>
+          <td>{{ proposal.subtotal|money }} {{ '₽' if proposal.currency == 'RUB' else proposal.currency }}</td>
+        </tr>
+        {% if proposal.draft.global_discount_percent > 0 %}
+        <tr>
+          <td>Скидка {{ proposal.draft.global_discount_percent }}%</td>
+          <td>будет пересчитана после уточнения цен</td>
+        </tr>
+        {% endif %}
+        {% if proposal.vat_mode != 'none' %}
+        <tr>
+          <td>{% if proposal.vat_mode == 'included' %}В том числе НДС{% else %}НДС{% endif %} {{ proposal.vat_rate }}%</td>
+          <td>будет пересчитан после уточнения цен</td>
+        </tr>
+        {% endif %}
+        <tr class="grand">
+          <td>Итого</td>
+          <td>Требует уточнения</td>
+        </tr>
+        {% endif %}
       </table>
     </td>
   </tr>

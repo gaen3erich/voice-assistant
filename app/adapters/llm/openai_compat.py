@@ -27,6 +27,7 @@ SYSTEM_PROMPT = """Ты собираешь черновик коммерческ
 - raw_mention — фрагмент расшифровки, name — понятное название позиции.
 - quantity — количество больше нуля; если количество не названо, поставь 1 и добавь предупреждение.
 - override_price заполняй только если менеджер явно назвал цену, иначе null.
+- Если у кандидата цена «цена не указана», не подставляй 0 и не выдумывай цену; оставь override_price null.
 - Не считай суммы, скидки в деньгах и НДС — это делает другая система.
 - discount_percent — скидка на позицию, global_discount_percent — общая скидка; 0 если не сказано.
 - warnings — список неясностей на русском языке.
@@ -107,9 +108,8 @@ class OpenAICompatibleExtractor:
             rows = []
             for item in candidate_items:
                 aliases = f" | {', '.join(item.aliases)}" if item.aliases else ""
-                rows.append(
-                    f"{item.sku} | {item.name} | {format_money(item.price)} | {item.unit}{aliases}"
-                )
+                price = "цена не указана" if item.price_missing else format_money(item.price)
+                rows.append(f"{item.sku} | {item.name} | {price} | {item.unit}{aliases}")
             catalog_block = "\n".join(rows)
         else:
             catalog_block = "(прайс пуст: сопоставлять позиции не с чем)"
